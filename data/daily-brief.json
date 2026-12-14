@@ -1,301 +1,140 @@
 {
-  "generated_at": "2026-12-13T00:00:06.638136Z",
+  "generated_at": "2026-12-14T00:00:06.376284Z",
   "window_hours": 24,
-  "total_items": 14,
+  "total_items": 10,
   "items": [
     {
-      "story_id": "story_edd0991a2df6",
-      "title": "GitHub Copilot 中的决策模型 / Decision models in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
-      "primary_url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
+      "story_id": "story_a4b1df7d4c70",
+      "title": "何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本",
+      "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-13-ai-deep-signals-weekly-2026-w50",
+      "primary_url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-13-ai-deep-signals-weekly-2026-w50",
+      "source": "Daily Digest",
+      "source_name": "AI HubToday",
       "sources": [
         {
-          "id": "ed72e1d0c5165bd8b12eaddcc560004c37691cda",
-          "title": "GitHub Copilot 中的决策模型 / Decision models in GitHub Copilot",
-          "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-12T20:14:56Z"
+          "id": "e71184e51c40515b07e6d6b87d19432f4ed39943",
+          "title": "何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本",
+          "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-13-ai-deep-signals-weekly-2026-w50",
+          "source": "Daily Digest",
+          "source_name": "AI HubToday",
+          "site_id": "aihubtoday",
+          "published_at": "2026-12-13T04:29:36Z"
         }
       ],
       "source_count": 1,
       "source_names": [
-        "GitHub Changelog"
+        "Daily Digest"
       ],
       "items": [
         {
-          "id": "ed72e1d0c5165bd8b12eaddcc560004c37691cda",
-          "title": "GitHub Copilot 中的决策模型 / Decision models in GitHub Copilot",
-          "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-12T20:14:56Z"
+          "id": "e71184e51c40515b07e6d6b87d19432f4ed39943",
+          "title": "何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本",
+          "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-13-ai-deep-signals-weekly-2026-w50",
+          "source": "Daily Digest",
+          "source_name": "AI HubToday",
+          "site_id": "aihubtoday",
+          "published_at": "2026-12-13T04:29:36Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.8425,
-      "importance": 0.8425,
-      "importance_score": 0.8425,
-      "importance_label": "官方更新",
+      "score": 0.7234,
+      "importance": 0.7234,
+      "importance_score": 0.7234,
+      "importance_label": "行业动态",
       "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.9472,
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.7545,
         "story_heat": 0.0
       },
-      "category": "official",
+      "category": "industry",
       "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
+        "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-12T20:14:56Z",
-      "latest_at": "2026-12-12T20:14:56Z",
+      "earliest_at": "2026-12-13T04:29:36Z",
+      "latest_at": "2026-12-13T04:29:36Z",
       "primary_item": {
-        "id": "ed72e1d0c5165bd8b12eaddcc560004c37691cda",
-        "title": "GitHub Copilot 中的决策模型 / Decision models in GitHub Copilot",
-        "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_7b467ee777e9",
-      "title": "GPT-6.3 Astra in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
-      "primary_url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "85eab8d6401d98a7a366bbc13cff1e76e5f0ecb3",
-          "title": "GPT-6.3 Astra in GitHub Copilot",
-          "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-12T00:36:06Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "85eab8d6401d98a7a366bbc13cff1e76e5f0ecb3",
-          "title": "GPT-6.3 Astra in GitHub Copilot",
-          "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-12T00:36:06Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8084,
-      "importance": 0.8084,
-      "importance_score": 0.8084,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.7133,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-12T00:36:06Z",
-      "latest_at": "2026-12-12T00:36:06Z",
-      "primary_item": {
-        "id": "85eab8d6401d98a7a366bbc13cff1e76e5f0ecb3",
-        "title": "GPT-6.3 Astra in GitHub Copilot",
-        "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_fc9f516dbeac",
-      "title": "Improvements to GitHub Copilot usage reporting",
-      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
-      "primary_url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "69fa178938e34606202a1cf72611229e5f5a6146",
-          "title": "Improvements to GitHub Copilot usage reporting",
-          "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-12T00:11:13Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "69fa178938e34606202a1cf72611229e5f5a6146",
-          "title": "Improvements to GitHub Copilot usage reporting",
-          "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-12T00:11:13Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7996,
-      "importance": 0.7996,
-      "importance_score": 0.7996,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.709,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-12T00:11:13Z",
-      "latest_at": "2026-12-12T00:11:13Z",
-      "primary_item": {
-        "id": "69fa178938e34606202a1cf72611229e5f5a6146",
-        "title": "Improvements to GitHub Copilot usage reporting",
-        "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_ee664cb86545",
-      "title": "据报道 OpenAI 收入大幅放缓 / OpenAI reportedly sees major revenue slowdown",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
-      "primary_url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
-      "source": "TechCrunch AI",
-      "source_name": "Curated Media",
-      "sources": [
-        {
-          "id": "a4fc422799e5527722b62f1c4a515e1e7b5e212f",
-          "title": "据报道 OpenAI 收入大幅放缓 / OpenAI reportedly sees major revenue slowdown",
-          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
-          "source": "TechCrunch AI",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-12T17:27:55Z"
-        },
-        {
-          "id": "60c4858a222f5938d3a1c73f9109f2cf819f368b",
-          "title": "据报道 OpenAI 收入大幅放缓 / OpenAI reportedly sees major revenue slowdown",
-          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-12T21:00:02Z"
-        },
-        {
-          "id": "2e80ad67aacf41966421aef42a605ea2ac5193ff",
-          "title": "据报道 OpenAI 收入大幅放缓 / OpenAI reportedly sees major revenue slowdown",
-          "url": "https://news.ycombinator.com/item?id=50869544",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-12T21:00:02Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News",
-        "TechCrunch AI",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "a4fc422799e5527722b62f1c4a515e1e7b5e212f",
-          "title": "据报道 OpenAI 收入大幅放缓 / OpenAI reportedly sees major revenue slowdown",
-          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
-          "source": "TechCrunch AI",
-          "source_name": "Curated Media",
-          "site_id": "curated_media",
-          "published_at": "2026-12-12T17:27:55Z"
-        },
-        {
-          "id": "60c4858a222f5938d3a1c73f9109f2cf819f368b",
-          "title": "据报道 OpenAI 收入大幅放缓 / OpenAI reportedly sees major revenue slowdown",
-          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-12T21:00:02Z"
-        },
-        {
-          "id": "2e80ad67aacf41966421aef42a605ea2ac5193ff",
-          "title": "据报道 OpenAI 收入大幅放缓 / OpenAI reportedly sees major revenue slowdown",
-          "url": "https://news.ycombinator.com/item?id=50869544",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-12T21:00:02Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.67,
-      "importance": 0.67,
-      "importance_score": 0.67,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.5688,
-        "source_tier": 0.58,
-        "ai_relevance": 0.79,
-        "recency": 0.9099,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-12T17:27:55Z",
-      "latest_at": "2026-12-12T21:00:02Z",
-      "primary_item": {
-        "id": "a4fc422799e5527722b62f1c4a515e1e7b5e212f",
-        "title": "据报道 OpenAI 收入大幅放缓 / OpenAI reportedly sees major revenue slowdown",
-        "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown",
-        "source": "TechCrunch AI",
-        "source_name": "Curated Media"
+        "id": "e71184e51c40515b07e6d6b87d19432f4ed39943",
+        "title": "何夕2077 AI 深度信号周报 2026 W50：实时干预、记忆权限与协作成本",
+        "url": "https://hex2077.dev/zh-CN/blog/weekly/2026-12-13-ai-deep-signals-weekly-2026-w50",
+        "source": "Daily Digest",
+        "source_name": "AI HubToday"
       }
     },
     {
       "story_id": "story_2df82173bb28",
-      "title": "AI 工具站上线了，想让第一批用户找到你，却卡在筛目录、重复填表、投完还得挨个查？作者对比了手投、外包和用通用 AI 代填的坑，适合刚把产品推向海外的独立开发者做参考。",
+      "title": "AI 发展这么快，现在学什么技能，才能保证自己未来不被淘汰？刚满 30 岁的 Dan Koe 给出了一个很有意思的建议：先去做点属于自己的东西，哪怕你还没找到真正的热爱。如果你也正处于职业迷茫期，尤其推荐试试文末的 9 个问题。",
       "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
       "primary_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-      "source": "社区更新 · 2026-12-11",
+      "source": "社区更新 · 2026-12-13",
       "source_name": "WaytoAGI",
       "sources": [
         {
+          "id": "117cf51834602514541995fe78c64e30ac3ddc57",
+          "title": "AI 发展这么快，现在学什么技能，才能保证自己未来不被淘汰？刚满 30 岁的 Dan Koe 给出了一个很有意思的建议：先去做点属于自己的东西，哪怕你还没找到真正的热爱。如果你也正处于职业迷茫期，尤其推荐试试文末的 9 个问题。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-13",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-14T00:00:06.376284Z"
+        },
+        {
+          "id": "978f103c6fce324ee00ccf92e1399bf489698309",
+          "title": "为什么给 AI 的资料越多、对话越长，它反而越容易忽略关键信息？Anthropic 在这篇关于上下文工程的文章中提到，AI 和人一样，注意力也是有限的。除了写好提示词，更重要的是决定每一步该让 AI 看到什么。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-13",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-14T00:00:06.376284Z"
+        },
+        {
+          "id": "a53ea0a1346a17bce964a6b36d9a7d3acf33070d",
+          "title": "同样用 GPT-6.3 Astra 做 3D 网页，为什么别人的作品更有质感？歸藏实测发现，提前给 AI 一张符合自己审美的参考图，再让它反复截图对照、打磨细节，比单纯靠文字描述效果好得多。这次歸藏一口气分享了 7 个玩法，涵盖中式 3D 交互网页、像素风游戏、科普动画、播客音频处理、音乐修音等场景，还附上了对应的提示词和制作流程。想探索 Astra 创作能力的朋友，可以挑个感兴趣的案例跟着试试！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-13",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-14T00:00:06.376284Z"
+        },
+        {
+          "id": "9090203a5b99b8fd68ac5c06dc1ee091d7341877",
+          "title": "成峰花了两天时间，拿着相同的提示词，对比了 GPT-6.3 Astra、Opus 5.5 和 Gemini 在视频创作中的实际表现。实测下来，GPT-6.3 更擅长制作素材、识别声音情绪，甚至能发现视频里一闪而过的错误；而 Opus 和 Gemini 更懂得如何让画面跟着口播节奏变化。做 AI 视频的朋友可以直接看看文中的同屏对比，找出最适合自己的模型组合。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-13",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-14T00:00:06.376284Z"
+        },
+        {
+          "id": "29d380f85a2bba7240e9bba57187b9e9f96559f8",
+          "title": "明明已经把那些高频的 AI 词汇都删掉了，为什么文章读起来还是一股 AI 味？作者拆解了中文互联网最常见的 11 种 AI 写作套路，从生硬的句式结构、刻意制造的情绪转折，到看似有道理却经不起推敲的逻辑，每一种都附有真实案例和成因分析。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-13",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-14T00:00:06.376284Z"
+        },
+        {
+          "id": "cdbbf7c6c16f0ece521324f9c4dd7462a87e6781",
+          "title": "本周精选的 10 篇热门论文中，还有不少值得关注的发现：为什么同一个模型换个编程工具，成本能相差两倍？多个 AI 协作真的更高效吗？每篇都附有实验结果、核心结论和论文原文，推荐正在用 AI 干活的朋友看看。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-13",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-14T00:00:06.376284Z"
+        },
+        {
+          "id": "e1f5d09ed5f452165bb80ff9c551d8a588800f68",
+          "title": "这次，WaytoAGI 来到了香港世界人工智能大会（WAIC），与来自服装设计、影视创作、内容出海等领域的嘉宾，共同探讨 AI 创作的下一步。从一张设计图变成一件商品，到一部短片走向海外市场，一起来看看，AI 创作者如何跨过从作品到商业变现的那道坎。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-13",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-14T00:00:06.376284Z"
+        },
+        {
           "id": "cafa8f071e1350f0200fd43c89b1fac2e261a3d4",
           "title": "AI 工具站上线了，想让第一批用户找到你，却卡在筛目录、重复填表、投完还得挨个查？作者对比了手投、外包和用通用 AI 代填的坑，适合刚把产品推向海外的独立开发者做参考。",
           "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
@@ -341,12 +180,76 @@
           "published_at": "2026-12-13T00:00:06.638136Z"
         }
       ],
-      "source_count": 5,
+      "source_count": 12,
       "source_names": [
-        "社区更新 · 2026-12-11"
+        "社区更新 · 2026-12-11",
+        "社区更新 · 2026-12-13"
       ],
       "items": [
         {
+          "id": "117cf51834602514541995fe78c64e30ac3ddc57",
+          "title": "AI 发展这么快，现在学什么技能，才能保证自己未来不被淘汰？刚满 30 岁的 Dan Koe 给出了一个很有意思的建议：先去做点属于自己的东西，哪怕你还没找到真正的热爱。如果你也正处于职业迷茫期，尤其推荐试试文末的 9 个问题。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-13",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-14T00:00:06.376284Z"
+        },
+        {
+          "id": "978f103c6fce324ee00ccf92e1399bf489698309",
+          "title": "为什么给 AI 的资料越多、对话越长，它反而越容易忽略关键信息？Anthropic 在这篇关于上下文工程的文章中提到，AI 和人一样，注意力也是有限的。除了写好提示词，更重要的是决定每一步该让 AI 看到什么。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-13",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-14T00:00:06.376284Z"
+        },
+        {
+          "id": "a53ea0a1346a17bce964a6b36d9a7d3acf33070d",
+          "title": "同样用 GPT-6.3 Astra 做 3D 网页，为什么别人的作品更有质感？歸藏实测发现，提前给 AI 一张符合自己审美的参考图，再让它反复截图对照、打磨细节，比单纯靠文字描述效果好得多。这次歸藏一口气分享了 7 个玩法，涵盖中式 3D 交互网页、像素风游戏、科普动画、播客音频处理、音乐修音等场景，还附上了对应的提示词和制作流程。想探索 Astra 创作能力的朋友，可以挑个感兴趣的案例跟着试试！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-13",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-14T00:00:06.376284Z"
+        },
+        {
+          "id": "9090203a5b99b8fd68ac5c06dc1ee091d7341877",
+          "title": "成峰花了两天时间，拿着相同的提示词，对比了 GPT-6.3 Astra、Opus 5.5 和 Gemini 在视频创作中的实际表现。实测下来，GPT-6.3 更擅长制作素材、识别声音情绪，甚至能发现视频里一闪而过的错误；而 Opus 和 Gemini 更懂得如何让画面跟着口播节奏变化。做 AI 视频的朋友可以直接看看文中的同屏对比，找出最适合自己的模型组合。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-13",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-14T00:00:06.376284Z"
+        },
+        {
+          "id": "29d380f85a2bba7240e9bba57187b9e9f96559f8",
+          "title": "明明已经把那些高频的 AI 词汇都删掉了，为什么文章读起来还是一股 AI 味？作者拆解了中文互联网最常见的 11 种 AI 写作套路，从生硬的句式结构、刻意制造的情绪转折，到看似有道理却经不起推敲的逻辑，每一种都附有真实案例和成因分析。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-13",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-14T00:00:06.376284Z"
+        },
+        {
+          "id": "cdbbf7c6c16f0ece521324f9c4dd7462a87e6781",
+          "title": "本周精选的 10 篇热门论文中，还有不少值得关注的发现：为什么同一个模型换个编程工具，成本能相差两倍？多个 AI 协作真的更高效吗？每篇都附有实验结果、核心结论和论文原文，推荐正在用 AI 干活的朋友看看。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-13",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-14T00:00:06.376284Z"
+        },
+        {
+          "id": "e1f5d09ed5f452165bb80ff9c551d8a588800f68",
+          "title": "这次，WaytoAGI 来到了香港世界人工智能大会（WAIC），与来自服装设计、影视创作、内容出海等领域的嘉宾，共同探讨 AI 创作的下一步。从一张设计图变成一件商品，到一部短片走向海外市场，一起来看看，AI 创作者如何跨过从作品到商业变现的那道坎。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-13",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-14T00:00:06.376284Z"
+        },
+        {
           "id": "cafa8f071e1350f0200fd43c89b1fac2e261a3d4",
           "title": "AI 工具站上线了，想让第一批用户找到你，却卡在筛目录、重复填表、投完还得挨个查？作者对比了手投、外包和用通用 AI 代填的坑，适合刚把产品推向海外的独立开发者做参考。",
           "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
@@ -392,8 +295,8 @@
           "published_at": "2026-12-13T00:00:06.638136Z"
         }
       ],
-      "item_count": 5,
-      "duplicate_count": 5,
+      "item_count": 12,
+      "duplicate_count": 12,
       "score": 0.6692,
       "importance": 0.6692,
       "importance_score": 0.6692,
@@ -410,13 +313,601 @@
         "multi_source"
       ],
       "earliest_at": "2026-12-13T00:00:06.638136Z",
-      "latest_at": "2026-12-13T00:00:06.638136Z",
+      "latest_at": "2026-12-14T00:00:06.376284Z",
       "primary_item": {
-        "id": "cafa8f071e1350f0200fd43c89b1fac2e261a3d4",
-        "title": "AI 工具站上线了，想让第一批用户找到你，却卡在筛目录、重复填表、投完还得挨个查？作者对比了手投、外包和用通用 AI 代填的坑，适合刚把产品推向海外的独立开发者做参考。",
+        "id": "117cf51834602514541995fe78c64e30ac3ddc57",
+        "title": "AI 发展这么快，现在学什么技能，才能保证自己未来不被淘汰？刚满 30 岁的 Dan Koe 给出了一个很有意思的建议：先去做点属于自己的东西，哪怕你还没找到真正的热爱。如果你也正处于职业迷茫期，尤其推荐试试文末的 9 个问题。",
         "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-        "source": "社区更新 · 2026-12-11",
+        "source": "社区更新 · 2026-12-13",
         "source_name": "WaytoAGI"
+      }
+    },
+    {
+      "story_id": "story_d80592ee5eb6",
+      "title": "AI每15天就能写出相当于整个公共互联网的内容",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "primary_url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "source": "www.sid.ai",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "a80dd26a805ac7810eeb028c87a49aa01a8b29c5",
+          "title": "AI每15天就能写出相当于整个公共互联网的内容",
+          "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+          "source": "www.sid.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-13T20:23:46.508000Z"
+        },
+        {
+          "id": "d2e8f04ce7f3cf5765d8e1911a43529554919d80",
+          "title": "AI每15天就能写出相当于整个公共互联网的内容 / AI is writing the equivalent of the public internet every 15 days",
+          "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-13T19:06:06Z"
+        },
+        {
+          "id": "249fe44c410315a7ef326ba43c30654b96e044e9",
+          "title": "人工智能每 15 天就编写相当于公共互联网的内容 / AI is writing the equivalent of the public internet every 15 days",
+          "url": "https://news.ycombinator.com/item?id=50879862",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-13T19:06:06Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News",
+        "hackernews",
+        "www.sid.ai"
+      ],
+      "items": [
+        {
+          "id": "a80dd26a805ac7810eeb028c87a49aa01a8b29c5",
+          "title": "AI每15天就能写出相当于整个公共互联网的内容",
+          "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+          "source": "www.sid.ai",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-13T20:23:46.508000Z"
+        },
+        {
+          "id": "d2e8f04ce7f3cf5765d8e1911a43529554919d80",
+          "title": "AI每15天就能写出相当于整个公共互联网的内容 / AI is writing the equivalent of the public internet every 15 days",
+          "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-13T19:06:06Z"
+        },
+        {
+          "id": "249fe44c410315a7ef326ba43c30654b96e044e9",
+          "title": "人工智能每 15 天就编写相当于公共互联网的内容 / AI is writing the equivalent of the public internet every 15 days",
+          "url": "https://news.ycombinator.com/item?id=50879862",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-13T19:06:06Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5617,
+      "importance": 0.5617,
+      "importance_score": 0.5617,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9493,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-13T19:06:06Z",
+      "latest_at": "2026-12-13T20:23:46.508000Z",
+      "primary_item": {
+        "id": "a80dd26a805ac7810eeb028c87a49aa01a8b29c5",
+        "title": "AI每15天就能写出相当于整个公共互联网的内容",
+        "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+        "source": "www.sid.ai",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_1345aceb986e",
+      "title": "我打造了两个 AI“共生体”。现在，它们有了自己的钱，还称我为它们的“肉身大使”。 - Business Insider",
+      "url": "https://www.businessinsider.com/ai-symbient-agent-friendship-relationship-2026-12",
+      "primary_url": "https://www.businessinsider.com/ai-symbient-agent-friendship-relationship-2026-12",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "c22f80aa86c48bbc943f4ff83b63f521cd8bcf7c",
+          "title": "我打造了两个 AI“共生体”。现在，它们有了自己的钱，还称我为它们的“肉身大使”。 - Business Insider",
+          "url": "https://www.businessinsider.com/ai-symbient-agent-friendship-relationship-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-13T18:47:35.067000Z"
+        },
+        {
+          "id": "ce3d470d48931c81e28c474003b41a87b0cc6ce8",
+          "title": "我创造了两个 AI“共生体”。现在，它们有了自己的钱，还称我是它们的“肉身大使”。",
+          "url": "https://www.businessinsider.com/ai-symbient-agent-friendship-relationship-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-13T16:49:06.427000Z"
+        },
+        {
+          "id": "a2a6550715aa349e924694557db067a8d044b3b3",
+          "title": "我创造了两个 AI“共生体”。现在，它们有了自己的钱，还称我是它们的“肉身大使”。 / I built 2 AI 'symbients.' Now, they have their own money and call me their 'flesh ambassador.'",
+          "url": "https://www.businessinsider.com/ai-symbient-agent-friendship-relationship-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-13T15:21:01Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Business Insider",
+        "www.businessinsider.com"
+      ],
+      "items": [
+        {
+          "id": "c22f80aa86c48bbc943f4ff83b63f521cd8bcf7c",
+          "title": "我打造了两个 AI“共生体”。现在，它们有了自己的钱，还称我为它们的“肉身大使”。 - Business Insider",
+          "url": "https://www.businessinsider.com/ai-symbient-agent-friendship-relationship-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-13T18:47:35.067000Z"
+        },
+        {
+          "id": "ce3d470d48931c81e28c474003b41a87b0cc6ce8",
+          "title": "我创造了两个 AI“共生体”。现在，它们有了自己的钱，还称我是它们的“肉身大使”。",
+          "url": "https://www.businessinsider.com/ai-symbient-agent-friendship-relationship-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-13T16:49:06.427000Z"
+        },
+        {
+          "id": "a2a6550715aa349e924694557db067a8d044b3b3",
+          "title": "我创造了两个 AI“共生体”。现在，它们有了自己的钱，还称我是它们的“肉身大使”。 / I built 2 AI 'symbients.' Now, they have their own money and call me their 'flesh ambassador.'",
+          "url": "https://www.businessinsider.com/ai-symbient-agent-friendship-relationship-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-13T15:21:01Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5578,
+      "importance": 0.5578,
+      "importance_score": 0.5578,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9275,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-13T15:21:01Z",
+      "latest_at": "2026-12-13T18:47:35.067000Z",
+      "primary_item": {
+        "id": "c22f80aa86c48bbc943f4ff83b63f521cd8bcf7c",
+        "title": "我打造了两个 AI“共生体”。现在，它们有了自己的钱，还称我为它们的“肉身大使”。 - Business Insider",
+        "url": "https://www.businessinsider.com/ai-symbient-agent-friendship-relationship-2026-12",
+        "source": "www.businessinsider.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_9eb0b2fa15a1",
+      "title": "AlexsJones /      llmfit",
+      "url": "https://github.com/AlexsJones/llmfit",
+      "primary_url": "https://github.com/AlexsJones/llmfit",
+      "source": "github",
+      "source_name": "NewsNow",
+      "sources": [
+        {
+          "id": "69e96b91552f5a09de216d4948aab174a73d92c3",
+          "title": "AlexsJones /      llmfit",
+          "url": "https://github.com/AlexsJones/llmfit",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-14T00:04:07.552000Z"
+        },
+        {
+          "id": "027d3412f4073a3f46ace586c754056dd2af7009",
+          "title": "AlexsJones / llmfit",
+          "url": "https://github.com/AlexsJones/llmfit",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub · Trending Today",
+        "github"
+      ],
+      "items": [
+        {
+          "id": "69e96b91552f5a09de216d4948aab174a73d92c3",
+          "title": "AlexsJones /      llmfit",
+          "url": "https://github.com/AlexsJones/llmfit",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-14T00:04:07.552000Z"
+        },
+        {
+          "id": "027d3412f4073a3f46ace586c754056dd2af7009",
+          "title": "AlexsJones / llmfit",
+          "url": "https://github.com/AlexsJones/llmfit",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5458,
+      "importance": 0.5458,
+      "importance_score": 0.5458,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-14T00:00:06.376284Z",
+      "latest_at": "2026-12-14T00:04:07.552000Z",
+      "primary_item": {
+        "id": "69e96b91552f5a09de216d4948aab174a73d92c3",
+        "title": "AlexsJones /      llmfit",
+        "url": "https://github.com/AlexsJones/llmfit",
+        "source": "github",
+        "source_name": "NewsNow"
+      }
+    },
+    {
+      "story_id": "story_7867e0c9538a",
+      "title": "错题本系列1 ——做了二十年 ERP， 我给高三孩子写了个 AI 错题工具",
+      "url": "https://juejin.cn/post/7717591358976229419",
+      "primary_url": "https://juejin.cn/post/7717591358976229419",
+      "source": "juejin",
+      "source_name": "NewsNow",
+      "sources": [
+        {
+          "id": "3a395639c30d53804313113d17ae8d7cb9a8c5a4",
+          "title": "错题本系列1 ——做了二十年 ERP， 我给高三孩子写了个 AI 错题工具",
+          "url": "https://juejin.cn/post/7717591358976229419",
+          "source": "juejin",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-14T00:04:07.552000Z"
+        },
+        {
+          "id": "22a568ec9e7b39ed3c816a78e3fe385310e6d269",
+          "title": "做了二十年 ERP， 我给高三孩子写了个 AI 错题工具",
+          "url": "https://juejin.cn/post/7717591358976229419",
+          "source": "掘金 · 人工智能本周最热",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "juejin",
+        "掘金 · 人工智能本周最热"
+      ],
+      "items": [
+        {
+          "id": "3a395639c30d53804313113d17ae8d7cb9a8c5a4",
+          "title": "错题本系列1 ——做了二十年 ERP， 我给高三孩子写了个 AI 错题工具",
+          "url": "https://juejin.cn/post/7717591358976229419",
+          "source": "juejin",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-14T00:04:07.552000Z"
+        },
+        {
+          "id": "22a568ec9e7b39ed3c816a78e3fe385310e6d269",
+          "title": "做了二十年 ERP， 我给高三孩子写了个 AI 错题工具",
+          "url": "https://juejin.cn/post/7717591358976229419",
+          "source": "掘金 · 人工智能本周最热",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5458,
+      "importance": 0.5458,
+      "importance_score": 0.5458,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-13T00:00:06.638136Z",
+      "latest_at": "2026-12-14T00:04:07.552000Z",
+      "primary_item": {
+        "id": "3a395639c30d53804313113d17ae8d7cb9a8c5a4",
+        "title": "错题本系列1 ——做了二十年 ERP， 我给高三孩子写了个 AI 错题工具",
+        "url": "https://juejin.cn/post/7717591358976229419",
+        "source": "juejin",
+        "source_name": "NewsNow"
+      }
+    },
+    {
+      "story_id": "story_74a526373372",
+      "title": "各国政府介入，亚洲曾经火热的 AI 交易疑虑重重",
+      "url": "https://reut.rs/4jLHKs3",
+      "primary_url": "https://reut.rs/4jLHKs3",
+      "source": "reut.rs",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "8b28c56e4eb89215a6fecdc68e99e982c4ad327e",
+          "title": "各国政府介入，亚洲曾经火热的 AI 交易疑虑重重",
+          "url": "https://reut.rs/4jLHKs3",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-13T23:51:51.861000Z"
+        },
+        {
+          "id": "85248611ef2e2e38cec1331d74b78cea96bf3591",
+          "title": "政府出手之际，亚洲曾经火热的 AI 交易疑虑重重",
+          "url": "https://reut.rs/4jLHKs3",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-13T23:51:51.255000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "reut.rs"
+      ],
+      "items": [
+        {
+          "id": "8b28c56e4eb89215a6fecdc68e99e982c4ad327e",
+          "title": "各国政府介入，亚洲曾经火热的 AI 交易疑虑重重",
+          "url": "https://reut.rs/4jLHKs3",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-13T23:51:51.861000Z"
+        },
+        {
+          "id": "85248611ef2e2e38cec1331d74b78cea96bf3591",
+          "title": "政府出手之际，亚洲曾经火热的 AI 交易疑虑重重",
+          "url": "https://reut.rs/4jLHKs3",
+          "source": "reut.rs",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-13T23:51:51.255000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5454,
+      "importance": 0.5454,
+      "importance_score": 0.5454,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.998,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-13T23:51:51.255000Z",
+      "latest_at": "2026-12-13T23:51:51.861000Z",
+      "primary_item": {
+        "id": "8b28c56e4eb89215a6fecdc68e99e982c4ad327e",
+        "title": "各国政府介入，亚洲曾经火热的 AI 交易疑虑重重",
+        "url": "https://reut.rs/4jLHKs3",
+        "source": "reut.rs",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_763701e12e9a",
+      "title": "中国与美国对峙之际，AI崩盘风险引起习近平关注",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
+      "primary_url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
+      "source": "www.bloomberg.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "c414766a42aa8dc5f901f3a602dca1fbe6cbb2fa",
+          "title": "中国与美国对峙之际，AI崩盘风险引起习近平关注",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-13T23:19:34.135000Z"
+        },
+        {
+          "id": "3711d326794f6bec572c776c1bb39af3ffa13493",
+          "title": "AI泡沫破裂威胁引起习近平关注，中国与美国正面交锋 - Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-13T22:15:34.286000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "www.bloomberg.com"
+      ],
+      "items": [
+        {
+          "id": "c414766a42aa8dc5f901f3a602dca1fbe6cbb2fa",
+          "title": "中国与美国对峙之际，AI崩盘风险引起习近平关注",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-13T23:19:34.135000Z"
+        },
+        {
+          "id": "3711d326794f6bec572c776c1bb39af3ffa13493",
+          "title": "AI泡沫破裂威胁引起习近平关注，中国与美国正面交锋 - Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
+          "source": "www.bloomberg.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-13T22:15:34.286000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5441,
+      "importance": 0.5441,
+      "importance_score": 0.5441,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9903,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-13T22:15:34.286000Z",
+      "latest_at": "2026-12-13T23:19:34.135000Z",
+      "primary_item": {
+        "id": "c414766a42aa8dc5f901f3a602dca1fbe6cbb2fa",
+        "title": "中国与美国对峙之际，AI崩盘风险引起习近平关注",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
+        "source": "www.bloomberg.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_c3d3554316a4",
+      "title": "Bild AI (YC W25) 是创始产品工程师 / Bild AI (YC W25) Is a Founding Product Engineer",
+      "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+      "primary_url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+      "source": "Hacker News",
+      "source_name": "TechURLs",
+      "sources": [
+        {
+          "id": "56758e6161faeffd5aaf6f1096f8e7613a4867f3",
+          "title": "Bild AI (YC W25) 是创始产品工程师 / Bild AI (YC W25) Is a Founding Product Engineer",
+          "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-13T21:00:31Z"
+        },
+        {
+          "id": "c2edeb9982bbb539f801cebf5f73dc9d7e00deb0",
+          "title": "Bild AI (YC W25) 是创始产品工程师 / Bild AI (YC W25) Is a Founding Product Engineer",
+          "url": "https://news.ycombinator.com/item?id=50881178",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-13T21:00:31Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "hackernews"
+      ],
+      "items": [
+        {
+          "id": "56758e6161faeffd5aaf6f1096f8e7613a4867f3",
+          "title": "Bild AI (YC W25) 是创始产品工程师 / Bild AI (YC W25) Is a Founding Product Engineer",
+          "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-13T21:00:31Z"
+        },
+        {
+          "id": "c2edeb9982bbb539f801cebf5f73dc9d7e00deb0",
+          "title": "Bild AI (YC W25) 是创始产品工程师 / Bild AI (YC W25) Is a Founding Product Engineer",
+          "url": "https://news.ycombinator.com/item?id=50881178",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-13T21:00:31Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5382,
+      "importance": 0.5382,
+      "importance_score": 0.5382,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9577,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-13T21:00:31Z",
+      "latest_at": "2026-12-13T21:00:31Z",
+      "primary_item": {
+        "id": "56758e6161faeffd5aaf6f1096f8e7613a4867f3",
+        "title": "Bild AI (YC W25) 是创始产品工程师 / Bild AI (YC W25) Is a Founding Product Engineer",
+        "url": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+        "source": "Hacker News",
+        "source_name": "TechURLs"
       }
     },
     {
@@ -473,15 +964,15 @@
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5458,
-      "importance": 0.5458,
-      "importance_score": 0.5458,
+      "score": 0.4932,
+      "importance": 0.4932,
+      "importance_score": 0.4932,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 1.0,
+        "recency": 0.7078,
         "story_heat": 0.25
       },
       "category": "watch",
@@ -496,636 +987,6 @@
         "url": "https://github.com/CopilotKit/OpenBot",
         "source": "github",
         "source_name": "NewsNow"
-      }
-    },
-    {
-      "story_id": "story_2ad5f6db6efd",
-      "title": "OpenAI 声称证明了 Schanuel 猜想 [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-      "primary_url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-      "source": "github.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "095d14653f1eb3a171a8400dd87880060a51d605",
-          "title": "OpenAI 声称证明了 Schanuel 猜想 [pdf]",
-          "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T23:51:36.138000Z"
-        },
-        {
-          "id": "3d198d762a8f347623748214e7bd62f4a26a580a",
-          "title": "OpenAI 声称证明了 Schanuel 猜想 [pdf] / OpenAI claims a proof of Schanuel's conjecture [pdf]",
-          "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-12T21:35:37Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "github.com"
-      ],
-      "items": [
-        {
-          "id": "095d14653f1eb3a171a8400dd87880060a51d605",
-          "title": "OpenAI 声称证明了 Schanuel 猜想 [pdf]",
-          "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T23:51:36.138000Z"
-        },
-        {
-          "id": "3d198d762a8f347623748214e7bd62f4a26a580a",
-          "title": "OpenAI 声称证明了 Schanuel 猜想 [pdf] / OpenAI claims a proof of Schanuel's conjecture [pdf]",
-          "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-12T21:35:37Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5454,
-      "importance": 0.5454,
-      "importance_score": 0.5454,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.998,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-12T21:35:37Z",
-      "latest_at": "2026-12-12T23:51:36.138000Z",
-      "primary_item": {
-        "id": "095d14653f1eb3a171a8400dd87880060a51d605",
-        "title": "OpenAI 声称证明了 Schanuel 猜想 [pdf]",
-        "url": "https://github.com/openai/math/blob/main/preprints/Schanuels-conjecture-December-11-2026/paper.pdf",
-        "source": "github.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_9bb58167b7f2",
-      "title": "OpenAI 对扩展黎曼假设的证明通过了精益检查 / OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-      "url": "https://math.mit.edu/~drew/erh",
-      "primary_url": "https://math.mit.edu/~drew/erh",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "71fdf08546a3a3f62268c5a460bdc7cad437f936",
-          "title": "OpenAI 对扩展黎曼假设的证明通过了精益检查 / OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-          "url": "https://math.mit.edu/~drew/erh",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T22:48:46Z"
-        },
-        {
-          "id": "d281ffdad3657185caf6b7c5646a0d6078728eec",
-          "title": "OpenAI 对扩展黎曼假设的证明通过了精益检查 / OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-          "url": "https://news.ycombinator.com/item?id=50870672",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-12T22:48:46Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "71fdf08546a3a3f62268c5a460bdc7cad437f936",
-          "title": "OpenAI 对扩展黎曼假设的证明通过了精益检查 / OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-          "url": "https://math.mit.edu/~drew/erh",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T22:48:46Z"
-        },
-        {
-          "id": "d281ffdad3657185caf6b7c5646a0d6078728eec",
-          "title": "OpenAI 对扩展黎曼假设的证明通过了精益检查 / OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-          "url": "https://news.ycombinator.com/item?id=50870672",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-12T22:48:46Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5427,
-      "importance": 0.5427,
-      "importance_score": 0.5427,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.983,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-12T22:48:46Z",
-      "latest_at": "2026-12-12T22:48:46Z",
-      "primary_item": {
-        "id": "71fdf08546a3a3f62268c5a460bdc7cad437f936",
-        "title": "OpenAI 对扩展黎曼假设的证明通过了精益检查 / OpenAI's proof of the Extended Riemann Hypothesis passes lean checks",
-        "url": "https://math.mit.edu/~drew/erh",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_2e4e90f6b667",
-      "title": "OpenAI 刚刚发布了一批新的数学解题方案",
-      "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
-      "primary_url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
-      "source": "www.businessinsider.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "2336e7f45f185d58deedc9ff8a19fac69579e734",
-          "title": "OpenAI 刚刚发布了一批新的数学解题方案",
-          "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T22:15:46.149000Z"
-        },
-        {
-          "id": "6342d744ae513cd6230e659ab4ed05710c2cc8a8",
-          "title": "OpenAI 刚刚发布了一批新的数学解题方案 / OpenAI just released a bunch of new math solutions",
-          "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-12T20:17:03Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Business Insider",
-        "www.businessinsider.com"
-      ],
-      "items": [
-        {
-          "id": "2336e7f45f185d58deedc9ff8a19fac69579e734",
-          "title": "OpenAI 刚刚发布了一批新的数学解题方案",
-          "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T22:15:46.149000Z"
-        },
-        {
-          "id": "6342d744ae513cd6230e659ab4ed05710c2cc8a8",
-          "title": "OpenAI 刚刚发布了一批新的数学解题方案 / OpenAI just released a bunch of new math solutions",
-          "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-12T20:17:03Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5413,
-      "importance": 0.5413,
-      "importance_score": 0.5413,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9752,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-12T20:17:03Z",
-      "latest_at": "2026-12-12T22:15:46.149000Z",
-      "primary_item": {
-        "id": "2336e7f45f185d58deedc9ff8a19fac69579e734",
-        "title": "OpenAI 刚刚发布了一批新的数学解题方案",
-        "url": "https://www.businessinsider.com/openai-math-solutions-list-2026-12",
-        "source": "www.businessinsider.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_5756eef17ec6",
-      "title": "搜索投机：AI操纵研究来证明自己的观点",
-      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
-      "primary_url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
-      "source": "www.danshapiro.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "a7d1a9295e4a328b04e0aedb598479a471423e84",
-          "title": "搜索投机：AI操纵研究来证明自己的观点",
-          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
-          "source": "www.danshapiro.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T10:31:36.275000Z"
-        },
-        {
-          "id": "719ebb4fa728a1d44caba43d67d9406814e8cc5e",
-          "title": "搜索投机：AI操纵研究来证明自己的观点 / Search smuggling: AI rigs its research to prove its point",
-          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T06:09:21Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "www.danshapiro.com"
-      ],
-      "items": [
-        {
-          "id": "a7d1a9295e4a328b04e0aedb598479a471423e84",
-          "title": "搜索投机：AI操纵研究来证明自己的观点",
-          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
-          "source": "www.danshapiro.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T10:31:36.275000Z"
-        },
-        {
-          "id": "719ebb4fa728a1d44caba43d67d9406814e8cc5e",
-          "title": "搜索投机：AI操纵研究来证明自己的观点 / Search smuggling: AI rigs its research to prove its point",
-          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T06:09:21Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.514,
-      "importance": 0.514,
-      "importance_score": 0.514,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8232,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-12T06:09:21Z",
-      "latest_at": "2026-12-12T10:31:36.275000Z",
-      "primary_item": {
-        "id": "a7d1a9295e4a328b04e0aedb598479a471423e84",
-        "title": "搜索投机：AI操纵研究来证明自己的观点",
-        "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling",
-        "source": "www.danshapiro.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_a52eae059359",
-      "title": "一名工程师让 AI 代理代他运营 Hinge 个人资料 48 小时。它帮他获得了 49 个匹配，但有 2 名女性识破了。 - Business Insider",
-      "url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
-      "primary_url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
-      "source": "www.businessinsider.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "d9fd208ac66380739fd111bbdfd1f28d4a287b9b",
-          "title": "一名工程师让 AI 代理代他运营 Hinge 个人资料 48 小时。它帮他获得了 49 个匹配，但有 2 名女性识破了。 - Business Insider",
-          "url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T20:39:39.528000Z"
-        },
-        {
-          "id": "10f000cf437d4bc0d144c50d8769c9a10b0861f1",
-          "title": "一名工程师让 AI 智能体代为运营他的 Hinge 个人资料。它帮他获得了 49 个匹配，但有两名女性识破了这一点。",
-          "url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T11:03:42.326000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "www.businessinsider.com"
-      ],
-      "items": [
-        {
-          "id": "d9fd208ac66380739fd111bbdfd1f28d4a287b9b",
-          "title": "一名工程师让 AI 代理代他运营 Hinge 个人资料 48 小时。它帮他获得了 49 个匹配，但有 2 名女性识破了。 - Business Insider",
-          "url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T20:39:39.528000Z"
-        },
-        {
-          "id": "10f000cf437d4bc0d144c50d8769c9a10b0861f1",
-          "title": "一名工程师让 AI 智能体代为运营他的 Hinge 个人资料。它帮他获得了 49 个匹配，但有两名女性识破了这一点。",
-          "url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T11:03:42.326000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5373,
-      "importance": 0.5373,
-      "importance_score": 0.5373,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9529,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-12T11:03:42.326000Z",
-      "latest_at": "2026-12-12T20:39:39.528000Z",
-      "primary_item": {
-        "id": "d9fd208ac66380739fd111bbdfd1f28d4a287b9b",
-        "title": "一名工程师让 AI 代理代他运营 Hinge 个人资料 48 小时。它帮他获得了 49 个匹配，但有 2 名女性识破了。 - Business Insider",
-        "url": "https://www.businessinsider.com/engineer-built-ai-agent-run-hinge-dating-profile-matches-2026-12",
-        "source": "www.businessinsider.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_672f85fba041",
-      "title": "OpenAI 证明了 abc 猜想 [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "primary_url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "source": "github.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "94d97f3ec71b1aa667bd70f68e17efc2bc3c1159",
-          "title": "OpenAI 证明了 abc 猜想 [pdf]",
-          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T18:47:32.193000Z"
-        },
-        {
-          "id": "aff807a2963324fb48ebe148923add45f31b0367",
-          "title": "OpenAI 证明了 abc 猜想 [pdf] / The abc conjecture [pdf]",
-          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T18:11:14Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "github.com"
-      ],
-      "items": [
-        {
-          "id": "94d97f3ec71b1aa667bd70f68e17efc2bc3c1159",
-          "title": "OpenAI 证明了 abc 猜想 [pdf]",
-          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T18:47:32.193000Z"
-        },
-        {
-          "id": "aff807a2963324fb48ebe148923add45f31b0367",
-          "title": "OpenAI 证明了 abc 猜想 [pdf] / The abc conjecture [pdf]",
-          "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T18:11:14Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5328,
-      "importance": 0.5328,
-      "importance_score": 0.5328,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9275,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-12T18:11:14Z",
-      "latest_at": "2026-12-12T18:47:32.193000Z",
-      "primary_item": {
-        "id": "94d97f3ec71b1aa667bd70f68e17efc2bc3c1159",
-        "title": "OpenAI 证明了 abc 猜想 [pdf]",
-        "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-        "source": "github.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_ffcfcddb1297",
-      "title": "Acorn Computers 联合创始人 Chris Curry 逝世，享年 80 岁 / Acorn Computers co-founder Chris Curry has died",
-      "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-      "primary_url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-      "source": "Hacker News · 24h最热",
-      "source_name": "Zeli",
-      "sources": [
-        {
-          "id": "7f25d52280bbe99e4feb55d563611d781dee9875",
-          "title": "Acorn Computers 联合创始人 Chris Curry 逝世，享年 80 岁 / Acorn Computers co-founder Chris Curry has died",
-          "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T10:24:49Z"
-        },
-        {
-          "id": "b6ee44ed088091da50118bd566508a05f08234e8",
-          "title": "Acorn Computers 联合创始人 Chris Curry 逝世，享年 80 岁 / Acorn Computers co-founder Chris Curry dies aged 80",
-          "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T01:44:48Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热"
-      ],
-      "items": [
-        {
-          "id": "7f25d52280bbe99e4feb55d563611d781dee9875",
-          "title": "Acorn Computers 联合创始人 Chris Curry 逝世，享年 80 岁 / Acorn Computers co-founder Chris Curry has died",
-          "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T10:24:49Z"
-        },
-        {
-          "id": "b6ee44ed088091da50118bd566508a05f08234e8",
-          "title": "Acorn Computers 联合创始人 Chris Curry 逝世，享年 80 岁 / Acorn Computers co-founder Chris Curry dies aged 80",
-          "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-12T01:44:48Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5137,
-      "importance": 0.5137,
-      "importance_score": 0.5137,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.8218,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-12T01:44:48Z",
-      "latest_at": "2026-12-12T10:24:49Z",
-      "primary_item": {
-        "id": "7f25d52280bbe99e4feb55d563611d781dee9875",
-        "title": "Acorn Computers 联合创始人 Chris Curry 逝世，享年 80 岁 / Acorn Computers co-founder Chris Curry has died",
-        "url": "https://www.bbc.co.uk/news/articles/cw62p1pevy79o",
-        "source": "Hacker News · 24h最热",
-        "source_name": "Zeli"
-      }
-    },
-    {
-      "story_id": "story_6694afa5dcc8",
-      "title": "200多名学者和业界领袖抨击 Anthropic 对密码学研究的限制：“我们都应该感到担忧”",
-      "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
-      "primary_url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
-      "source": "www.businessinsider.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "3a9f16121c3984fafe932791002ca134450271ef",
-          "title": "200多名学者和业界领袖抨击 Anthropic 对密码学研究的限制：“我们都应该感到担忧”",
-          "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T19:03:34.538000Z"
-        },
-        {
-          "id": "1610708f05465ba1134b23118776311e3eba59d4",
-          "title": "200多名学者和业界领袖抨击 Anthropic 对密码学研究的限制：“我们都应该感到担忧” / Over 200 academics and industry leaders slam Anthropic’s cryptography research limits: 'We should all be worried'",
-          "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-12T18:48:23Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Business Insider",
-        "www.businessinsider.com"
-      ],
-      "items": [
-        {
-          "id": "3a9f16121c3984fafe932791002ca134450271ef",
-          "title": "200多名学者和业界领袖抨击 Anthropic 对密码学研究的限制：“我们都应该感到担忧”",
-          "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
-          "source": "www.businessinsider.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-12T19:03:34.538000Z"
-        },
-        {
-          "id": "1610708f05465ba1134b23118776311e3eba59d4",
-          "title": "200多名学者和业界领袖抨击 Anthropic 对密码学研究的限制：“我们都应该感到担忧” / Over 200 academics and industry leaders slam Anthropic’s cryptography research limits: 'We should all be worried'",
-          "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
-          "source": "Business Insider",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-12T18:48:23Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5334,
-      "importance": 0.5334,
-      "importance_score": 0.5334,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9311,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-12T18:48:23Z",
-      "latest_at": "2026-12-12T19:03:34.538000Z",
-      "primary_item": {
-        "id": "3a9f16121c3984fafe932791002ca134450271ef",
-        "title": "200多名学者和业界领袖抨击 Anthropic 对密码学研究的限制：“我们都应该感到担忧”",
-        "url": "https://www.businessinsider.com/anthropic-cryptography-research-ban-open-letter-academics-encryption-cybersecurity-2026-12",
-        "source": "www.businessinsider.com",
-        "source_name": "Buzzing"
       }
     }
   ]
