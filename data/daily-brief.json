@@ -1,106 +1,24 @@
 {
-  "generated_at": "2026-12-23T00:00:06.898829Z",
+  "generated_at": "2026-12-24T00:00:03.944565Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_c0efd3bb69fc",
-      "title": "OpenAI 安全案例方法的更新 / An update on OpenAI’s approach to safety cases",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "primary_url": "https://openai.com/index/openai-safety-cases-update",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "7573e0039aaed0bc95d5b770605d075eed2ef177",
-          "title": "OpenAI 安全案例方法的更新 / An update on OpenAI’s approach to safety cases",
-          "url": "https://openai.com/index/openai-safety-cases-update",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T12:00:00Z"
-        },
-        {
-          "id": "ab45d27ccbe766ddd7da5ffe0ac6abb7f8db84af",
-          "title": "OpenAI 安全案例方法的更新 / An update on OpenAI's approach to safety cases",
-          "url": "https://openai.com/index/openai-safety-cases-update",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-22T22:40:46Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "7573e0039aaed0bc95d5b770605d075eed2ef177",
-          "title": "OpenAI 安全案例方法的更新 / An update on OpenAI’s approach to safety cases",
-          "url": "https://openai.com/index/openai-safety-cases-update",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T12:00:00Z"
-        },
-        {
-          "id": "ab45d27ccbe766ddd7da5ffe0ac6abb7f8db84af",
-          "title": "OpenAI 安全案例方法的更新 / An update on OpenAI's approach to safety cases",
-          "url": "https://openai.com/index/openai-safety-cases-update",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-22T22:40:46Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.8484,
-      "importance": 0.8484,
-      "importance_score": 0.8484,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.91,
-        "recency": 0.8409,
-        "story_heat": 0.25
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "multi_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T12:00:00Z",
-      "latest_at": "2026-12-22T22:40:46Z",
-      "primary_item": {
-        "id": "7573e0039aaed0bc95d5b770605d075eed2ef177",
-        "title": "OpenAI 安全案例方法的更新 / An update on OpenAI’s approach to safety cases",
-        "url": "https://openai.com/index/openai-safety-cases-update",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_37802988b772",
-      "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
-      "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
-      "primary_url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+      "story_id": "story_693befc70075",
+      "title": "秘密扫描添加了 CrowdStrike 和 GoDaddy 探测器 / Secret scanning adds CrowdStrike and GoDaddy detectors",
+      "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
+      "primary_url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
       "source": "GitHub Changelog",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "ca3ff4ebc6457ffc2e04baa3c58d22906a1143c9",
-          "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
-          "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+          "id": "1388d64325efa2acaf1f3951d7ea668636f8567f",
+          "title": "秘密扫描添加了 CrowdStrike 和 GoDaddy 探测器 / Secret scanning adds CrowdStrike and GoDaddy detectors",
+          "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-22T17:07:53Z"
+          "published_at": "2026-12-23T18:35:45Z"
         }
       ],
       "source_count": 1,
@@ -109,26 +27,26 @@
       ],
       "items": [
         {
-          "id": "ca3ff4ebc6457ffc2e04baa3c58d22906a1143c9",
-          "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
-          "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+          "id": "1388d64325efa2acaf1f3951d7ea668636f8567f",
+          "title": "秘密扫描添加了 CrowdStrike 和 GoDaddy 探测器 / Secret scanning adds CrowdStrike and GoDaddy detectors",
+          "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
           "source": "GitHub Changelog",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-22T17:07:53Z"
+          "published_at": "2026-12-23T18:35:45Z"
         }
       ],
       "item_count": 1,
       "duplicate_count": 1,
-      "score": 0.827,
-      "importance": 0.827,
-      "importance_score": 0.827,
+      "score": 0.8305,
+      "importance": 0.8305,
+      "importance_score": 0.8305,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
-        "recency": 0.9055,
+        "recency": 0.9249,
         "story_heat": 0.0
       },
       "category": "official",
@@ -137,280 +55,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-22T17:07:53Z",
-      "latest_at": "2026-12-22T17:07:53Z",
+      "earliest_at": "2026-12-23T18:35:45Z",
+      "latest_at": "2026-12-23T18:35:45Z",
       "primary_item": {
-        "id": "ca3ff4ebc6457ffc2e04baa3c58d22906a1143c9",
-        "title": "秘密扫描增加了 Confluence 检测器 / Secret scanning adds a detector for Confluent",
-        "url": "https://blog.github.com/changelog/2026-12-22-secret-scanning-adds-a-detector-for-confluent",
+        "id": "1388d64325efa2acaf1f3951d7ea668636f8567f",
+        "title": "秘密扫描添加了 CrowdStrike 和 GoDaddy 探测器 / Secret scanning adds CrowdStrike and GoDaddy detectors",
+        "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors",
         "source": "GitHub Changelog",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_dbd5e947011a",
-      "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-      "primary_url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-      "source": "GitHub AI & ML",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "0730f4c08ce3881c7bbdf0ec5ebd19f0689607c5",
-          "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T16:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub AI & ML"
-      ],
-      "items": [
-        {
-          "id": "0730f4c08ce3881c7bbdf0ec5ebd19f0689607c5",
-          "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
-          "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-          "source": "GitHub AI & ML",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T16:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8244,
-      "importance": 0.8244,
-      "importance_score": 0.8244,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.8909,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T16:00:00Z",
-      "latest_at": "2026-12-22T16:00:00Z",
-      "primary_item": {
-        "id": "0730f4c08ce3881c7bbdf0ec5ebd19f0689607c5",
-        "title": "如果您的数据分析代理可以在请求之间学习怎么办？ / What if your data analytics agent can learn in between requests?",
-        "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
-        "source": "GitHub AI & ML",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_05b4320b4b5f",
-      "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-      "primary_url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-      "source": "Google DeepMind",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "a512cfa9ab4cd7061596df86010683aead5a94d9",
-          "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
-          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T14:02:46Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google DeepMind"
-      ],
-      "items": [
-        {
-          "id": "a512cfa9ab4cd7061596df86010683aead5a94d9",
-          "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
-          "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-          "source": "Google DeepMind",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T14:02:46Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8199,
-      "importance": 0.8199,
-      "importance_score": 0.8199,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.8661,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T14:02:46Z",
-      "latest_at": "2026-12-22T14:02:46Z",
-      "primary_item": {
-        "id": "a512cfa9ab4cd7061596df86010683aead5a94d9",
-        "title": "为人工智能代理带来实时安全监督 / Bringing real-time security oversight to AI agents",
-        "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
-        "source": "Google DeepMind",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_aeb6ccc70b9b",
-      "title": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "primary_url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "source": "OpenAI News",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "8b0dc8253468a5c87de48667624451b7851db458",
-          "title": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "url": "https://openai.com/index/chatgpt-financial-services-updates",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T19:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "OpenAI News"
-      ],
-      "items": [
-        {
-          "id": "8b0dc8253468a5c87de48667624451b7851db458",
-          "title": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "url": "https://openai.com/index/chatgpt-financial-services-updates",
-          "source": "OpenAI News",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T19:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8475,
-      "importance": 0.8475,
-      "importance_score": 0.8475,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.95,
-        "recency": 0.9303,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T19:00:00Z",
-      "latest_at": "2026-12-22T19:00:00Z",
-      "primary_item": {
-        "id": "8b0dc8253468a5c87de48667624451b7851db458",
-        "title": "新的金融服务 ChatGPT 通过 GPT-6.3 Astra 变得更加智能 / The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-        "url": "https://openai.com/index/chatgpt-financial-services-updates",
-        "source": "OpenAI News",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_c63d5b94e62b",
-      "title": "公共监控添加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
-      "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
-      "primary_url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
-      "source": "GitHub Changelog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "007b703168f18081473512740aeb2e83cf1676a0",
-          "title": "公共监控添加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
-          "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T17:03:34Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "GitHub Changelog"
-      ],
-      "items": [
-        {
-          "id": "007b703168f18081473512740aeb2e83cf1676a0",
-          "title": "公共监控添加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
-          "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
-          "source": "GitHub Changelog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-22T17:03:34Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8268,
-      "importance": 0.8268,
-      "importance_score": 0.8268,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.9046,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T17:03:34Z",
-      "latest_at": "2026-12-22T17:03:34Z",
-      "primary_item": {
-        "id": "007b703168f18081473512740aeb2e83cf1676a0",
-        "title": "公共监控添加了针对通用模式的警报 / Public monitoring adds alerts for generic patterns",
-        "url": "https://blog.github.com/changelog/2026-12-22-public-monitoring-adds-alerts-for-generic-patterns",
-        "source": "GitHub Changelog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_1db7ddd3f80b",
-      "title": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
-      "url": "https://www.aibase.com/news/33049",
-      "primary_url": "https://www.aibase.com/news/33049",
+      "story_id": "story_af760c83e7ce",
+      "title": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
+      "url": "https://www.aibase.com/news/33073",
+      "primary_url": "https://www.aibase.com/news/33073",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "35c5e469cd8e6fb955dd1ed9d325d2adca7cef9d",
-          "title": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
-          "url": "https://www.aibase.com/news/33049",
+          "id": "292c7f45a27eaab8fb7973764a2c2941db452624",
+          "title": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
+          "url": "https://www.aibase.com/news/33073",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T18:00:06.898829Z"
+          "published_at": "2026-12-23T18:00:03.944565Z"
         }
       ],
       "source_count": 1,
@@ -419,13 +89,13 @@
       ],
       "items": [
         {
-          "id": "35c5e469cd8e6fb955dd1ed9d325d2adca7cef9d",
-          "title": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
-          "url": "https://www.aibase.com/news/33049",
+          "id": "292c7f45a27eaab8fb7973764a2c2941db452624",
+          "title": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
+          "url": "https://www.aibase.com/news/33073",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T18:00:06.898829Z"
+          "published_at": "2026-12-23T18:00:03.944565Z"
         }
       ],
       "item_count": 1,
@@ -446,32 +116,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-22T18:00:06.898829Z",
-      "latest_at": "2026-12-22T18:00:06.898829Z",
+      "earliest_at": "2026-12-23T18:00:03.944565Z",
+      "latest_at": "2026-12-23T18:00:03.944565Z",
       "primary_item": {
-        "id": "35c5e469cd8e6fb955dd1ed9d325d2adca7cef9d",
-        "title": "AI 抢饭碗后税谁交？英国酝酿对 Token 征税，近半数民众赞成",
-        "url": "https://www.aibase.com/news/33049",
+        "id": "292c7f45a27eaab8fb7973764a2c2941db452624",
+        "title": "WhatsApp 封禁第三方 AI 引反垄断调查，Meta 在印度陷入口之争",
+        "url": "https://www.aibase.com/news/33073",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_74da4e3632e3",
-      "title": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
-      "url": "https://www.aibase.com/news/33050",
-      "primary_url": "https://www.aibase.com/news/33050",
+      "story_id": "story_dc5033d95f28",
+      "title": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
+      "url": "https://www.aibase.com/news/33071",
+      "primary_url": "https://www.aibase.com/news/33071",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "292e722062124dee65469e289474ed6ecfa773b7",
-          "title": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
-          "url": "https://www.aibase.com/news/33050",
+          "id": "c1c716872fdaab6688c35311f39163fdcbcfda4e",
+          "title": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
+          "url": "https://www.aibase.com/news/33071",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T18:00:06.898829Z"
+          "published_at": "2026-12-23T17:00:03.944565Z"
         }
       ],
       "source_count": 1,
@@ -480,74 +150,13 @@
       ],
       "items": [
         {
-          "id": "292e722062124dee65469e289474ed6ecfa773b7",
-          "title": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
-          "url": "https://www.aibase.com/news/33050",
+          "id": "c1c716872fdaab6688c35311f39163fdcbcfda4e",
+          "title": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
+          "url": "https://www.aibase.com/news/33071",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T18:00:06.898829Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.917,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-22T18:00:06.898829Z",
-      "latest_at": "2026-12-22T18:00:06.898829Z",
-      "primary_item": {
-        "id": "292e722062124dee65469e289474ed6ecfa773b7",
-        "title": "郑钦文投资具身智能赛道 中科第五纪连融两轮",
-        "url": "https://www.aibase.com/news/33050",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_144029059184",
-      "title": "杀回榜首！昆仑万维 Mureka V9.6 再夺 AI 音乐人声第一",
-      "url": "https://www.aibase.com/news/33047",
-      "primary_url": "https://www.aibase.com/news/33047",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "9d729ab2b0076b8b964408f885a34100ae3b395e",
-          "title": "杀回榜首！昆仑万维 Mureka V9.6 再夺 AI 音乐人声第一",
-          "url": "https://www.aibase.com/news/33047",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T17:00:06.898829Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "9d729ab2b0076b8b964408f885a34100ae3b395e",
-          "title": "杀回榜首！昆仑万维 Mureka V9.6 再夺 AI 音乐人声第一",
-          "url": "https://www.aibase.com/news/33047",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T17:00:06.898829Z"
+          "published_at": "2026-12-23T17:00:03.944565Z"
         }
       ],
       "item_count": 1,
@@ -568,32 +177,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-22T17:00:06.898829Z",
-      "latest_at": "2026-12-22T17:00:06.898829Z",
+      "earliest_at": "2026-12-23T17:00:03.944565Z",
+      "latest_at": "2026-12-23T17:00:03.944565Z",
       "primary_item": {
-        "id": "9d729ab2b0076b8b964408f885a34100ae3b395e",
-        "title": "杀回榜首！昆仑万维 Mureka V9.6 再夺 AI 音乐人声第一",
-        "url": "https://www.aibase.com/news/33047",
+        "id": "c1c716872fdaab6688c35311f39163fdcbcfda4e",
+        "title": "ChatGPT Dots 能跟会了：不进会场录音转写，还能顺手起草报价单",
+        "url": "https://www.aibase.com/news/33071",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_335b230967be",
-      "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
-      "url": "https://www.aibase.com/news/33045",
-      "primary_url": "https://www.aibase.com/news/33045",
+      "story_id": "story_cbdf202e4a7b",
+      "title": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
+      "url": "https://www.aibase.com/news/33070",
+      "primary_url": "https://www.aibase.com/news/33070",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "aa8b089737087227316157cc050cb9b0f3cd8196",
-          "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
-          "url": "https://www.aibase.com/news/33045",
+          "id": "9a42d94b97ac68d751103405ebdc16e134b2270c",
+          "title": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
+          "url": "https://www.aibase.com/news/33070",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T16:00:06.898829Z"
+          "published_at": "2026-12-23T16:00:03.944565Z"
         }
       ],
       "source_count": 1,
@@ -602,13 +211,13 @@
       ],
       "items": [
         {
-          "id": "aa8b089737087227316157cc050cb9b0f3cd8196",
-          "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
-          "url": "https://www.aibase.com/news/33045",
+          "id": "9a42d94b97ac68d751103405ebdc16e134b2270c",
+          "title": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
+          "url": "https://www.aibase.com/news/33070",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T16:00:06.898829Z"
+          "published_at": "2026-12-23T16:00:03.944565Z"
         }
       ],
       "item_count": 1,
@@ -628,465 +237,1284 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-22T16:00:06.898829Z",
-      "latest_at": "2026-12-22T16:00:06.898829Z",
+      "earliest_at": "2026-12-23T16:00:03.944565Z",
+      "latest_at": "2026-12-23T16:00:03.944565Z",
       "primary_item": {
-        "id": "aa8b089737087227316157cc050cb9b0f3cd8196",
-        "title": "AI 助攻黑客翻倍！欧洲央行喊话备点现金防断网",
-        "url": "https://www.aibase.com/news/33045",
+        "id": "9a42d94b97ac68d751103405ebdc16e134b2270c",
+        "title": "Copilot 迎进 Claude 5.6 双雄，办公套件多模型混战升级",
+        "url": "https://www.aibase.com/news/33070",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_d788d6201efd",
-      "title": "Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元",
-      "url": "https://www.aibase.com/news/33046",
-      "primary_url": "https://www.aibase.com/news/33046",
-      "source": "AIbase",
-      "source_name": "AIbase",
+      "story_id": "story_2df82173bb28",
+      "title": "DeepSeek 开源了支撑自家大规模线上服务的推理框架 DeepInfer。看似庞大的 344MB 代码仓库，真正需要重点阅读的 Python 主体代码却只有 2.7MB。作者从一句提示词的处理过程入手，带大家顺着源码理解文字如何被拆分、编码，再送入推理引擎。即使本地没有显卡，也能跟着学习大模型背后的工程实现。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+      "primary_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+      "source": "社区更新 · 2026-12-23",
+      "source_name": "WaytoAGI",
       "sources": [
         {
-          "id": "72ce2da1b5bb1ee28971eac1055c6b667bf77f65",
-          "title": "Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元",
-          "url": "https://www.aibase.com/news/33046",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T16:00:06.898829Z"
+          "id": "8a0e6e1952aa73bacf383f8329b0b703946b3b75",
+          "title": "AI 产品演示时效果惊艳，一接入企业真实的业务系统却处处碰壁。为了解决这个问题，越来越多人开始关注 FDE（前置部署工程师）这一岗位。他们既要懂技术，也要深入客户业务，推动 AI 产品真正落地。作者整理了一份包含 15 个学习阶段的 FDE 成长路线图，每个主题都配有免费学习资料。想转型 AI 应用开发的朋友，可以对照这份清单查漏补缺。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-24T00:00:03.944565Z"
+        },
+        {
+          "id": "7d97dd0bbc68e6a3f8b42394875d099f2d177446",
+          "title": "DeepSeek 开源了支撑自家大规模线上服务的推理框架 DeepInfer。看似庞大的 344MB 代码仓库，真正需要重点阅读的 Python 主体代码却只有 2.7MB。作者从一句提示词的处理过程入手，带大家顺着源码理解文字如何被拆分、编码，再送入推理引擎。即使本地没有显卡，也能跟着学习大模型背后的工程实现。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-24T00:00:03.944565Z"
+        },
+        {
+          "id": "3d96ce4cacb4abed39cb0c618cb988c660ce23e3",
+          "title": "作者把自己儿子暑假做的交互网页交给AI，做出了一套包含66秒 3D 讲题微课、海报和PPT的完整课件。通过代码生成动画，让抽象的几何推导过程直观呈现，发现错误还能局部修改，无需重新生成。文中附有完整提示词、成品展示和踩坑记录，除了老师和家长，经常做工作汇报、产品演示的朋友也能从中找到灵感。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-24T00:00:03.944565Z"
+        },
+        {
+          "id": "e6d4ce9e03cc2c2670d81199164169264c166006",
+          "title": "最近在海外刷屏的弧线转场短片，甚至连 Claude 新模型的发布视频都用上了这种构图。只要让不同画面的主体轮廓沿着同一条圆弧排列，就能实现丝滑转场。冷逸用 TapNow 实测了 8 种热门 AI 视频玩法，从城市宣传片到格斗场面、30 秒一镜到底的雪崩大片，完整展示了如何让多个 AI 分工完成分镜设计、素材生成、配乐和剪辑。每个案例都附有成片、制作过程和完整提示词，想找视频创作灵感的朋友可以直接拿去试试！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-24T00:00:03.944565Z"
+        },
+        {
+          "id": "92de64adf2b1f5baadb5619575da60758144087f",
+          "title": "有没有发现，用 AI 查资料、解决问题的速度越来越快，但离开 AI，自己好像还是什么都不会？获取知识和真正掌握知识之间，还有很长一段距离。作者分享了一套利用 AI 快速进入陌生领域的六阶段学习法。从搭建知识地图、筛选最值得学习的 20% 核心知识，到通过真实项目练习、查漏补缺，逐步培养独立解决问题的能力。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-24T00:00:03.944565Z"
+        },
+        {
+          "id": "9de648fac17658d1411bab91fdd8b7528fcece48",
+          "title": "编程跑分超过了 GPT-6.3 Astra 的 Claude 5.6，能复刻此前那些刷屏的神级玩法吗？卡尔实测了 15 个案例，其中 6 个与 Astra 正面对比，结果却和跑分榜上的表现有些出入。最让人惊喜的是，免费版 Sonnet 5.6 仅用 22 分钟就做出了一款颇有《跑跑卡丁车》味道的网页游戏。文中附有完整提示词和成品演示，一起来看看！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-24T00:00:03.944565Z"
+        },
+        {
+          "id": "17670fe979e375b116b444b4fc2f1ac714be133e",
+          "title": "过去，Google DeepMind发布两代前沿模型要间隔 200 多天，如今却在 28 天内接连发布两款。谷歌的 AI 研发速度为什么突然变得这么快？宝玉整理了 Gemini 两位核心负责人在 a16z 播客中的深度访谈，揭秘谷歌如何通过研发团队协同、10 万名工程师及各岗位员工参与内测，将反馈周期从几个月缩短至一周。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-24T00:00:03.944565Z"
         }
       ],
-      "source_count": 1,
+      "source_count": 7,
       "source_names": [
-        "AIbase"
+        "社区更新 · 2026-12-23"
       ],
       "items": [
         {
-          "id": "72ce2da1b5bb1ee28971eac1055c6b667bf77f65",
-          "title": "Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元",
-          "url": "https://www.aibase.com/news/33046",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T16:00:06.898829Z"
+          "id": "8a0e6e1952aa73bacf383f8329b0b703946b3b75",
+          "title": "AI 产品演示时效果惊艳，一接入企业真实的业务系统却处处碰壁。为了解决这个问题，越来越多人开始关注 FDE（前置部署工程师）这一岗位。他们既要懂技术，也要深入客户业务，推动 AI 产品真正落地。作者整理了一份包含 15 个学习阶段的 FDE 成长路线图，每个主题都配有免费学习资料。想转型 AI 应用开发的朋友，可以对照这份清单查漏补缺。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-24T00:00:03.944565Z"
+        },
+        {
+          "id": "7d97dd0bbc68e6a3f8b42394875d099f2d177446",
+          "title": "DeepSeek 开源了支撑自家大规模线上服务的推理框架 DeepInfer。看似庞大的 344MB 代码仓库，真正需要重点阅读的 Python 主体代码却只有 2.7MB。作者从一句提示词的处理过程入手，带大家顺着源码理解文字如何被拆分、编码，再送入推理引擎。即使本地没有显卡，也能跟着学习大模型背后的工程实现。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-24T00:00:03.944565Z"
+        },
+        {
+          "id": "3d96ce4cacb4abed39cb0c618cb988c660ce23e3",
+          "title": "作者把自己儿子暑假做的交互网页交给AI，做出了一套包含66秒 3D 讲题微课、海报和PPT的完整课件。通过代码生成动画，让抽象的几何推导过程直观呈现，发现错误还能局部修改，无需重新生成。文中附有完整提示词、成品展示和踩坑记录，除了老师和家长，经常做工作汇报、产品演示的朋友也能从中找到灵感。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-24T00:00:03.944565Z"
+        },
+        {
+          "id": "e6d4ce9e03cc2c2670d81199164169264c166006",
+          "title": "最近在海外刷屏的弧线转场短片，甚至连 Claude 新模型的发布视频都用上了这种构图。只要让不同画面的主体轮廓沿着同一条圆弧排列，就能实现丝滑转场。冷逸用 TapNow 实测了 8 种热门 AI 视频玩法，从城市宣传片到格斗场面、30 秒一镜到底的雪崩大片，完整展示了如何让多个 AI 分工完成分镜设计、素材生成、配乐和剪辑。每个案例都附有成片、制作过程和完整提示词，想找视频创作灵感的朋友可以直接拿去试试！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-24T00:00:03.944565Z"
+        },
+        {
+          "id": "92de64adf2b1f5baadb5619575da60758144087f",
+          "title": "有没有发现，用 AI 查资料、解决问题的速度越来越快，但离开 AI，自己好像还是什么都不会？获取知识和真正掌握知识之间，还有很长一段距离。作者分享了一套利用 AI 快速进入陌生领域的六阶段学习法。从搭建知识地图、筛选最值得学习的 20% 核心知识，到通过真实项目练习、查漏补缺，逐步培养独立解决问题的能力。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-24T00:00:03.944565Z"
+        },
+        {
+          "id": "9de648fac17658d1411bab91fdd8b7528fcece48",
+          "title": "编程跑分超过了 GPT-6.3 Astra 的 Claude 5.6，能复刻此前那些刷屏的神级玩法吗？卡尔实测了 15 个案例，其中 6 个与 Astra 正面对比，结果却和跑分榜上的表现有些出入。最让人惊喜的是，免费版 Sonnet 5.6 仅用 22 分钟就做出了一款颇有《跑跑卡丁车》味道的网页游戏。文中附有完整提示词和成品演示，一起来看看！",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-24T00:00:03.944565Z"
+        },
+        {
+          "id": "17670fe979e375b116b444b4fc2f1ac714be133e",
+          "title": "过去，Google DeepMind发布两代前沿模型要间隔 200 多天，如今却在 28 天内接连发布两款。谷歌的 AI 研发速度为什么突然变得这么快？宝玉整理了 Gemini 两位核心负责人在 a16z 播客中的深度访谈，揭秘谷歌如何通过研发团队协同、10 万名工程师及各岗位员工参与内测，将反馈周期从几个月缩短至一周。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-23",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-24T00:00:03.944565Z"
         }
       ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.748,
-      "importance": 0.748,
-      "importance_score": 0.748,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8909,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-22T16:00:06.898829Z",
-      "latest_at": "2026-12-22T16:00:06.898829Z",
-      "primary_item": {
-        "id": "72ce2da1b5bb1ee28971eac1055c6b667bf77f65",
-        "title": "Gamehaus披露Anamana运营数据:AI短剧发行超240部，11月流水破180万美元",
-        "url": "https://www.aibase.com/news/33046",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_5911c77f6201",
-      "title": "不到 20 分钟练成弹琴片段？GPT-Ada 机器人演示揭秘",
-      "url": "https://www.aibase.com/news/33044",
-      "primary_url": "https://www.aibase.com/news/33044",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "3d7e83637d6f14ef5ed1ac8399422daba3553957",
-          "title": "不到 20 分钟练成弹琴片段？GPT-Ada 机器人演示揭秘",
-          "url": "https://www.aibase.com/news/33044",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T16:00:06.898829Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "3d7e83637d6f14ef5ed1ac8399422daba3553957",
-          "title": "不到 20 分钟练成弹琴片段？GPT-Ada 机器人演示揭秘",
-          "url": "https://www.aibase.com/news/33044",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-22T16:00:06.898829Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.748,
-      "importance": 0.748,
-      "importance_score": 0.748,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.8909,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance"
-      ],
-      "earliest_at": "2026-12-22T16:00:06.898829Z",
-      "latest_at": "2026-12-22T16:00:06.898829Z",
-      "primary_item": {
-        "id": "3d7e83637d6f14ef5ed1ac8399422daba3553957",
-        "title": "不到 20 分钟练成弹琴片段？GPT-Ada 机器人演示揭秘",
-        "url": "https://www.aibase.com/news/33044",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_5d946535ff75",
-      "title": "AI对气候的影响比此前所知的更糟",
-      "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "primary_url": "https://skepticalscience.com/ai-worse-for-climate.html",
-      "source": "skepticalscience.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "45298f1d4d5a4fb8eb7cba41f7e3149f658af2da",
-          "title": "AI对气候的影响比此前所知的更糟",
-          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-          "source": "skepticalscience.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-22T22:08:01.258000Z"
-        },
-        {
-          "id": "ddd272ad4d95fc48f5e516800cddff3badfbd45d",
-          "title": "AI对气候的影响比此前所知的更糟 / AI is worse for the climate than previously known",
-          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T21:02:33Z"
-        },
-        {
-          "id": "dfd8f40d06b6c3ee5328b83539a94abb65b6b6bb",
-          "title": "人工智能对气候的影响比之前已知的更严重 / AI is worse for the climate than previously known",
-          "url": "https://news.ycombinator.com/item?id=51013474",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T21:02:33Z"
-        },
-        {
-          "id": "fb0f3be1df5b8031000ed0fae9ceecbd925d7351",
-          "title": "AI对气候的影响比此前所知的更糟 / AI is worse for the climate than previously known, studies find",
-          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-22T21:02:33Z"
-        }
-      ],
-      "source_count": 4,
-      "source_names": [
-        "Hacker News",
-        "Hacker News · 24h最热",
-        "hackernews",
-        "skepticalscience.com"
-      ],
-      "items": [
-        {
-          "id": "45298f1d4d5a4fb8eb7cba41f7e3149f658af2da",
-          "title": "AI对气候的影响比此前所知的更糟",
-          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-          "source": "skepticalscience.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-22T22:08:01.258000Z"
-        },
-        {
-          "id": "ddd272ad4d95fc48f5e516800cddff3badfbd45d",
-          "title": "AI对气候的影响比此前所知的更糟 / AI is worse for the climate than previously known",
-          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T21:02:33Z"
-        },
-        {
-          "id": "dfd8f40d06b6c3ee5328b83539a94abb65b6b6bb",
-          "title": "人工智能对气候的影响比之前已知的更严重 / AI is worse for the climate than previously known",
-          "url": "https://news.ycombinator.com/item?id=51013474",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T21:02:33Z"
-        },
-        {
-          "id": "fb0f3be1df5b8031000ed0fae9ceecbd925d7351",
-          "title": "AI对气候的影响比此前所知的更糟 / AI is worse for the climate than previously known, studies find",
-          "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-22T21:02:33Z"
-        }
-      ],
-      "item_count": 4,
-      "duplicate_count": 4,
-      "score": 0.591,
-      "importance": 0.591,
-      "importance_score": 0.591,
+      "item_count": 7,
+      "duplicate_count": 7,
+      "score": 0.6775,
+      "importance": 0.6775,
+      "importance_score": 0.6775,
       "importance_label": "多源热议",
       "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9734,
-        "story_heat": 0.75
+        "editorial": 0.4824,
+        "source_tier": 0.54,
+        "ai_relevance": 0.67,
+        "recency": 1.0,
+        "story_heat": 1.0
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-22T21:02:33Z",
-      "latest_at": "2026-12-22T22:08:01.258000Z",
+      "earliest_at": "2026-12-24T00:00:03.944565Z",
+      "latest_at": "2026-12-24T00:00:03.944565Z",
       "primary_item": {
-        "id": "45298f1d4d5a4fb8eb7cba41f7e3149f658af2da",
-        "title": "AI对气候的影响比此前所知的更糟",
-        "url": "https://skepticalscience.com/ai-worse-for-climate.html",
-        "source": "skepticalscience.com",
-        "source_name": "Buzzing"
+        "id": "7d97dd0bbc68e6a3f8b42394875d099f2d177446",
+        "title": "DeepSeek 开源了支撑自家大规模线上服务的推理框架 DeepInfer。看似庞大的 344MB 代码仓库，真正需要重点阅读的 Python 主体代码却只有 2.7MB。作者从一句提示词的处理过程入手，带大家顺着源码理解文字如何被拆分、编码，再送入推理引擎。即使本地没有显卡，也能跟着学习大模型背后的工程实现。",
+        "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+        "source": "社区更新 · 2026-12-23",
+        "source_name": "WaytoAGI"
       }
     },
     {
-      "story_id": "story_eabb91c16847",
-      "title": "我不同意由人工智能公司统治",
-      "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
-      "primary_url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
-      "source": "humanparadox.org",
+      "story_id": "story_83102bd7d2b3",
+      "title": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
+      "url": "https://www.aibase.com/news/33068",
+      "primary_url": "https://www.aibase.com/news/33068",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "b7aa3381bb3391a09a376db938ef0166ae776697",
+          "title": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
+          "url": "https://www.aibase.com/news/33068",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T16:00:03.944565Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "b7aa3381bb3391a09a376db938ef0166ae776697",
+          "title": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
+          "url": "https://www.aibase.com/news/33068",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T16:00:03.944565Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.748,
+      "importance": 0.748,
+      "importance_score": 0.748,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8909,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-23T16:00:03.944565Z",
+      "latest_at": "2026-12-23T16:00:03.944565Z",
+      "primary_item": {
+        "id": "b7aa3381bb3391a09a376db938ef0166ae776697",
+        "title": "Kimi 给全体会员重置周额度，百万上下文模型敞开用",
+        "url": "https://www.aibase.com/news/33068",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_ed787b969499",
+      "title": "Anthropic 的人工智能代理“影子公司”表明，未来的工作可能会变得多么奇怪 / Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+      "primary_url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+      "source": "The Decoder AI News",
+      "source_name": "Curated Media",
+      "sources": [
+        {
+          "id": "8e8c397312b13ed17ca8b618a59929081807e1e1",
+          "title": "Anthropic 的人工智能代理“影子公司”表明，未来的工作可能会变得多么奇怪 / Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+          "source": "The Decoder AI News",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-23T20:23:10Z"
+        },
+        {
+          "id": "2d4deb2b138b04cbec15f1bcffd60af0a2bfb454",
+          "title": "Anthropic 的 AI 代理“影子公司” / Anthropic's \"shadow company\" of AI agents",
+          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T20:58:30Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "The Decoder AI News"
+      ],
+      "items": [
+        {
+          "id": "8e8c397312b13ed17ca8b618a59929081807e1e1",
+          "title": "Anthropic 的人工智能代理“影子公司”表明，未来的工作可能会变得多么奇怪 / Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+          "source": "The Decoder AI News",
+          "source_name": "Curated Media",
+          "site_id": "curated_media",
+          "published_at": "2026-12-23T20:23:10Z"
+        },
+        {
+          "id": "2d4deb2b138b04cbec15f1bcffd60af0a2bfb454",
+          "title": "Anthropic 的 AI 代理“影子公司” / Anthropic's \"shadow company\" of AI agents",
+          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T20:58:30Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.6521,
+      "importance": 0.6521,
+      "importance_score": 0.6521,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.5688,
+        "source_tier": 0.58,
+        "ai_relevance": 0.79,
+        "recency": 0.9491,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T20:23:10Z",
+      "latest_at": "2026-12-23T20:58:30Z",
+      "primary_item": {
+        "id": "8e8c397312b13ed17ca8b618a59929081807e1e1",
+        "title": "Anthropic 的人工智能代理“影子公司”表明，未来的工作可能会变得多么奇怪 / Anthropic's \"shadow company\" of AI agents shows just how weird the future of work could get",
+        "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get",
+        "source": "The Decoder AI News",
+        "source_name": "Curated Media"
+      }
+    },
+    {
+      "story_id": "story_b615584b7e84",
+      "title": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
+      "url": "https://www.aibase.com/news/33069",
+      "primary_url": "https://www.aibase.com/news/33069",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "295ecdf1fbb780144368b39eb7189c3617215fcd",
+          "title": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
+          "url": "https://www.aibase.com/news/33069",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T16:00:03.944565Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "295ecdf1fbb780144368b39eb7189c3617215fcd",
+          "title": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
+          "url": "https://www.aibase.com/news/33069",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T16:00:03.944565Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.748,
+      "importance": 0.748,
+      "importance_score": 0.748,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8909,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-23T16:00:03.944565Z",
+      "latest_at": "2026-12-23T16:00:03.944565Z",
+      "primary_item": {
+        "id": "295ecdf1fbb780144368b39eb7189c3617215fcd",
+        "title": "微软 Copilot 接入 Anthropic Claude Opus5.6与 Sonnet5.6，覆盖 Office 核心组件",
+        "url": "https://www.aibase.com/news/33069",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_84260fd3f49b",
+      "title": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
+      "url": "https://www.aibase.com/news/33066",
+      "primary_url": "https://www.aibase.com/news/33066",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "2e21be713a3d6661a173ad8a59e7d9f724d173b5",
+          "title": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
+          "url": "https://www.aibase.com/news/33066",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T16:00:03.944565Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "2e21be713a3d6661a173ad8a59e7d9f724d173b5",
+          "title": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
+          "url": "https://www.aibase.com/news/33066",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T16:00:03.944565Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.748,
+      "importance": 0.748,
+      "importance_score": 0.748,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8909,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-23T16:00:03.944565Z",
+      "latest_at": "2026-12-23T16:00:03.944565Z",
+      "primary_item": {
+        "id": "2e21be713a3d6661a173ad8a59e7d9f724d173b5",
+        "title": "百万上下文上新次日，Kimi 给会员“加餐”推 K3.2Flash",
+        "url": "https://www.aibase.com/news/33066",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_01ede49ba266",
+      "title": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
+      "url": "https://www.aibase.com/news/33067",
+      "primary_url": "https://www.aibase.com/news/33067",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "4715a42f3803aca832db2d5155020096dff34b5e",
+          "title": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
+          "url": "https://www.aibase.com/news/33067",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T16:00:03.944565Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "4715a42f3803aca832db2d5155020096dff34b5e",
+          "title": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
+          "url": "https://www.aibase.com/news/33067",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-23T16:00:03.944565Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.748,
+      "importance": 0.748,
+      "importance_score": 0.748,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8909,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-23T16:00:03.944565Z",
+      "latest_at": "2026-12-23T16:00:03.944565Z",
+      "primary_item": {
+        "id": "4715a42f3803aca832db2d5155020096dff34b5e",
+        "title": "纳入纳指 100 后连跌两日，Anthropic 累跌 11% 创上市最差表现",
+        "url": "https://www.aibase.com/news/33067",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_295ceaae4699",
+      "title": "审计人员得以一窥 Anthropic 内部情况，出来后心有余悸",
+      "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+      "primary_url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+      "source": "www.theatlantic.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "027d67a124d476652157bbea200e1ffaf264cbed",
-          "title": "我不同意由人工智能公司统治",
-          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
-          "source": "humanparadox.org",
+          "id": "d89ead95fa1a24a021663160f66e4e82dd59c657",
+          "title": "审计人员得以一窥 Anthropic 内部情况，出来后心有余悸",
+          "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+          "source": "www.theatlantic.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-22T22:39:37.398000Z"
+          "published_at": "2026-12-23T20:47:48.698000Z"
         },
         {
-          "id": "0ca6a7f408bf02e402f71acd895be1698850d78b",
-          "title": "我不同意由人工智能公司统治 / I do not consent to be governed by AI corporations",
-          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
+          "id": "b020af3110e89054bc83fb5e77c923e7cd4252b4",
+          "title": "一窥 Anthropic 防御体系，令人不安 / Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+          "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-22T19:28:08Z"
+          "published_at": "2026-12-23T19:02:35Z"
         },
         {
-          "id": "0532c8f76c310cb5a43278ec07d633572581145e",
-          "title": "我不同意接受人工智能公司的管辖 / I do not consent to be governed by AI corporations",
-          "url": "https://news.ycombinator.com/item?id=51011848",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T19:28:08Z"
+          "id": "d21bec2c92e007c0643f293884502d8ec376cecd",
+          "title": "一窥 Anthropic 防御体系，令人不安",
+          "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+          "source": "www.theatlantic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T17:35:43.986000Z"
         }
       ],
       "source_count": 3,
       "source_names": [
         "Hacker News · 24h最热",
-        "hackernews",
-        "humanparadox.org"
+        "www.theatlantic.com"
       ],
       "items": [
         {
-          "id": "027d67a124d476652157bbea200e1ffaf264cbed",
-          "title": "我不同意由人工智能公司统治",
-          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
-          "source": "humanparadox.org",
+          "id": "d89ead95fa1a24a021663160f66e4e82dd59c657",
+          "title": "审计人员得以一窥 Anthropic 内部情况，出来后心有余悸",
+          "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+          "source": "www.theatlantic.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-22T22:39:37.398000Z"
+          "published_at": "2026-12-23T20:47:48.698000Z"
         },
         {
-          "id": "0ca6a7f408bf02e402f71acd895be1698850d78b",
-          "title": "我不同意由人工智能公司统治 / I do not consent to be governed by AI corporations",
-          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
+          "id": "b020af3110e89054bc83fb5e77c923e7cd4252b4",
+          "title": "一窥 Anthropic 防御体系，令人不安 / Auditors Got a Peek Inside Anthropic. They Came Away Spooked",
+          "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-22T19:28:08Z"
+          "published_at": "2026-12-23T19:02:35Z"
         },
         {
-          "id": "0532c8f76c310cb5a43278ec07d633572581145e",
-          "title": "我不同意接受人工智能公司的管辖 / I do not consent to be governed by AI corporations",
-          "url": "https://news.ycombinator.com/item?id=51011848",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T19:28:08Z"
+          "id": "d21bec2c92e007c0643f293884502d8ec376cecd",
+          "title": "一窥 Anthropic 防御体系，令人不安",
+          "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+          "source": "www.theatlantic.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T17:35:43.986000Z"
         }
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5673,
-      "importance": 0.5673,
-      "importance_score": 0.5673,
+      "score": 0.5627,
+      "importance": 0.5627,
+      "importance_score": 0.5627,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9808,
+        "recency": 0.9548,
         "story_heat": 0.5
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-22T19:28:08Z",
-      "latest_at": "2026-12-22T22:39:37.398000Z",
+      "earliest_at": "2026-12-23T17:35:43.986000Z",
+      "latest_at": "2026-12-23T20:47:48.698000Z",
       "primary_item": {
-        "id": "027d67a124d476652157bbea200e1ffaf264cbed",
-        "title": "我不同意由人工智能公司统治",
-        "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations",
-        "source": "humanparadox.org",
+        "id": "d89ead95fa1a24a021663160f66e4e82dd59c657",
+        "title": "审计人员得以一窥 Anthropic 内部情况，出来后心有余悸",
+        "url": "https://www.theatlantic.com/technology/2026/12/metr-anthropic-audit/689943",
+        "source": "www.theatlantic.com",
         "source_name": "Buzzing"
       }
     },
     {
-      "story_id": "story_bc5ac5f251f8",
-      "title": "Google让Gemini重回前沿",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-      "primary_url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-      "source": "blog.google",
+      "story_id": "story_dece009a35fa",
+      "title": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+      "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+      "primary_url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+      "source": "www.adriankrebs.ch",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "047bdc50a8d26f4f81a741cf098f191f122efc57",
-          "title": "Google让Gemini重回前沿",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-          "source": "blog.google",
+          "id": "e32bc9a63c5cd578f3992fcc647e3ced1086e1c1",
+          "title": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+          "source": "www.adriankrebs.ch",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-22T22:23:46.399000Z"
+          "published_at": "2026-12-23T19:43:36.653000Z"
         },
         {
-          "id": "98ff5e84754d4f7b40b74685548248e002d12baf",
-          "title": "Google让Gemini重回前沿 / Google got Gemini back to the frontier",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+          "id": "1d41b3e32b837687662a2be2b1ef73a6bd1f2647",
+          "title": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向 / Show HN: Tracking HN sentiment on AI labs and their models",
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-22T19:47:35Z"
+          "published_at": "2026-12-23T17:46:50Z"
         },
         {
-          "id": "e250af9d268ded33144b0ece9472f0c0399b42b7",
-          "title": "谷歌让 Gemini 重返前沿 / Google got Gemini back to the frontier",
-          "url": "https://news.ycombinator.com/item?id=51012173",
+          "id": "ea084cde9f2ddb1fd0cb989a9c385058b6a920c8",
+          "title": "Show HN：跟踪 HN 对 AI 实验室及其模型的情绪 / Show HN: Tracking HN sentiment on AI labs and their models",
+          "url": "https://news.ycombinator.com/item?id=51026332",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-22T19:47:35Z"
+          "published_at": "2026-12-23T17:46:50Z"
         }
       ],
       "source_count": 3,
       "source_names": [
         "Hacker News · 24h最热",
-        "blog.google",
+        "hackernews",
+        "www.adriankrebs.ch"
+      ],
+      "items": [
+        {
+          "id": "e32bc9a63c5cd578f3992fcc647e3ced1086e1c1",
+          "title": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+          "source": "www.adriankrebs.ch",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T19:43:36.653000Z"
+        },
+        {
+          "id": "1d41b3e32b837687662a2be2b1ef73a6bd1f2647",
+          "title": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向 / Show HN: Tracking HN sentiment on AI labs and their models",
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-23T17:46:50Z"
+        },
+        {
+          "id": "ea084cde9f2ddb1fd0cb989a9c385058b6a920c8",
+          "title": "Show HN：跟踪 HN 对 AI 实验室及其模型的情绪 / Show HN: Tracking HN sentiment on AI labs and their models",
+          "url": "https://news.ycombinator.com/item?id=51026332",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T17:46:50Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.56,
+      "importance": 0.56,
+      "importance_score": 0.56,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9401,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T17:46:50Z",
+      "latest_at": "2026-12-23T19:43:36.653000Z",
+      "primary_item": {
+        "id": "e32bc9a63c5cd578f3992fcc647e3ced1086e1c1",
+        "title": "Show HN: 追踪 HN 对 AI 实验室及其模型的情绪倾向",
+        "url": "https://www.adriankrebs.ch/hn-lab-sentiment",
+        "source": "www.adriankrebs.ch",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_caf11fb46704",
+      "title": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
+      "url": "https://github.com/erfanzar/inferrex",
+      "primary_url": "https://github.com/erfanzar/inferrex",
+      "source": "github.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "9f2deda548dce4d54586b05673454c561a4d4547",
+          "title": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
+          "url": "https://github.com/erfanzar/inferrex",
+          "source": "github.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T15:59:42.476000Z"
+        },
+        {
+          "id": "d7824b37e5f907a811ccc703f6f282d02a346af3",
+          "title": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE / Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "url": "https://github.com/erfanzar/inferrex",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-23T13:43:24Z"
+        },
+        {
+          "id": "1f913b304f1bcb23320349b7761cf2f3ba8d88ed",
+          "title": "显示 HN：Inferrax – Rust and Metal 4.1 LLM 引擎，在 23 GiB 中运行 95B MoE / Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "url": "https://news.ycombinator.com/item?id=51022963",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-23T13:43:24Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "github.com",
         "hackernews"
       ],
       "items": [
         {
-          "id": "047bdc50a8d26f4f81a741cf098f191f122efc57",
-          "title": "Google让Gemini重回前沿",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-          "source": "blog.google",
+          "id": "9f2deda548dce4d54586b05673454c561a4d4547",
+          "title": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
+          "url": "https://github.com/erfanzar/inferrex",
+          "source": "github.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-22T22:23:46.399000Z"
+          "published_at": "2026-12-23T15:59:42.476000Z"
         },
         {
-          "id": "98ff5e84754d4f7b40b74685548248e002d12baf",
-          "title": "Google让Gemini重回前沿 / Google got Gemini back to the frontier",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
+          "id": "d7824b37e5f907a811ccc703f6f282d02a346af3",
+          "title": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE / Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "url": "https://github.com/erfanzar/inferrex",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-22T19:47:35Z"
+          "published_at": "2026-12-23T13:43:24Z"
         },
         {
-          "id": "e250af9d268ded33144b0ece9472f0c0399b42b7",
-          "title": "谷歌让 Gemini 重返前沿 / Google got Gemini back to the frontier",
-          "url": "https://news.ycombinator.com/item?id=51012173",
+          "id": "1f913b304f1bcb23320349b7761cf2f3ba8d88ed",
+          "title": "显示 HN：Inferrax – Rust and Metal 4.1 LLM 引擎，在 23 GiB 中运行 95B MoE / Show HN: Inferrax – Rust and Metal 4.1 LLM engine running 95B MoE in 23 GiB",
+          "url": "https://news.ycombinator.com/item?id=51022963",
           "source": "hackernews",
           "source_name": "NewsNow",
           "site_id": "newsnow",
-          "published_at": "2026-12-22T19:47:35Z"
+          "published_at": "2026-12-23T13:43:24Z"
         }
       ],
       "item_count": 3,
       "duplicate_count": 3,
-      "score": 0.5667,
-      "importance": 0.5667,
-      "importance_score": 0.5667,
+      "score": 0.5511,
+      "importance": 0.5511,
+      "importance_score": 0.5511,
       "importance_label": "多源热议",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9771,
+        "recency": 0.8908,
         "story_heat": 0.5
       },
       "category": "multi_source",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-22T19:47:35Z",
-      "latest_at": "2026-12-22T22:23:46.399000Z",
+      "earliest_at": "2026-12-23T13:43:24Z",
+      "latest_at": "2026-12-23T15:59:42.476000Z",
       "primary_item": {
-        "id": "047bdc50a8d26f4f81a741cf098f191f122efc57",
-        "title": "Google让Gemini重回前沿",
-        "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson",
-        "source": "blog.google",
+        "id": "9f2deda548dce4d54586b05673454c561a4d4547",
+        "title": "Show HN: Inferrax——Rust 和 Metal 4.1 LLM 引擎，在 23 GiB 内存中运行 95B MoE",
+        "url": "https://github.com/erfanzar/inferrex",
+        "source": "github.com",
         "source_name": "Buzzing"
       }
     },
     {
-      "story_id": "story_4348cd81c259",
-      "title": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
-      "url": "https://www.aibase.com/news/33042",
-      "primary_url": "https://www.aibase.com/news/33042",
+      "story_id": "story_65e32dabe8c3",
+      "title": "vllm-项目 / vllm / vllm-project /      vllm",
+      "url": "https://github.com/vllm-project/vllm",
+      "primary_url": "https://github.com/vllm-project/vllm",
+      "source": "github",
+      "source_name": "NewsNow",
+      "sources": [
+        {
+          "id": "859fcf610bc81304fba9f592ea4cb02660d12ab0",
+          "title": "vllm-项目 / vllm / vllm-project /      vllm",
+          "url": "https://github.com/vllm-project/vllm",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-24T00:06:37.777000Z"
+        },
+        {
+          "id": "c5606642a2e76cae6752070872ea31ba4ee1f4dd",
+          "title": "vllm-项目 / vllm / vllm-project / vllm",
+          "url": "https://github.com/vllm-project/vllm",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub · Trending Today",
+        "github"
+      ],
+      "items": [
+        {
+          "id": "859fcf610bc81304fba9f592ea4cb02660d12ab0",
+          "title": "vllm-项目 / vllm / vllm-project /      vllm",
+          "url": "https://github.com/vllm-project/vllm",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-24T00:06:37.777000Z"
+        },
+        {
+          "id": "c5606642a2e76cae6752070872ea31ba4ee1f4dd",
+          "title": "vllm-项目 / vllm / vllm-project / vllm",
+          "url": "https://github.com/vllm-project/vllm",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5458,
+      "importance": 0.5458,
+      "importance_score": 0.5458,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-24T00:00:03.944565Z",
+      "latest_at": "2026-12-24T00:06:37.777000Z",
+      "primary_item": {
+        "id": "859fcf610bc81304fba9f592ea4cb02660d12ab0",
+        "title": "vllm-项目 / vllm / vllm-project /      vllm",
+        "url": "https://github.com/vllm-project/vllm",
+        "source": "github",
+        "source_name": "NewsNow"
+      }
+    },
+    {
+      "story_id": "story_799d7395d3f7",
+      "title": "克劳德 3D 构建 / Claude 3D Builds",
+      "url": "https://www.producthunt.com/products/claude",
+      "primary_url": "https://www.producthunt.com/products/claude",
+      "source": "Product Hunt · 今日新产品",
+      "source_name": "TopHub",
+      "sources": [
+        {
+          "id": "3e3c269237cac667eff09bb88f5f2ab0533bb3fc",
+          "title": "克劳德 3D 构建 / Claude 3D Builds",
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "Product Hunt · 今日新产品",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "74d5940b6b0be4f2eaa223ec597d28667183d77b",
+          "title": "近距离工作 5.6 / Claude Opus 5.6",
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "Product Hunt · 今日新产品",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Product Hunt · 今日新产品"
+      ],
+      "items": [
+        {
+          "id": "3e3c269237cac667eff09bb88f5f2ab0533bb3fc",
+          "title": "克劳德 3D 构建 / Claude 3D Builds",
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "Product Hunt · 今日新产品",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "74d5940b6b0be4f2eaa223ec597d28667183d77b",
+          "title": "近距离工作 5.6 / Claude Opus 5.6",
+          "url": "https://www.producthunt.com/products/claude",
+          "source": "Product Hunt · 今日新产品",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5458,
+      "importance": 0.5458,
+      "importance_score": 0.5458,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T00:00:06.898829Z",
+      "latest_at": "2026-12-24T00:00:03.944565Z",
+      "primary_item": {
+        "id": "3e3c269237cac667eff09bb88f5f2ab0533bb3fc",
+        "title": "克劳德 3D 构建 / Claude 3D Builds",
+        "url": "https://www.producthunt.com/products/claude",
+        "source": "Product Hunt · 今日新产品",
+        "source_name": "TopHub"
+      }
+    },
+    {
+      "story_id": "story_a2b4d40c2b16",
+      "title": "Tell HN: 即使有了 Daybreak，OpenAI 也在削弱其模型",
+      "url": "https://news.ycombinator.com/item?id=51027707",
+      "primary_url": "https://news.ycombinator.com/item?id=51027707",
+      "source": "news.ycombinator.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "e6ff6f2ef7c87819783b3ae0b8405990ff3e326f",
+          "title": "Tell HN: 即使有了 Daybreak，OpenAI 也在削弱其模型",
+          "url": "https://news.ycombinator.com/item?id=51027707",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T21:35:41.212000Z"
+        },
+        {
+          "id": "26734ec63d5460059f299b010e6683e94df2cc73",
+          "title": "Tell HN: 即使有了 Daybreak，OpenAI 也在削弱其模型 / Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+          "url": "https://news.ycombinator.com/item?id=51027707",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T19:26:21Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News",
+        "news.ycombinator.com"
+      ],
+      "items": [
+        {
+          "id": "e6ff6f2ef7c87819783b3ae0b8405990ff3e326f",
+          "title": "Tell HN: 即使有了 Daybreak，OpenAI 也在削弱其模型",
+          "url": "https://news.ycombinator.com/item?id=51027707",
+          "source": "news.ycombinator.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T21:35:41.212000Z"
+        },
+        {
+          "id": "26734ec63d5460059f299b010e6683e94df2cc73",
+          "title": "Tell HN: 即使有了 Daybreak，OpenAI 也在削弱其模型 / Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+          "url": "https://news.ycombinator.com/item?id=51027707",
+          "source": "Hacker News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T19:26:21Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5397,
+      "importance": 0.5397,
+      "importance_score": 0.5397,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9658,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T19:26:21Z",
+      "latest_at": "2026-12-23T21:35:41.212000Z",
+      "primary_item": {
+        "id": "e6ff6f2ef7c87819783b3ae0b8405990ff3e326f",
+        "title": "Tell HN: 即使有了 Daybreak，OpenAI 也在削弱其模型",
+        "url": "https://news.ycombinator.com/item?id=51027707",
+        "source": "news.ycombinator.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_184676b4a475",
+      "title": "Figma CEO Dylan Field 在节日致辞中警告，AI 可能引发“社会层面的灾难性事件” - Business Insider",
+      "url": "https://www.businessinsider.com/figma-ceo-dylan-field-ai-holiday-warning-2026-12",
+      "primary_url": "https://www.businessinsider.com/figma-ceo-dylan-field-ai-holiday-warning-2026-12",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "23d24ad462072a71bd756ea68aa4954dc7009a08",
+          "title": "Figma CEO Dylan Field 在节日致辞中警告，AI 可能引发“社会层面的灾难性事件” - Business Insider",
+          "url": "https://www.businessinsider.com/figma-ceo-dylan-field-ai-holiday-warning-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T20:47:49.708000Z"
+        },
+        {
+          "id": "985a551395edd464771a5671e1ae74930b6367b4",
+          "title": "Figma CEO Dylan Field 在节日致辞中警告，AI 可能引发“社会层面的灾难性事件” - Business Insider / Figma CEO Dylan Field warns of an AI-fueled 'societal-level catastrophic event' in a holiday message",
+          "url": "https://www.businessinsider.com/figma-ceo-dylan-field-ai-holiday-warning-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T16:47:14Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Business Insider",
+        "www.businessinsider.com"
+      ],
+      "items": [
+        {
+          "id": "23d24ad462072a71bd756ea68aa4954dc7009a08",
+          "title": "Figma CEO Dylan Field 在节日致辞中警告，AI 可能引发“社会层面的灾难性事件” - Business Insider",
+          "url": "https://www.businessinsider.com/figma-ceo-dylan-field-ai-holiday-warning-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T20:47:49.708000Z"
+        },
+        {
+          "id": "985a551395edd464771a5671e1ae74930b6367b4",
+          "title": "Figma CEO Dylan Field 在节日致辞中警告，AI 可能引发“社会层面的灾难性事件” - Business Insider / Figma CEO Dylan Field warns of an AI-fueled 'societal-level catastrophic event' in a holiday message",
+          "url": "https://www.businessinsider.com/figma-ceo-dylan-field-ai-holiday-warning-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-23T16:47:14Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5377,
+      "importance": 0.5377,
+      "importance_score": 0.5377,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9548,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T16:47:14Z",
+      "latest_at": "2026-12-23T20:47:49.708000Z",
+      "primary_item": {
+        "id": "23d24ad462072a71bd756ea68aa4954dc7009a08",
+        "title": "Figma CEO Dylan Field 在节日致辞中警告，AI 可能引发“社会层面的灾难性事件” - Business Insider",
+        "url": "https://www.businessinsider.com/figma-ceo-dylan-field-ai-holiday-warning-2026-12",
+        "source": "www.businessinsider.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_87d948bb7919",
+      "title": "大型语言模型的使用通过编造引用扭曲科学记录 - Nature",
+      "url": "https://www.nature.com/articles/s41586-026-11457-9",
+      "primary_url": "https://www.nature.com/articles/s41586-026-11457-9",
+      "source": "www.nature.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "d96d5da79ac141eff05b6708ac9fedad9a82f4be",
+          "title": "大型语言模型的使用通过编造引用扭曲科学记录 - Nature",
+          "url": "https://www.nature.com/articles/s41586-026-11457-9",
+          "source": "www.nature.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T20:32:01.817000Z"
+        },
+        {
+          "id": "5ad9017df7da31e75bdb370e284b19e9b3fe01d2",
+          "title": "大型语言模型的使用通过虚构引文扭曲科学记录",
+          "url": "https://www.nature.com/articles/s41586-026-11457-9",
+          "source": "www.nature.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T16:32:18.765000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "www.nature.com"
+      ],
+      "items": [
+        {
+          "id": "d96d5da79ac141eff05b6708ac9fedad9a82f4be",
+          "title": "大型语言模型的使用通过编造引用扭曲科学记录 - Nature",
+          "url": "https://www.nature.com/articles/s41586-026-11457-9",
+          "source": "www.nature.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T20:32:01.817000Z"
+        },
+        {
+          "id": "5ad9017df7da31e75bdb370e284b19e9b3fe01d2",
+          "title": "大型语言模型的使用通过虚构引文扭曲科学记录",
+          "url": "https://www.nature.com/articles/s41586-026-11457-9",
+          "source": "www.nature.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T16:32:18.765000Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.537,
+      "importance": 0.537,
+      "importance_score": 0.537,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9512,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T16:32:18.765000Z",
+      "latest_at": "2026-12-23T20:32:01.817000Z",
+      "primary_item": {
+        "id": "d96d5da79ac141eff05b6708ac9fedad9a82f4be",
+        "title": "大型语言模型的使用通过编造引用扭曲科学记录 - Nature",
+        "url": "https://www.nature.com/articles/s41586-026-11457-9",
+        "source": "www.nature.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_dfab52972b91",
+      "title": "解读 Anthropic 抛售加密货币",
+      "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+      "primary_url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+      "source": "symbolic.software",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "f20d419725c00ef16593b189756dec1b03ec4c98",
+          "title": "解读 Anthropic 抛售加密货币",
+          "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+          "source": "symbolic.software",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T20:15:44.395000Z"
+        },
+        {
+          "id": "4de995d1d987bbecbb90f7b3d5d8818b6bd69906",
+          "title": "解读 Anthropic 抛售加密货币 / Making sense of Anthropic's crypto dump",
+          "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-23T12:58:14Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "symbolic.software"
+      ],
+      "items": [
+        {
+          "id": "f20d419725c00ef16593b189756dec1b03ec4c98",
+          "title": "解读 Anthropic 抛售加密货币",
+          "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+          "source": "symbolic.software",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-23T20:15:44.395000Z"
+        },
+        {
+          "id": "4de995d1d987bbecbb90f7b3d5d8818b6bd69906",
+          "title": "解读 Anthropic 抛售加密货币 / Making sense of Anthropic's crypto dump",
+          "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-23T12:58:14Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5363,
+      "importance": 0.5363,
+      "importance_score": 0.5363,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9474,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-23T12:58:14Z",
+      "latest_at": "2026-12-23T20:15:44.395000Z",
+      "primary_item": {
+        "id": "f20d419725c00ef16593b189756dec1b03ec4c98",
+        "title": "解读 Anthropic 抛售加密货币",
+        "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+        "source": "symbolic.software",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_f6c324db1b03",
+      "title": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
+      "url": "https://www.aibase.com/news/33065",
+      "primary_url": "https://www.aibase.com/news/33065",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "a44663c8e593536eba5bb7329f13ba1da534152f",
-          "title": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
-          "url": "https://www.aibase.com/news/33042",
+          "id": "99dc2cf2e62e18fe3cab8873b93719e5405c0da4",
+          "title": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
+          "url": "https://www.aibase.com/news/33065",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T15:00:06.898829Z"
+          "published_at": "2026-12-23T15:00:03.944565Z"
         }
       ],
       "source_count": 1,
@@ -1095,13 +1523,13 @@
       ],
       "items": [
         {
-          "id": "a44663c8e593536eba5bb7329f13ba1da534152f",
-          "title": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
-          "url": "https://www.aibase.com/news/33042",
+          "id": "99dc2cf2e62e18fe3cab8873b93719e5405c0da4",
+          "title": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
+          "url": "https://www.aibase.com/news/33065",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-22T15:00:06.898829Z"
+          "published_at": "2026-12-23T15:00:03.944565Z"
         }
       ],
       "item_count": 1,
@@ -1121,349 +1549,14 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-22T15:00:06.898829Z",
-      "latest_at": "2026-12-22T15:00:06.898829Z",
+      "earliest_at": "2026-12-23T15:00:03.944565Z",
+      "latest_at": "2026-12-23T15:00:03.944565Z",
       "primary_item": {
-        "id": "a44663c8e593536eba5bb7329f13ba1da534152f",
-        "title": "AI 替你约饭局！Meta 上线 Muse Network 打通好友助手",
-        "url": "https://www.aibase.com/news/33042",
+        "id": "99dc2cf2e62e18fe3cab8873b93719e5405c0da4",
+        "title": "从拉群定餐到订小木屋，Grok Bot把协同能力带进iMessage",
+        "url": "https://www.aibase.com/news/33065",
         "source": "AIbase",
         "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_89ef39eb0c8b",
-      "title": "Mistral Discovery：科学家手中的前沿 AI",
-      "url": "https://mistral.ai/news/mistral-discovery",
-      "primary_url": "https://mistral.ai/news/mistral-discovery",
-      "source": "mistral.ai",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "24f57fd07d904a3766660d131b2e8e314a321a67",
-          "title": "Mistral Discovery：科学家手中的前沿 AI",
-          "url": "https://mistral.ai/news/mistral-discovery",
-          "source": "mistral.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-22T17:03:43.323000Z"
-        },
-        {
-          "id": "b68a328aaf4b5486ea99bffaddf6e22b540f23e1",
-          "title": "Mistral Discovery：科学家手中的前沿 AI / Mistral Discovery: Frontier AI in the hands of scientists",
-          "url": "https://mistral.ai/news/mistral-discovery",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T15:58:09Z"
-        },
-        {
-          "id": "d7211746e92a46efba26a25a5168480604cf69e4",
-          "title": "米斯特拉尔发现：科学家手中的前沿人工智能 / Mistral Discovery: Frontier AI in the hands of scientists",
-          "url": "https://news.ycombinator.com/item?id=51008586",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T15:58:09Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "hackernews",
-        "mistral.ai"
-      ],
-      "items": [
-        {
-          "id": "24f57fd07d904a3766660d131b2e8e314a321a67",
-          "title": "Mistral Discovery：科学家手中的前沿 AI",
-          "url": "https://mistral.ai/news/mistral-discovery",
-          "source": "mistral.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-22T17:03:43.323000Z"
-        },
-        {
-          "id": "b68a328aaf4b5486ea99bffaddf6e22b540f23e1",
-          "title": "Mistral Discovery：科学家手中的前沿 AI / Mistral Discovery: Frontier AI in the hands of scientists",
-          "url": "https://mistral.ai/news/mistral-discovery",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T15:58:09Z"
-        },
-        {
-          "id": "d7211746e92a46efba26a25a5168480604cf69e4",
-          "title": "米斯特拉尔发现：科学家手中的前沿人工智能 / Mistral Discovery: Frontier AI in the hands of scientists",
-          "url": "https://news.ycombinator.com/item?id=51008586",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T15:58:09Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5536,
-      "importance": 0.5536,
-      "importance_score": 0.5536,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9046,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-22T15:58:09Z",
-      "latest_at": "2026-12-22T17:03:43.323000Z",
-      "primary_item": {
-        "id": "24f57fd07d904a3766660d131b2e8e314a321a67",
-        "title": "Mistral Discovery：科学家手中的前沿 AI",
-        "url": "https://mistral.ai/news/mistral-discovery",
-        "source": "mistral.ai",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_72e504df7523",
-      "title": "Insectothopter，中央情报局 70 年代的微型机器人 / Insectothopter, a tiny robot from the 70s by the CIA",
-      "url": "https://www.cia.gov/legacy/museum/artifact/insectothopter",
-      "primary_url": "https://www.cia.gov/legacy/museum/artifact/insectothopter",
-      "source": "Hacker News",
-      "source_name": "TechURLs",
-      "sources": [
-        {
-          "id": "332bf0ff0c9860b8045f8ecf56641c3a96c9336d",
-          "title": "Insectothopter，中央情报局 70 年代的微型机器人 / Insectothopter, a tiny robot from the 70s by the CIA",
-          "url": "https://www.cia.gov/legacy/museum/artifact/insectothopter",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-22T23:19:13Z"
-        },
-        {
-          "id": "fbb54ed825b043c5979f7b90373f5d001c18e724",
-          "title": "Insectothopter，中央情报局 70 年代的微型机器人 / Insectothopter, a tiny robot from the 70s by the CIA",
-          "url": "https://news.ycombinator.com/item?id=51015578",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T23:19:13Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News",
-        "hackernews"
-      ],
-      "items": [
-        {
-          "id": "332bf0ff0c9860b8045f8ecf56641c3a96c9336d",
-          "title": "Insectothopter，中央情报局 70 年代的微型机器人 / Insectothopter, a tiny robot from the 70s by the CIA",
-          "url": "https://www.cia.gov/legacy/museum/artifact/insectothopter",
-          "source": "Hacker News",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-22T23:19:13Z"
-        },
-        {
-          "id": "fbb54ed825b043c5979f7b90373f5d001c18e724",
-          "title": "Insectothopter，中央情报局 70 年代的微型机器人 / Insectothopter, a tiny robot from the 70s by the CIA",
-          "url": "https://news.ycombinator.com/item?id=51015578",
-          "source": "hackernews",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-22T23:19:13Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.544,
-      "importance": 0.544,
-      "importance_score": 0.544,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9902,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-22T23:19:13Z",
-      "latest_at": "2026-12-22T23:19:13Z",
-      "primary_item": {
-        "id": "332bf0ff0c9860b8045f8ecf56641c3a96c9336d",
-        "title": "Insectothopter，中央情报局 70 年代的微型机器人 / Insectothopter, a tiny robot from the 70s by the CIA",
-        "url": "https://www.cia.gov/legacy/museum/artifact/insectothopter",
-        "source": "Hacker News",
-        "source_name": "TechURLs"
-      }
-    },
-    {
-      "story_id": "story_cb810989b9de",
-      "title": "Anthropic 的加密货币笔记",
-      "url": "https://github.com/anthropics/crypto-notes",
-      "primary_url": "https://github.com/anthropics/crypto-notes",
-      "source": "github.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "aa89e30fd66b621a057ffddda48b859684dc1c50",
-          "title": "Anthropic 的加密货币笔记",
-          "url": "https://github.com/anthropics/crypto-notes",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-22T22:39:37.401000Z"
-        },
-        {
-          "id": "b0901a043724c3fd8441ac733b78bcd01e61a70b",
-          "title": "Anthropic 的加密货币笔记 / Anthropic's Crypto-Notes",
-          "url": "https://github.com/anthropics/crypto-notes",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T19:56:29Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "github.com"
-      ],
-      "items": [
-        {
-          "id": "aa89e30fd66b621a057ffddda48b859684dc1c50",
-          "title": "Anthropic 的加密货币笔记",
-          "url": "https://github.com/anthropics/crypto-notes",
-          "source": "github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-22T22:39:37.401000Z"
-        },
-        {
-          "id": "b0901a043724c3fd8441ac733b78bcd01e61a70b",
-          "title": "Anthropic 的加密货币笔记 / Anthropic's Crypto-Notes",
-          "url": "https://github.com/anthropics/crypto-notes",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T19:56:29Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5423,
-      "importance": 0.5423,
-      "importance_score": 0.5423,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9808,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-22T19:56:29Z",
-      "latest_at": "2026-12-22T22:39:37.401000Z",
-      "primary_item": {
-        "id": "aa89e30fd66b621a057ffddda48b859684dc1c50",
-        "title": "Anthropic 的加密货币笔记",
-        "url": "https://github.com/anthropics/crypto-notes",
-        "source": "github.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_3af358c9e889",
-      "title": "OpenRouter 推出“已验证 ZDR”",
-      "url": "https://openrouter.ai/blog/announcements/verified-zdr",
-      "primary_url": "https://openrouter.ai/blog/announcements/verified-zdr",
-      "source": "openrouter.ai",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "56ba1ea6c53cadecc6e77544e3ece854b2136493",
-          "title": "OpenRouter 推出“已验证 ZDR”",
-          "url": "https://openrouter.ai/blog/announcements/verified-zdr",
-          "source": "openrouter.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-22T21:35:49.322000Z"
-        },
-        {
-          "id": "353e220d93aa797f743d581f6ba6ca7ce9539e03",
-          "title": "OpenRouter 推出“已验证 ZDR” / OpenRouter Introduces \"Verified ZDR\"",
-          "url": "https://openrouter.ai/blog/announcements/verified-zdr",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T20:33:31Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "openrouter.ai"
-      ],
-      "items": [
-        {
-          "id": "56ba1ea6c53cadecc6e77544e3ece854b2136493",
-          "title": "OpenRouter 推出“已验证 ZDR”",
-          "url": "https://openrouter.ai/blog/announcements/verified-zdr",
-          "source": "openrouter.ai",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-22T21:35:49.322000Z"
-        },
-        {
-          "id": "353e220d93aa797f743d581f6ba6ca7ce9539e03",
-          "title": "OpenRouter 推出“已验证 ZDR” / OpenRouter Introduces \"Verified ZDR\"",
-          "url": "https://openrouter.ai/blog/announcements/verified-zdr",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-22T20:33:31Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5397,
-      "importance": 0.5397,
-      "importance_score": 0.5397,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9659,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-22T20:33:31Z",
-      "latest_at": "2026-12-22T21:35:49.322000Z",
-      "primary_item": {
-        "id": "56ba1ea6c53cadecc6e77544e3ece854b2136493",
-        "title": "OpenRouter 推出“已验证 ZDR”",
-        "url": "https://openrouter.ai/blog/announcements/verified-zdr",
-        "source": "openrouter.ai",
-        "source_name": "Buzzing"
       }
     }
   ]
