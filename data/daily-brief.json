@@ -1,230 +1,86 @@
 {
-  "generated_at": "2026-12-30T00:00:06.558887Z",
+  "generated_at": "2026-12-31T00:00:03.271382Z",
   "window_hours": 24,
   "total_items": 20,
   "items": [
     {
-      "story_id": "story_50f336f457de",
-      "title": "Niels Provos 谈 bcrypt、蜜罐、AI 智能体，以及设想事情会如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
-      "primary_url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "story_id": "story_edee93f30c08",
+      "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
+      "primary_url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
       "source": "GitHub AI & ML",
       "source_name": "Official AI Updates",
       "sources": [
         {
-          "id": "eaa7f87309b19e36ccceccba8ade49c04657d06d",
-          "title": "Niels Provos 谈 bcrypt、蜜罐、AI 智能体，以及设想事情会如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+          "id": "64a318b9cd611d14ac0eb558b7d94bd5748617aa",
+          "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
           "source": "GitHub AI & ML",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-29T16:00:00Z"
-        },
-        {
-          "id": "17ef09c453f24f8104e41f0b812f1b5c7be2e071",
-          "title": "Niels Provos 谈 bcrypt、蜜罐、AI 智能体，以及设想事情会如何出错",
-          "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
-          "source": "blog.github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T17:52:16.636000Z"
+          "published_at": "2026-12-30T16:00:00Z"
         }
       ],
-      "source_count": 2,
+      "source_count": 1,
       "source_names": [
-        "GitHub AI & ML",
-        "blog.github.com"
+        "GitHub AI & ML"
       ],
       "items": [
         {
-          "id": "eaa7f87309b19e36ccceccba8ade49c04657d06d",
-          "title": "Niels Provos 谈 bcrypt、蜜罐、AI 智能体，以及设想事情会如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-          "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+          "id": "64a318b9cd611d14ac0eb558b7d94bd5748617aa",
+          "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+          "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
           "source": "GitHub AI & ML",
           "source_name": "Official AI Updates",
           "site_id": "official_ai",
-          "published_at": "2026-12-29T16:00:00Z"
-        },
-        {
-          "id": "17ef09c453f24f8104e41f0b812f1b5c7be2e071",
-          "title": "Niels Provos 谈 bcrypt、蜜罐、AI 智能体，以及设想事情会如何出错",
-          "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
-          "source": "blog.github.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T17:52:16.636000Z"
+          "published_at": "2026-12-30T16:00:00Z"
         }
       ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.8494,
-      "importance": 0.8494,
-      "importance_score": 0.8494,
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.8244,
+      "importance": 0.8244,
+      "importance_score": 0.8244,
       "importance_label": "官方更新",
       "importance_breakdown": {
         "editorial": 0.9,
         "source_tier": 1.0,
         "ai_relevance": 0.87,
         "recency": 0.8909,
-        "story_heat": 0.25
+        "story_heat": 0.0
       },
       "category": "official",
       "reasons": [
         "official_source",
-        "multi_source",
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-29T16:00:00Z",
-      "latest_at": "2026-12-29T17:52:16.636000Z",
+      "earliest_at": "2026-12-30T16:00:00Z",
+      "latest_at": "2026-12-30T16:00:00Z",
       "primary_item": {
-        "id": "eaa7f87309b19e36ccceccba8ade49c04657d06d",
-        "title": "Niels Provos 谈 bcrypt、蜜罐、AI 智能体，以及设想事情会如何出错 / Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-        "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+        "id": "64a318b9cd611d14ac0eb558b7d94bd5748617aa",
+        "title": "编码代理、自动化和 Git 底层：2026 年热门博客文章 / Coding agents, automation, and Git under the hood: Top blog posts of 2026",
+        "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026",
         "source": "GitHub AI & ML",
         "source_name": "Official AI Updates"
       }
     },
     {
-      "story_id": "story_0a64d9598dfb",
-      "title": "60 of our biggest announcements in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "b496e3a3fb77c14292b3a92fdc67f5a5f40c3029",
-          "title": "60 of our biggest announcements in 2026",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-29T15:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI Blog"
-      ],
-      "items": [
-        {
-          "id": "b496e3a3fb77c14292b3a92fdc67f5a5f40c3029",
-          "title": "60 of our biggest announcements in 2026",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-29T15:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8221,
-      "importance": 0.8221,
-      "importance_score": 0.8221,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.8781,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-29T15:00:00Z",
-      "latest_at": "2026-12-29T15:00:00Z",
-      "primary_item": {
-        "id": "b496e3a3fb77c14292b3a92fdc67f5a5f40c3029",
-        "title": "60 of our biggest announcements in 2026",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026",
-        "source": "Google AI Blog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_5b47fd950137",
-      "title": "The latest AI news we announced in December 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-      "primary_url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-      "source": "Google AI Blog",
-      "source_name": "Official AI Updates",
-      "sources": [
-        {
-          "id": "6946c12acfff7005534553c474d813b147b6ec3b",
-          "title": "The latest AI news we announced in December 2026",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-29T15:00:00Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "Google AI Blog"
-      ],
-      "items": [
-        {
-          "id": "6946c12acfff7005534553c474d813b147b6ec3b",
-          "title": "The latest AI news we announced in December 2026",
-          "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-          "source": "Google AI Blog",
-          "source_name": "Official AI Updates",
-          "site_id": "official_ai",
-          "published_at": "2026-12-29T15:00:00Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.8221,
-      "importance": 0.8221,
-      "importance_score": 0.8221,
-      "importance_label": "官方更新",
-      "importance_breakdown": {
-        "editorial": 0.9,
-        "source_tier": 1.0,
-        "ai_relevance": 0.87,
-        "recency": 0.8781,
-        "story_heat": 0.0
-      },
-      "category": "official",
-      "reasons": [
-        "official_source",
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-29T15:00:00Z",
-      "latest_at": "2026-12-29T15:00:00Z",
-      "primary_item": {
-        "id": "6946c12acfff7005534553c474d813b147b6ec3b",
-        "title": "The latest AI news we announced in December 2026",
-        "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
-        "source": "Google AI Blog",
-        "source_name": "Official AI Updates"
-      }
-    },
-    {
-      "story_id": "story_264cb833c043",
-      "title": "2026办公Agent用户行为报告：DeepSeek Flash与GLM 5.3 Flash成最热门模型搭配",
-      "url": "https://www.aibase.com/news/43170",
-      "primary_url": "https://www.aibase.com/news/43170",
+      "story_id": "story_502f42073394",
+      "title": "开源三个月下载超50万次，网易有道AI同传成语音AI基础设施",
+      "url": "https://www.aibase.com/news/43195",
+      "primary_url": "https://www.aibase.com/news/43195",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "0b41c3e704dc555b7901954ab69ba88e7805de28",
-          "title": "2026办公Agent用户行为报告：DeepSeek Flash与GLM 5.3 Flash成最热门模型搭配",
-          "url": "https://www.aibase.com/news/43170",
+          "id": "188c33a4c80c5168ca01cd3e057572d75acd8851",
+          "title": "开源三个月下载超50万次，网易有道AI同传成语音AI基础设施",
+          "url": "https://www.aibase.com/news/43195",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T18:00:06.558887Z"
+          "published_at": "2026-12-30T18:00:03.271382Z"
         }
       ],
       "source_count": 1,
@@ -233,13 +89,13 @@
       ],
       "items": [
         {
-          "id": "0b41c3e704dc555b7901954ab69ba88e7805de28",
-          "title": "2026办公Agent用户行为报告：DeepSeek Flash与GLM 5.3 Flash成最热门模型搭配",
-          "url": "https://www.aibase.com/news/43170",
+          "id": "188c33a4c80c5168ca01cd3e057572d75acd8851",
+          "title": "开源三个月下载超50万次，网易有道AI同传成语音AI基础设施",
+          "url": "https://www.aibase.com/news/43195",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T18:00:06.558887Z"
+          "published_at": "2026-12-30T18:00:03.271382Z"
         }
       ],
       "item_count": 1,
@@ -260,32 +116,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-29T18:00:06.558887Z",
-      "latest_at": "2026-12-29T18:00:06.558887Z",
+      "earliest_at": "2026-12-30T18:00:03.271382Z",
+      "latest_at": "2026-12-30T18:00:03.271382Z",
       "primary_item": {
-        "id": "0b41c3e704dc555b7901954ab69ba88e7805de28",
-        "title": "2026办公Agent用户行为报告：DeepSeek Flash与GLM 5.3 Flash成最热门模型搭配",
-        "url": "https://www.aibase.com/news/43170",
+        "id": "188c33a4c80c5168ca01cd3e057572d75acd8851",
+        "title": "开源三个月下载超50万次，网易有道AI同传成语音AI基础设施",
+        "url": "https://www.aibase.com/news/43195",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_09f144786b50",
-      "title": "DeepSeek又崩了？官方称已定位原因并推进修复",
-      "url": "https://www.aibase.com/news/43171",
-      "primary_url": "https://www.aibase.com/news/43171",
+      "story_id": "story_5929ff6e5c6f",
+      "title": "AI日报：阿里Qwen-Audio-4语音三模型齐发；豆包工作\"创作\"入口上线；字节Seed推出世界模型SeedWorld 1.0 Preview",
+      "url": "https://www.aibase.com/news/43194",
+      "primary_url": "https://www.aibase.com/news/43194",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "c8deebf2de56508f3dc7ad2c9de18acbe413b4e4",
-          "title": "DeepSeek又崩了？官方称已定位原因并推进修复",
-          "url": "https://www.aibase.com/news/43171",
+          "id": "d37d4eb9adc7467197ca7c860703d140392b190f",
+          "title": "AI日报：阿里Qwen-Audio-4语音三模型齐发；豆包工作\"创作\"入口上线；字节Seed推出世界模型SeedWorld 1.0 Preview",
+          "url": "https://www.aibase.com/news/43194",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T18:00:06.558887Z"
+          "published_at": "2026-12-30T17:00:03.271382Z"
         }
       ],
       "source_count": 1,
@@ -294,74 +150,13 @@
       ],
       "items": [
         {
-          "id": "c8deebf2de56508f3dc7ad2c9de18acbe413b4e4",
-          "title": "DeepSeek又崩了？官方称已定位原因并推进修复",
-          "url": "https://www.aibase.com/news/43171",
+          "id": "d37d4eb9adc7467197ca7c860703d140392b190f",
+          "title": "AI日报：阿里Qwen-Audio-4语音三模型齐发；豆包工作\"创作\"入口上线；字节Seed推出世界模型SeedWorld 1.0 Preview",
+          "url": "https://www.aibase.com/news/43194",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T18:00:06.558887Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7527,
-      "importance": 0.7527,
-      "importance_score": 0.7527,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.917,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-29T18:00:06.558887Z",
-      "latest_at": "2026-12-29T18:00:06.558887Z",
-      "primary_item": {
-        "id": "c8deebf2de56508f3dc7ad2c9de18acbe413b4e4",
-        "title": "DeepSeek又崩了？官方称已定位原因并推进修复",
-        "url": "https://www.aibase.com/news/43171",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_58e054a27f13",
-      "title": "MiniMax推出企业级网络安全解决方案，披露攻防实践与治理成效",
-      "url": "https://www.aibase.com/news/43165",
-      "primary_url": "https://www.aibase.com/news/43165",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "d92d5071a3686344aff470529eb7c06a986f8c69",
-          "title": "MiniMax推出企业级网络安全解决方案，披露攻防实践与治理成效",
-          "url": "https://www.aibase.com/news/43165",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T17:00:06.558887Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "d92d5071a3686344aff470529eb7c06a986f8c69",
-          "title": "MiniMax推出企业级网络安全解决方案，披露攻防实践与治理成效",
-          "url": "https://www.aibase.com/news/43165",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T17:00:06.558887Z"
+          "published_at": "2026-12-30T17:00:03.271382Z"
         }
       ],
       "item_count": 1,
@@ -382,309 +177,32 @@
         "high_ai_relevance",
         "high_importance"
       ],
-      "earliest_at": "2026-12-29T17:00:06.558887Z",
-      "latest_at": "2026-12-29T17:00:06.558887Z",
+      "earliest_at": "2026-12-30T17:00:03.271382Z",
+      "latest_at": "2026-12-30T17:00:03.271382Z",
       "primary_item": {
-        "id": "d92d5071a3686344aff470529eb7c06a986f8c69",
-        "title": "MiniMax推出企业级网络安全解决方案，披露攻防实践与治理成效",
-        "url": "https://www.aibase.com/news/43165",
+        "id": "d37d4eb9adc7467197ca7c860703d140392b190f",
+        "title": "AI日报：阿里Qwen-Audio-4语音三模型齐发；豆包工作\"创作\"入口上线；字节Seed推出世界模型SeedWorld 1.0 Preview",
+        "url": "https://www.aibase.com/news/43194",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_2df82173bb28",
-      "title": "几个 AI 助手同时开工，一个跑测试，整台电脑都卡住了，该换台配置更高的电脑吗？作者从一台电脑折腾到十几台虚拟机，后来发现，读写在线文档、整理数据这些日常任务，根本不用专门开台电脑。遇到大量测试，再临时租十几台云电脑一起跑，用完就释放。他还晒出了 22 天的账单，830 台临时云电脑，算力费用一共约 21 美元。",
-      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-      "primary_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-      "source": "社区更新 · 2026-12-29",
-      "source_name": "WaytoAGI",
-      "sources": [
-        {
-          "id": "1e507c2e663eea2b5d35b0a06af24d44b70b61e6",
-          "title": "几个 AI 助手同时开工，一个跑测试，整台电脑都卡住了，该换台配置更高的电脑吗？作者从一台电脑折腾到十几台虚拟机，后来发现，读写在线文档、整理数据这些日常任务，根本不用专门开台电脑。遇到大量测试，再临时租十几台云电脑一起跑，用完就释放。他还晒出了 22 天的账单，830 台临时云电脑，算力费用一共约 21 美元。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-29",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-30T00:00:06.558887Z"
-        },
-        {
-          "id": "bdcb74e09aa8794c2f0cbcf010cd2893b8627612",
-          "title": "只画出一颗鸡蛋滚动的路线，桌上的猫会有什么反应？字节跳动发布了世界模型 SeedWorld。演示里，猫的目光跟着鸡蛋移动，还伸出爪子去够它。另一段视频中，镜头在三扇门之间来回穿梭，门后的山林、雪村和庭院始终和初见时一样。做游戏和互动视频的朋友，可以对照这两段演示，看看哪些动作需要自己设计，哪些反应可以交给 AI 推演。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-29",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-30T00:00:06.558887Z"
-        },
-        {
-          "id": "00e1629128d31f6c95cd8edad158b41e57a79667",
-          "title": "同时开着五六个对话框，哪个任务做完了，哪个还在等你点同意，难道得挨个翻？新版 Claude Projects 让你在一个窗口交代工作，由 AI 负责分派任务、跟踪进度、汇总结果。特别值得一看的是它怎么决定何时打扰你。只有需要你拍板、任务完成，或尝试补救后仍然失败时，它才会发来提醒。正在做 AI 助手和协作工具的朋友，可以参考这套通知规则。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-29",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-30T00:00:06.558887Z"
-        },
-        {
-          "id": "a4fc26ef944e3f342733916163a2144210a20a13",
-          "title": "同时开着好几个窗口让 AI 写代码，怎么避免它们互相覆盖，还能在一个地方看进度？作者分享了自己每天使用的编程工作台 T3。同一个项目里，每项任务各用一份独立的代码副本，改完再到同一个收件箱里逐份查看。文末附了分阶段的配置清单和现成的提示词，建议先用手上已经付费的一两款工具，做完两三个真实项目，遇到具体问题再添工具。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-29",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-30T00:00:06.558887Z"
-        },
-        {
-          "id": "d75deeb8024bc1a1d1e0957c0c1d390dc4ad9f45",
-          "title": "影视飓风已经在用 AI 操作动效软件了，能不能再往前走一步，让 AI 直接用代码做动画？宝玉拿一个 3 秒的片头做了演示。想让标题落得快一点、弹得轻一点，只改两行代码就能重新出片。说不清多快合适，还可以一次出三个版本对着挑。经常做片头、字幕动画和动态图表的朋友，可以看看哪些场景适合沿用现成模板，哪些可以直接交给 AI 写代码。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-29",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-30T00:00:06.558887Z"
-        },
-        {
-          "id": "b40c97eca3681ee1948347f99fe92bb5afa1f0c1",
-          "title": "改了几行代码，等自动检查跑完却够吃顿午饭，时间都花在哪儿了？这个团队翻了一周的运行记录，发现两成测试是由修改标题或描述触发的，还有一项什么也没做的检查跑了 1,267 次。按改动范围挑选测试、让互不依赖的检查同时跑，几轮优化下来，从提交代码到可以合并，等待时间从 28 分钟降到了 7 分钟。文中每一步都附了可以直接发给 AI 的排查提示词。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-29",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-30T00:00:06.558887Z"
-        },
-        {
-          "id": "9242002dd515c40c146055245775d4340cc05ec5",
-          "title": "昨天才纠正过的错，今天换个对话，AI 怎么又犯了？这篇对比了 Claude Code、Codex 等 4 款 AI 助手整理记忆的方式。某个项目独有的规矩，留在项目里就好。反复做对、步骤清楚、结果又能验证的操作，才值得整理成可复用的技能。文末还附了一张对照表，帮你判断哪些经验值得记，哪些可以让 AI 下次直接照着做。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-29",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-30T00:00:06.558887Z"
-        },
-        {
-          "id": "ede4dda6c326ab85fbde3afc1f926b00ab4b9ff9",
-          "title": "AI 反复读取文件，消耗了 1.32 亿个 Token，却没有完成任何任务，问题究竟出在哪？本周 10 篇 AI 论文里，有几项关于智能体的研究特别有意思：英伟达把 3400 个公开 Skill 转化为 8000 个训练环境，让 AI 从真实工作经验中学习；研究人员通过对照实验，找出了拖累 AI 表现的技能，还揭示了上下文压缩如何让 AI 陷入死循环。正在搭建智能体的朋友，可以重点看看这些研究提供的解决思路。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-27",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-29T00:00:06.699920Z"
-        },
-        {
-          "id": "09fa15fb61dc4bc7ddf0c67af0b3c178b42f7e1c",
-          "title": "AI 客服明明没查到订单，最后怎么又批了 79 美元的退款？把运行日志整理成一条「行为轨迹」，就能看清它是怎么解决问题的。正在搭建智能体的朋友，可以试试文中的四步复盘法。按时间梳理操作，去掉耗时、编号等细节，标注每次决策、失败和重试，再附上最终结果。除了看任务有没有完成，更值得关注的是，AI 遇到问题后如何调整策略、自行纠错。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-27",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-29T00:00:06.699920Z"
-        },
-        {
-          "id": "8bc33fbdab0eacf4c0db9d6d89fee0a77e91d85a",
-          "title": "AI 说代码改好了，你还得亲自测一遍，怎么放心把更大的任务交给它？Addy Osmani 分享了 12 个 Claude Code 实战技巧，在演示项目中，AI 从 12 份崩溃报告中找出了 11 份背后的两个根因，还逐一复现、修复并补上了测试。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-27",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-29T00:00:06.699920Z"
-        },
-        {
-          "id": "05965ca81b8dde4dad17e4138ed31f16687ebb19",
-          "title": "一个英文逗号只占 1 个字节，到了大模型的缓存里，怎么就占了 128 KB？作者以 Llama 3.1 8B 为例，一步步拆解背后的数学原理。当对话长度达到 128K 时，光是缓存就要占用 16 GB 显存，和整个模型差不多大。准备部署大模型的朋友，可以跟着文中的公式算算，一张显卡到底能同时服务多少人。文章还介绍了 4 种降低缓存开销的方法，比如让 60 个用户共享同一段系统提示词的缓存，按文中示例就能省下约 14 GB 显存。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-27",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-29T00:00:06.699920Z"
-        },
-        {
-          "id": "b95c17925e75bb329b71b4037727060805e85af6",
-          "title": "想用 AI 做个春节小游戏，怎么知道一个点子值不值得花两周打磨？作者拆解了 12 款热门小游戏，对比了小红书、抖音等五个平台的上架流程和变现方式，还附上了让 AI 看录屏、拆玩法、做试玩版的提示词。一起来上手试试！",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-27",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-29T00:00:06.699920Z"
-        },
-        {
-          "id": "92ed5ab7fb80c2ff5b162a92112a1e817650ce63",
-          "title": "明明显卡能装下大模型，为什么多几个人同时用、聊得久一点，显存就不够了？这篇用 6 张图讲清了 KV Cache 的原理。模型把前文的部分计算结果存下来，生成后续内容时就能直接复用，回答更快了，缓存却也越攒越多。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-27",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-29T00:00:06.699920Z"
-        }
-      ],
-      "source_count": 13,
-      "source_names": [
-        "社区更新 · 2026-12-27",
-        "社区更新 · 2026-12-29"
-      ],
-      "items": [
-        {
-          "id": "1e507c2e663eea2b5d35b0a06af24d44b70b61e6",
-          "title": "几个 AI 助手同时开工，一个跑测试，整台电脑都卡住了，该换台配置更高的电脑吗？作者从一台电脑折腾到十几台虚拟机，后来发现，读写在线文档、整理数据这些日常任务，根本不用专门开台电脑。遇到大量测试，再临时租十几台云电脑一起跑，用完就释放。他还晒出了 22 天的账单，830 台临时云电脑，算力费用一共约 21 美元。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-29",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-30T00:00:06.558887Z"
-        },
-        {
-          "id": "bdcb74e09aa8794c2f0cbcf010cd2893b8627612",
-          "title": "只画出一颗鸡蛋滚动的路线，桌上的猫会有什么反应？字节跳动发布了世界模型 SeedWorld。演示里，猫的目光跟着鸡蛋移动，还伸出爪子去够它。另一段视频中，镜头在三扇门之间来回穿梭，门后的山林、雪村和庭院始终和初见时一样。做游戏和互动视频的朋友，可以对照这两段演示，看看哪些动作需要自己设计，哪些反应可以交给 AI 推演。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-29",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-30T00:00:06.558887Z"
-        },
-        {
-          "id": "00e1629128d31f6c95cd8edad158b41e57a79667",
-          "title": "同时开着五六个对话框，哪个任务做完了，哪个还在等你点同意，难道得挨个翻？新版 Claude Projects 让你在一个窗口交代工作，由 AI 负责分派任务、跟踪进度、汇总结果。特别值得一看的是它怎么决定何时打扰你。只有需要你拍板、任务完成，或尝试补救后仍然失败时，它才会发来提醒。正在做 AI 助手和协作工具的朋友，可以参考这套通知规则。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-29",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-30T00:00:06.558887Z"
-        },
-        {
-          "id": "a4fc26ef944e3f342733916163a2144210a20a13",
-          "title": "同时开着好几个窗口让 AI 写代码，怎么避免它们互相覆盖，还能在一个地方看进度？作者分享了自己每天使用的编程工作台 T3。同一个项目里，每项任务各用一份独立的代码副本，改完再到同一个收件箱里逐份查看。文末附了分阶段的配置清单和现成的提示词，建议先用手上已经付费的一两款工具，做完两三个真实项目，遇到具体问题再添工具。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-29",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-30T00:00:06.558887Z"
-        },
-        {
-          "id": "d75deeb8024bc1a1d1e0957c0c1d390dc4ad9f45",
-          "title": "影视飓风已经在用 AI 操作动效软件了，能不能再往前走一步，让 AI 直接用代码做动画？宝玉拿一个 3 秒的片头做了演示。想让标题落得快一点、弹得轻一点，只改两行代码就能重新出片。说不清多快合适，还可以一次出三个版本对着挑。经常做片头、字幕动画和动态图表的朋友，可以看看哪些场景适合沿用现成模板，哪些可以直接交给 AI 写代码。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-29",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-30T00:00:06.558887Z"
-        },
-        {
-          "id": "b40c97eca3681ee1948347f99fe92bb5afa1f0c1",
-          "title": "改了几行代码，等自动检查跑完却够吃顿午饭，时间都花在哪儿了？这个团队翻了一周的运行记录，发现两成测试是由修改标题或描述触发的，还有一项什么也没做的检查跑了 1,267 次。按改动范围挑选测试、让互不依赖的检查同时跑，几轮优化下来，从提交代码到可以合并，等待时间从 28 分钟降到了 7 分钟。文中每一步都附了可以直接发给 AI 的排查提示词。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-29",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-30T00:00:06.558887Z"
-        },
-        {
-          "id": "9242002dd515c40c146055245775d4340cc05ec5",
-          "title": "昨天才纠正过的错，今天换个对话，AI 怎么又犯了？这篇对比了 Claude Code、Codex 等 4 款 AI 助手整理记忆的方式。某个项目独有的规矩，留在项目里就好。反复做对、步骤清楚、结果又能验证的操作，才值得整理成可复用的技能。文末还附了一张对照表，帮你判断哪些经验值得记，哪些可以让 AI 下次直接照着做。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-29",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-30T00:00:06.558887Z"
-        },
-        {
-          "id": "ede4dda6c326ab85fbde3afc1f926b00ab4b9ff9",
-          "title": "AI 反复读取文件，消耗了 1.32 亿个 Token，却没有完成任何任务，问题究竟出在哪？本周 10 篇 AI 论文里，有几项关于智能体的研究特别有意思：英伟达把 3400 个公开 Skill 转化为 8000 个训练环境，让 AI 从真实工作经验中学习；研究人员通过对照实验，找出了拖累 AI 表现的技能，还揭示了上下文压缩如何让 AI 陷入死循环。正在搭建智能体的朋友，可以重点看看这些研究提供的解决思路。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-27",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-29T00:00:06.699920Z"
-        },
-        {
-          "id": "09fa15fb61dc4bc7ddf0c67af0b3c178b42f7e1c",
-          "title": "AI 客服明明没查到订单，最后怎么又批了 79 美元的退款？把运行日志整理成一条「行为轨迹」，就能看清它是怎么解决问题的。正在搭建智能体的朋友，可以试试文中的四步复盘法。按时间梳理操作，去掉耗时、编号等细节，标注每次决策、失败和重试，再附上最终结果。除了看任务有没有完成，更值得关注的是，AI 遇到问题后如何调整策略、自行纠错。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-27",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-29T00:00:06.699920Z"
-        },
-        {
-          "id": "8bc33fbdab0eacf4c0db9d6d89fee0a77e91d85a",
-          "title": "AI 说代码改好了，你还得亲自测一遍，怎么放心把更大的任务交给它？Addy Osmani 分享了 12 个 Claude Code 实战技巧，在演示项目中，AI 从 12 份崩溃报告中找出了 11 份背后的两个根因，还逐一复现、修复并补上了测试。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-27",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-29T00:00:06.699920Z"
-        },
-        {
-          "id": "05965ca81b8dde4dad17e4138ed31f16687ebb19",
-          "title": "一个英文逗号只占 1 个字节，到了大模型的缓存里，怎么就占了 128 KB？作者以 Llama 3.1 8B 为例，一步步拆解背后的数学原理。当对话长度达到 128K 时，光是缓存就要占用 16 GB 显存，和整个模型差不多大。准备部署大模型的朋友，可以跟着文中的公式算算，一张显卡到底能同时服务多少人。文章还介绍了 4 种降低缓存开销的方法，比如让 60 个用户共享同一段系统提示词的缓存，按文中示例就能省下约 14 GB 显存。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-27",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-29T00:00:06.699920Z"
-        },
-        {
-          "id": "b95c17925e75bb329b71b4037727060805e85af6",
-          "title": "想用 AI 做个春节小游戏，怎么知道一个点子值不值得花两周打磨？作者拆解了 12 款热门小游戏，对比了小红书、抖音等五个平台的上架流程和变现方式，还附上了让 AI 看录屏、拆玩法、做试玩版的提示词。一起来上手试试！",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-27",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-29T00:00:06.699920Z"
-        },
-        {
-          "id": "92ed5ab7fb80c2ff5b162a92112a1e817650ce63",
-          "title": "明明显卡能装下大模型，为什么多几个人同时用、聊得久一点，显存就不够了？这篇用 6 张图讲清了 KV Cache 的原理。模型把前文的部分计算结果存下来，生成后续内容时就能直接复用，回答更快了，缓存却也越攒越多。",
-          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-          "source": "社区更新 · 2026-12-27",
-          "source_name": "WaytoAGI",
-          "site_id": "waytoagi",
-          "published_at": "2026-12-29T00:00:06.699920Z"
-        }
-      ],
-      "item_count": 13,
-      "duplicate_count": 13,
-      "score": 0.6692,
-      "importance": 0.6692,
-      "importance_score": 0.6692,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.54,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 1.0
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-29T00:00:06.699920Z",
-      "latest_at": "2026-12-30T00:00:06.558887Z",
-      "primary_item": {
-        "id": "1e507c2e663eea2b5d35b0a06af24d44b70b61e6",
-        "title": "几个 AI 助手同时开工，一个跑测试，整台电脑都卡住了，该换台配置更高的电脑吗？作者从一台电脑折腾到十几台虚拟机，后来发现，读写在线文档、整理数据这些日常任务，根本不用专门开台电脑。遇到大量测试，再临时租十几台云电脑一起跑，用完就释放。他还晒出了 22 天的账单，830 台临时云电脑，算力费用一共约 21 美元。",
-        "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
-        "source": "社区更新 · 2026-12-29",
-        "source_name": "WaytoAGI"
-      }
-    },
-    {
-      "story_id": "story_2cbfb2d774ca",
-      "title": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
-      "url": "https://www.aibase.com/news/43164",
-      "primary_url": "https://www.aibase.com/news/43164",
+      "story_id": "story_43aab7e0b494",
+      "title": "Anthropic 遭开发者许可抵制：1.8 万个 GitHub 仓库改用 MITNC，条款从\"点名\"升级为\"按行为\"",
+      "url": "https://www.aibase.com/news/43191",
+      "primary_url": "https://www.aibase.com/news/43191",
       "source": "AIbase",
       "source_name": "AIbase",
       "sources": [
         {
-          "id": "e5c80c571973c100a19e4d15e2656ed354258494",
-          "title": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
-          "url": "https://www.aibase.com/news/43164",
+          "id": "04eeb5c94f32d08c8af2e1cd33457f49da31da7f",
+          "title": "Anthropic 遭开发者许可抵制：1.8 万个 GitHub 仓库改用 MITNC，条款从\"点名\"升级为\"按行为\"",
+          "url": "https://www.aibase.com/news/43191",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T17:00:06.558887Z"
+          "published_at": "2026-12-30T16:00:03.271382Z"
         }
       ],
       "source_count": 1,
@@ -693,609 +211,13 @@
       ],
       "items": [
         {
-          "id": "e5c80c571973c100a19e4d15e2656ed354258494",
-          "title": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
-          "url": "https://www.aibase.com/news/43164",
+          "id": "04eeb5c94f32d08c8af2e1cd33457f49da31da7f",
+          "title": "Anthropic 遭开发者许可抵制：1.8 万个 GitHub 仓库改用 MITNC，条款从\"点名\"升级为\"按行为\"",
+          "url": "https://www.aibase.com/news/43191",
           "source": "AIbase",
           "source_name": "AIbase",
           "site_id": "aibase",
-          "published_at": "2026-12-29T17:00:06.558887Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7503,
-      "importance": 0.7503,
-      "importance_score": 0.7503,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9039,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-29T17:00:06.558887Z",
-      "latest_at": "2026-12-29T17:00:06.558887Z",
-      "primary_item": {
-        "id": "e5c80c571973c100a19e4d15e2656ed354258494",
-        "title": "好莱坞拍片调侃奥尔特曼！还点名喊 OpenAI 员工组团看",
-        "url": "https://www.aibase.com/news/43164",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_32e700e2d08b",
-      "title": "智元发布超拟人机器人NORA，全身自由度达103个",
-      "url": "https://www.aibase.com/news/43166",
-      "primary_url": "https://www.aibase.com/news/43166",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "c470b7995fd73e3f9592bcb45bc52cf8a2c27470",
-          "title": "智元发布超拟人机器人NORA，全身自由度达103个",
-          "url": "https://www.aibase.com/news/43166",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T17:00:06.558887Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "c470b7995fd73e3f9592bcb45bc52cf8a2c27470",
-          "title": "智元发布超拟人机器人NORA，全身自由度达103个",
-          "url": "https://www.aibase.com/news/43166",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T17:00:06.558887Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7503,
-      "importance": 0.7503,
-      "importance_score": 0.7503,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9039,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-29T17:00:06.558887Z",
-      "latest_at": "2026-12-29T17:00:06.558887Z",
-      "primary_item": {
-        "id": "c470b7995fd73e3f9592bcb45bc52cf8a2c27470",
-        "title": "智元发布超拟人机器人NORA，全身自由度达103个",
-        "url": "https://www.aibase.com/news/43166",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_63d9d497cc78",
-      "title": "采购300万台机器人却要保住一线岗位:刘强东启动“涅槃计划”，京东签约超120所学校转训员工",
-      "url": "https://www.aibase.com/news/43169",
-      "primary_url": "https://www.aibase.com/news/43169",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "abd047e3944434221dd6fede0ba99f45218e8ac0",
-          "title": "采购300万台机器人却要保住一线岗位:刘强东启动“涅槃计划”，京东签约超120所学校转训员工",
-          "url": "https://www.aibase.com/news/43169",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T17:00:06.558887Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "abd047e3944434221dd6fede0ba99f45218e8ac0",
-          "title": "采购300万台机器人却要保住一线岗位:刘强东启动“涅槃计划”，京东签约超120所学校转训员工",
-          "url": "https://www.aibase.com/news/43169",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T17:00:06.558887Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7503,
-      "importance": 0.7503,
-      "importance_score": 0.7503,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9039,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-29T17:00:06.558887Z",
-      "latest_at": "2026-12-29T17:00:06.558887Z",
-      "primary_item": {
-        "id": "abd047e3944434221dd6fede0ba99f45218e8ac0",
-        "title": "采购300万台机器人却要保住一线岗位:刘强东启动“涅槃计划”，京东签约超120所学校转训员工",
-        "url": "https://www.aibase.com/news/43169",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_a5e16548cac5",
-      "title": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
-      "url": "https://www.aibase.com/news/43167",
-      "primary_url": "https://www.aibase.com/news/43167",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "d09536479b6ef998316badf17b3be1259e618206",
-          "title": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
-          "url": "https://www.aibase.com/news/43167",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T17:00:06.558887Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "d09536479b6ef998316badf17b3be1259e618206",
-          "title": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
-          "url": "https://www.aibase.com/news/43167",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T17:00:06.558887Z"
-        }
-      ],
-      "item_count": 1,
-      "duplicate_count": 1,
-      "score": 0.7503,
-      "importance": 0.7503,
-      "importance_score": 0.7503,
-      "importance_label": "行业动态",
-      "importance_breakdown": {
-        "editorial": 0.72,
-        "source_tier": 0.78,
-        "ai_relevance": 1.0,
-        "recency": 0.9039,
-        "story_heat": 0.0
-      },
-      "category": "industry",
-      "reasons": [
-        "high_ai_relevance",
-        "high_importance"
-      ],
-      "earliest_at": "2026-12-29T17:00:06.558887Z",
-      "latest_at": "2026-12-29T17:00:06.558887Z",
-      "primary_item": {
-        "id": "d09536479b6ef998316badf17b3be1259e618206",
-        "title": "防 AI 破密！谷歌给 Gemini 上密码学护栏，科研误伤引担忧",
-        "url": "https://www.aibase.com/news/43167",
-        "source": "AIbase",
-        "source_name": "AIbase"
-      }
-    },
-    {
-      "story_id": "story_e7d9c14ef883",
-      "title": "在私人静修会上，Meta人工智能主管称人类是人工智能将取而代之的“智障” - The New York Times",
-      "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
-      "primary_url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
-      "source": "www.nytimes.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "fc828ea0ccac17c29df6ed460e521f7696eeee38",
-          "title": "在私人静修会上，Meta人工智能主管称人类是人工智能将取而代之的“智障” - The New York Times",
-          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
-          "source": "www.nytimes.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T21:19:43.786000Z"
-        },
-        {
-          "id": "739012422c916ee78b79fbed0e4f5c65567db267",
-          "title": "在私人静修会上，Meta人工智能主管称人类是人工智能将取而代之的“智障” - The New York Times / At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant",
-          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-29T20:48:02Z"
-        },
-        {
-          "id": "dbaa5046d22163029c51e82ea6f90a81b2cf9b10",
-          "title": "在私人静修会上，Meta人工智能主管称人类是人工智能将取而代之的“智障” - The New York Times / At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
-          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
-          "source": "New York Times",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-29T20:43:48Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "New York Times",
-        "www.nytimes.com"
-      ],
-      "items": [
-        {
-          "id": "fc828ea0ccac17c29df6ed460e521f7696eeee38",
-          "title": "在私人静修会上，Meta人工智能主管称人类是人工智能将取而代之的“智障” - The New York Times",
-          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
-          "source": "www.nytimes.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T21:19:43.786000Z"
-        },
-        {
-          "id": "739012422c916ee78b79fbed0e4f5c65567db267",
-          "title": "在私人静修会上，Meta人工智能主管称人类是人工智能将取而代之的“智障” - The New York Times / At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant",
-          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-29T20:48:02Z"
-        },
-        {
-          "id": "dbaa5046d22163029c51e82ea6f90a81b2cf9b10",
-          "title": "在私人静修会上，Meta人工智能主管称人类是人工智能将取而代之的“智障” - The New York Times / At Private Retreat, Meta A.I. Chief Called Humans ‘Retards’ Whom A.I. Will Supplant",
-          "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
-          "source": "New York Times",
-          "source_name": "TechURLs",
-          "site_id": "techurls",
-          "published_at": "2026-12-29T20:43:48Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.564,
-      "importance": 0.564,
-      "importance_score": 0.564,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9621,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-29T20:43:48Z",
-      "latest_at": "2026-12-29T21:19:43.786000Z",
-      "primary_item": {
-        "id": "fc828ea0ccac17c29df6ed460e521f7696eeee38",
-        "title": "在私人静修会上，Meta人工智能主管称人类是人工智能将取而代之的“智障” - The New York Times",
-        "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
-        "source": "www.nytimes.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_c1761349393f",
-      "title": "从零开始构建语言模型 [视频]",
-      "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "primary_url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-      "source": "media.ccc.de",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "9eaf5804a0e7dc935622f4a57bcfb8dd1f45c2aa",
-          "title": "从零开始构建语言模型 [视频]",
-          "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-          "source": "media.ccc.de",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T18:55:48.431000Z"
-        },
-        {
-          "id": "1261c66af1295fadabab2ce651841c64a00325a6",
-          "title": "小巧、古怪、需求多：从零开始构建语言模型（CCC 演讲）",
-          "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-          "source": "media.ccc.de",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T18:39:49.881000Z"
-        },
-        {
-          "id": "530a1b353107664a50a97bb0ef181981e118afa1",
-          "title": "小巧、古怪、需求多：从零开始构建语言模型（CCC 演讲） / Small, quirky, needy: building language models from scratch [video]",
-          "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-29T16:30:26Z"
-        }
-      ],
-      "source_count": 3,
-      "source_names": [
-        "Hacker News · 24h最热",
-        "media.ccc.de"
-      ],
-      "items": [
-        {
-          "id": "9eaf5804a0e7dc935622f4a57bcfb8dd1f45c2aa",
-          "title": "从零开始构建语言模型 [视频]",
-          "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-          "source": "media.ccc.de",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T18:55:48.431000Z"
-        },
-        {
-          "id": "1261c66af1295fadabab2ce651841c64a00325a6",
-          "title": "小巧、古怪、需求多：从零开始构建语言模型（CCC 演讲）",
-          "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-          "source": "media.ccc.de",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T18:39:49.881000Z"
-        },
-        {
-          "id": "530a1b353107664a50a97bb0ef181981e118afa1",
-          "title": "小巧、古怪、需求多：从零开始构建语言模型（CCC 演讲） / Small, quirky, needy: building language models from scratch [video]",
-          "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-          "source": "Hacker News · 24h最热",
-          "source_name": "Zeli",
-          "site_id": "zeli",
-          "published_at": "2026-12-29T16:30:26Z"
-        }
-      ],
-      "item_count": 3,
-      "duplicate_count": 3,
-      "score": 0.5581,
-      "importance": 0.5581,
-      "importance_score": 0.5581,
-      "importance_label": "多源热议",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9294,
-        "story_heat": 0.5
-      },
-      "category": "multi_source",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-29T16:30:26Z",
-      "latest_at": "2026-12-29T18:55:48.431000Z",
-      "primary_item": {
-        "id": "9eaf5804a0e7dc935622f4a57bcfb8dd1f45c2aa",
-        "title": "从零开始构建语言模型 [视频]",
-        "url": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
-        "source": "media.ccc.de",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_799d7395d3f7",
-      "title": "Claude Saved Logins",
-      "url": "https://www.producthunt.com/products/claude",
-      "primary_url": "https://www.producthunt.com/products/claude",
-      "source": "Product Hunt · 今日新产品",
-      "source_name": "TopHub",
-      "sources": [
-        {
-          "id": "858759d504c0711161333d23db8b9c12555df718",
-          "title": "Claude Saved Logins",
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "Product Hunt · 今日新产品",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "a569fcd17f0b761aa849dcdab4656fd9f9f83ba6",
-          "title": "Claude Cross-Project Messaging",
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T00:05:47.412000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "Product Hunt · 今日新产品",
-        "producthunt"
-      ],
-      "items": [
-        {
-          "id": "858759d504c0711161333d23db8b9c12555df718",
-          "title": "Claude Saved Logins",
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "Product Hunt · 今日新产品",
-          "source_name": "TopHub",
-          "site_id": "tophub",
-          "published_at": null
-        },
-        {
-          "id": "a569fcd17f0b761aa849dcdab4656fd9f9f83ba6",
-          "title": "Claude Cross-Project Messaging",
-          "url": "https://www.producthunt.com/products/claude",
-          "source": "producthunt",
-          "source_name": "NewsNow",
-          "site_id": "newsnow",
-          "published_at": "2026-12-29T00:05:47.412000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5458,
-      "importance": 0.5458,
-      "importance_score": 0.5458,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 1.0,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-29T00:05:47.412000Z",
-      "latest_at": "2026-12-30T00:00:06.558887Z",
-      "primary_item": {
-        "id": "858759d504c0711161333d23db8b9c12555df718",
-        "title": "Claude Saved Logins",
-        "url": "https://www.producthunt.com/products/claude",
-        "source": "Product Hunt · 今日新产品",
-        "source_name": "TopHub"
-      }
-    },
-    {
-      "story_id": "story_d9cebe1d8a4e",
-      "title": "Amodei、Altman、Musk和Zuckerberg将于2月9日出席国会AI听证会作证 - Axios",
-      "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
-      "primary_url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
-      "source": "www.axios.com",
-      "source_name": "Buzzing",
-      "sources": [
-        {
-          "id": "836cb9fd50520cfc14580d7b503d15b23d1ec0da",
-          "title": "Amodei、Altman、Musk和Zuckerberg将于2月9日出席国会AI听证会作证 - Axios",
-          "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
-          "source": "www.axios.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T22:23:53.797000Z"
-        },
-        {
-          "id": "76ab49c335a4b996c35f24d8166d5d07bbc7e7e4",
-          "title": "Amodei、Altman、Musk和Zuckerberg将于2月9日在国会举行的AI听证会上作证",
-          "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
-          "source": "www.axios.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T16:15:51.952000Z"
-        }
-      ],
-      "source_count": 2,
-      "source_names": [
-        "www.axios.com"
-      ],
-      "items": [
-        {
-          "id": "836cb9fd50520cfc14580d7b503d15b23d1ec0da",
-          "title": "Amodei、Altman、Musk和Zuckerberg将于2月9日出席国会AI听证会作证 - Axios",
-          "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
-          "source": "www.axios.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T22:23:53.797000Z"
-        },
-        {
-          "id": "76ab49c335a4b996c35f24d8166d5d07bbc7e7e4",
-          "title": "Amodei、Altman、Musk和Zuckerberg将于2月9日在国会举行的AI听证会上作证",
-          "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
-          "source": "www.axios.com",
-          "source_name": "Buzzing",
-          "site_id": "buzzing",
-          "published_at": "2026-12-29T16:15:51.952000Z"
-        }
-      ],
-      "item_count": 2,
-      "duplicate_count": 2,
-      "score": 0.5417,
-      "importance": 0.5417,
-      "importance_score": 0.5417,
-      "importance_label": "值得关注",
-      "importance_breakdown": {
-        "editorial": 0.468,
-        "source_tier": 0.32,
-        "ai_relevance": 0.65,
-        "recency": 0.9771,
-        "story_heat": 0.25
-      },
-      "category": "watch",
-      "reasons": [
-        "multi_source"
-      ],
-      "earliest_at": "2026-12-29T16:15:51.952000Z",
-      "latest_at": "2026-12-29T22:23:53.797000Z",
-      "primary_item": {
-        "id": "836cb9fd50520cfc14580d7b503d15b23d1ec0da",
-        "title": "Amodei、Altman、Musk和Zuckerberg将于2月9日出席国会AI听证会作证 - Axios",
-        "url": "https://www.axios.com/2026/12/29/ai-anthropic-amodei-altman-musk-meta-hearing",
-        "source": "www.axios.com",
-        "source_name": "Buzzing"
-      }
-    },
-    {
-      "story_id": "story_6b42a4710a33",
-      "title": "算账别让 AI 瞎猜！谷歌用 ADK 和 MCP 管住数据中心供应链",
-      "url": "https://www.aibase.com/news/43162",
-      "primary_url": "https://www.aibase.com/news/43162",
-      "source": "AIbase",
-      "source_name": "AIbase",
-      "sources": [
-        {
-          "id": "e2c8e2e20a6a20a1247085780470a76f8055a23e",
-          "title": "算账别让 AI 瞎猜！谷歌用 ADK 和 MCP 管住数据中心供应链",
-          "url": "https://www.aibase.com/news/43162",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T16:00:06.558887Z"
-        }
-      ],
-      "source_count": 1,
-      "source_names": [
-        "AIbase"
-      ],
-      "items": [
-        {
-          "id": "e2c8e2e20a6a20a1247085780470a76f8055a23e",
-          "title": "算账别让 AI 瞎猜！谷歌用 ADK 和 MCP 管住数据中心供应链",
-          "url": "https://www.aibase.com/news/43162",
-          "source": "AIbase",
-          "source_name": "AIbase",
-          "site_id": "aibase",
-          "published_at": "2026-12-29T16:00:06.558887Z"
+          "published_at": "2026-12-30T16:00:03.271382Z"
         }
       ],
       "item_count": 1,
@@ -1315,330 +237,1419 @@
       "reasons": [
         "high_ai_relevance"
       ],
-      "earliest_at": "2026-12-29T16:00:06.558887Z",
-      "latest_at": "2026-12-29T16:00:06.558887Z",
+      "earliest_at": "2026-12-30T16:00:03.271382Z",
+      "latest_at": "2026-12-30T16:00:03.271382Z",
       "primary_item": {
-        "id": "e2c8e2e20a6a20a1247085780470a76f8055a23e",
-        "title": "算账别让 AI 瞎猜！谷歌用 ADK 和 MCP 管住数据中心供应链",
-        "url": "https://www.aibase.com/news/43162",
+        "id": "04eeb5c94f32d08c8af2e1cd33457f49da31da7f",
+        "title": "Anthropic 遭开发者许可抵制：1.8 万个 GitHub 仓库改用 MITNC，条款从\"点名\"升级为\"按行为\"",
+        "url": "https://www.aibase.com/news/43191",
         "source": "AIbase",
         "source_name": "AIbase"
       }
     },
     {
-      "story_id": "story_123f8b6c96a2",
-      "title": "AI主导 Hacker News：所有头条故事都与AI有关，其中6条涉及Anthropic",
-      "url": "https://news.ycombinator.com/item?id=51109643",
-      "primary_url": "https://news.ycombinator.com/item?id=51109643",
-      "source": "news.ycombinator.com",
+      "story_id": "story_2df82173bb28",
+      "title": "公司用同一个 AI 助手查资料，怎么让销售看得到产品说明，又查不到还没公开的产品计划？老金拿两份练习材料，演示了怎么搭建助手、整理资料，再分别登录销售和产品经理的账号，用同一个问题核对回答和引用来源。适合准备给团队搭内部问答工具的朋友。文中还演示了怎么让新建的助手默认检查权限。正式导入公司资料前，先拿两个不同岗位的账号试一遍，既要看能查到什么，也要看哪些内容不会被带出来。",
+      "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+      "primary_url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+      "source": "社区更新 · 2026-12-30",
+      "source_name": "WaytoAGI",
+      "sources": [
+        {
+          "id": "7d3064cfda831c5f1c78aadfde50d855e71ff043",
+          "title": "公司用同一个 AI 助手查资料，怎么让销售看得到产品说明，又查不到还没公开的产品计划？老金拿两份练习材料，演示了怎么搭建助手、整理资料，再分别登录销售和产品经理的账号，用同一个问题核对回答和引用来源。适合准备给团队搭内部问答工具的朋友。文中还演示了怎么让新建的助手默认检查权限。正式导入公司资料前，先拿两个不同岗位的账号试一遍，既要看能查到什么，也要看哪些内容不会被带出来。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-30",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-31T00:00:03.271382Z"
+        },
+        {
+          "id": "78e1d48b3bdf55bc40a4a618f0e1a2b260abfc8d",
+          "title": "总把照片分类这类重复活丢给大模型，既费额度还容易出错？翁家翌的实验给出了新思路：让AI写纯代码替代直接调用，它写出的237行认图代码，在百万张照片识物测试里，准确率比经典深度学习模型AlexNet高出近10个百分点。常做固定规则重复办公任务、刚接触AI工具的人都能参考。这套思路帮你避开每次都要喂素材、等结果的弯路。下次遇到同类重复活儿，试着让AI写段小程序打磨好再用，比每次直接让它处理更省心。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-30",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-31T00:00:03.271382Z"
+        },
+        {
+          "id": "1e771cd3cef9a287c077facdcc379a3218cd68cb",
+          "title": "想搞懂AI今年到底变了啥、该追新模型还是先搭工具、又怕踩泡沫的坑？这篇顺着AI写代码的演变串起全年关键变化，从模型迭代到成本下降，再到智能体怎么自己干活，还有AI参与研发下一代AI的进展。适合想跟进AI趋势、做AI应用开发、好奇技术落地边界的朋友。里面有实际使用数据、工程方向变化和行业判断，能帮你把零散的AI新闻放回完整脉络里。先看真实落地的进展，再判断要不要追热点，别被短期情绪带偏。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-30",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-31T00:00:03.271382Z"
+        },
+        {
+          "id": "853c0ad466e7dfb526c744e34f2035fb91399390",
+          "title": "想玩AI搞创作，该从写春联、做小游戏入手，还是直接挑战拍短片？这篇把今年11场AI线下切磋的真实体验串了起来，就拿拍短片来说，提前改几句别扭的台词，能省掉后期调配音口型的不少麻烦。刚接触AI创作、想找同好一起动手、怕自己闷头走弯路的朋友都能看。里面有不同城市参与者的真实踩坑经验，也有从简单玩法到复杂创作的逐步尝试路径。先从自己感兴趣的小内容练手，再慢慢尝试更复杂的创作，别一开始就硬啃高难度项目。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-30",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-31T00:00:03.271382Z"
+        },
+        {
+          "id": "1e507c2e663eea2b5d35b0a06af24d44b70b61e6",
+          "title": "几个 AI 助手同时开工，一个跑测试，整台电脑都卡住了，该换台配置更高的电脑吗？作者从一台电脑折腾到十几台虚拟机，后来发现，读写在线文档、整理数据这些日常任务，根本不用专门开台电脑。遇到大量测试，再临时租十几台云电脑一起跑，用完就释放。他还晒出了 22 天的账单，830 台临时云电脑，算力费用一共约 21 美元。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-29",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-30T00:00:06.558887Z"
+        },
+        {
+          "id": "bdcb74e09aa8794c2f0cbcf010cd2893b8627612",
+          "title": "只画出一颗鸡蛋滚动的路线，桌上的猫会有什么反应？字节跳动发布了世界模型 SeedWorld。演示里，猫的目光跟着鸡蛋移动，还伸出爪子去够它。另一段视频中，镜头在三扇门之间来回穿梭，门后的山林、雪村和庭院始终和初见时一样。做游戏和互动视频的朋友，可以对照这两段演示，看看哪些动作需要自己设计，哪些反应可以交给 AI 推演。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-29",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-30T00:00:06.558887Z"
+        },
+        {
+          "id": "00e1629128d31f6c95cd8edad158b41e57a79667",
+          "title": "同时开着五六个对话框，哪个任务做完了，哪个还在等你点同意，难道得挨个翻？新版 Claude Projects 让你在一个窗口交代工作，由 AI 负责分派任务、跟踪进度、汇总结果。特别值得一看的是它怎么决定何时打扰你。只有需要你拍板、任务完成，或尝试补救后仍然失败时，它才会发来提醒。正在做 AI 助手和协作工具的朋友，可以参考这套通知规则。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-29",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-30T00:00:06.558887Z"
+        },
+        {
+          "id": "a4fc26ef944e3f342733916163a2144210a20a13",
+          "title": "同时开着好几个窗口让 AI 写代码，怎么避免它们互相覆盖，还能在一个地方看进度？作者分享了自己每天使用的编程工作台 T3。同一个项目里，每项任务各用一份独立的代码副本，改完再到同一个收件箱里逐份查看。文末附了分阶段的配置清单和现成的提示词，建议先用手上已经付费的一两款工具，做完两三个真实项目，遇到具体问题再添工具。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-29",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-30T00:00:06.558887Z"
+        },
+        {
+          "id": "d75deeb8024bc1a1d1e0957c0c1d390dc4ad9f45",
+          "title": "影视飓风已经在用 AI 操作动效软件了，能不能再往前走一步，让 AI 直接用代码做动画？宝玉拿一个 3 秒的片头做了演示。想让标题落得快一点、弹得轻一点，只改两行代码就能重新出片。说不清多快合适，还可以一次出三个版本对着挑。经常做片头、字幕动画和动态图表的朋友，可以看看哪些场景适合沿用现成模板，哪些可以直接交给 AI 写代码。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-29",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-30T00:00:06.558887Z"
+        },
+        {
+          "id": "b40c97eca3681ee1948347f99fe92bb5afa1f0c1",
+          "title": "改了几行代码，等自动检查跑完却够吃顿午饭，时间都花在哪儿了？这个团队翻了一周的运行记录，发现两成测试是由修改标题或描述触发的，还有一项什么也没做的检查跑了 1,267 次。按改动范围挑选测试、让互不依赖的检查同时跑，几轮优化下来，从提交代码到可以合并，等待时间从 28 分钟降到了 7 分钟。文中每一步都附了可以直接发给 AI 的排查提示词。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-29",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-30T00:00:06.558887Z"
+        },
+        {
+          "id": "9242002dd515c40c146055245775d4340cc05ec5",
+          "title": "昨天才纠正过的错，今天换个对话，AI 怎么又犯了？这篇对比了 Claude Code、Codex 等 4 款 AI 助手整理记忆的方式。某个项目独有的规矩，留在项目里就好。反复做对、步骤清楚、结果又能验证的操作，才值得整理成可复用的技能。文末还附了一张对照表，帮你判断哪些经验值得记，哪些可以让 AI 下次直接照着做。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-29",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-30T00:00:06.558887Z"
+        }
+      ],
+      "source_count": 11,
+      "source_names": [
+        "社区更新 · 2026-12-29",
+        "社区更新 · 2026-12-30"
+      ],
+      "items": [
+        {
+          "id": "7d3064cfda831c5f1c78aadfde50d855e71ff043",
+          "title": "公司用同一个 AI 助手查资料，怎么让销售看得到产品说明，又查不到还没公开的产品计划？老金拿两份练习材料，演示了怎么搭建助手、整理资料，再分别登录销售和产品经理的账号，用同一个问题核对回答和引用来源。适合准备给团队搭内部问答工具的朋友。文中还演示了怎么让新建的助手默认检查权限。正式导入公司资料前，先拿两个不同岗位的账号试一遍，既要看能查到什么，也要看哪些内容不会被带出来。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-30",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-31T00:00:03.271382Z"
+        },
+        {
+          "id": "78e1d48b3bdf55bc40a4a618f0e1a2b260abfc8d",
+          "title": "总把照片分类这类重复活丢给大模型，既费额度还容易出错？翁家翌的实验给出了新思路：让AI写纯代码替代直接调用，它写出的237行认图代码，在百万张照片识物测试里，准确率比经典深度学习模型AlexNet高出近10个百分点。常做固定规则重复办公任务、刚接触AI工具的人都能参考。这套思路帮你避开每次都要喂素材、等结果的弯路。下次遇到同类重复活儿，试着让AI写段小程序打磨好再用，比每次直接让它处理更省心。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-30",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-31T00:00:03.271382Z"
+        },
+        {
+          "id": "1e771cd3cef9a287c077facdcc379a3218cd68cb",
+          "title": "想搞懂AI今年到底变了啥、该追新模型还是先搭工具、又怕踩泡沫的坑？这篇顺着AI写代码的演变串起全年关键变化，从模型迭代到成本下降，再到智能体怎么自己干活，还有AI参与研发下一代AI的进展。适合想跟进AI趋势、做AI应用开发、好奇技术落地边界的朋友。里面有实际使用数据、工程方向变化和行业判断，能帮你把零散的AI新闻放回完整脉络里。先看真实落地的进展，再判断要不要追热点，别被短期情绪带偏。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-30",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-31T00:00:03.271382Z"
+        },
+        {
+          "id": "853c0ad466e7dfb526c744e34f2035fb91399390",
+          "title": "想玩AI搞创作，该从写春联、做小游戏入手，还是直接挑战拍短片？这篇把今年11场AI线下切磋的真实体验串了起来，就拿拍短片来说，提前改几句别扭的台词，能省掉后期调配音口型的不少麻烦。刚接触AI创作、想找同好一起动手、怕自己闷头走弯路的朋友都能看。里面有不同城市参与者的真实踩坑经验，也有从简单玩法到复杂创作的逐步尝试路径。先从自己感兴趣的小内容练手，再慢慢尝试更复杂的创作，别一开始就硬啃高难度项目。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-30",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-31T00:00:03.271382Z"
+        },
+        {
+          "id": "1e507c2e663eea2b5d35b0a06af24d44b70b61e6",
+          "title": "几个 AI 助手同时开工，一个跑测试，整台电脑都卡住了，该换台配置更高的电脑吗？作者从一台电脑折腾到十几台虚拟机，后来发现，读写在线文档、整理数据这些日常任务，根本不用专门开台电脑。遇到大量测试，再临时租十几台云电脑一起跑，用完就释放。他还晒出了 22 天的账单，830 台临时云电脑，算力费用一共约 21 美元。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-29",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-30T00:00:06.558887Z"
+        },
+        {
+          "id": "bdcb74e09aa8794c2f0cbcf010cd2893b8627612",
+          "title": "只画出一颗鸡蛋滚动的路线，桌上的猫会有什么反应？字节跳动发布了世界模型 SeedWorld。演示里，猫的目光跟着鸡蛋移动，还伸出爪子去够它。另一段视频中，镜头在三扇门之间来回穿梭，门后的山林、雪村和庭院始终和初见时一样。做游戏和互动视频的朋友，可以对照这两段演示，看看哪些动作需要自己设计，哪些反应可以交给 AI 推演。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-29",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-30T00:00:06.558887Z"
+        },
+        {
+          "id": "00e1629128d31f6c95cd8edad158b41e57a79667",
+          "title": "同时开着五六个对话框，哪个任务做完了，哪个还在等你点同意，难道得挨个翻？新版 Claude Projects 让你在一个窗口交代工作，由 AI 负责分派任务、跟踪进度、汇总结果。特别值得一看的是它怎么决定何时打扰你。只有需要你拍板、任务完成，或尝试补救后仍然失败时，它才会发来提醒。正在做 AI 助手和协作工具的朋友，可以参考这套通知规则。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-29",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-30T00:00:06.558887Z"
+        },
+        {
+          "id": "a4fc26ef944e3f342733916163a2144210a20a13",
+          "title": "同时开着好几个窗口让 AI 写代码，怎么避免它们互相覆盖，还能在一个地方看进度？作者分享了自己每天使用的编程工作台 T3。同一个项目里，每项任务各用一份独立的代码副本，改完再到同一个收件箱里逐份查看。文末附了分阶段的配置清单和现成的提示词，建议先用手上已经付费的一两款工具，做完两三个真实项目，遇到具体问题再添工具。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-29",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-30T00:00:06.558887Z"
+        },
+        {
+          "id": "d75deeb8024bc1a1d1e0957c0c1d390dc4ad9f45",
+          "title": "影视飓风已经在用 AI 操作动效软件了，能不能再往前走一步，让 AI 直接用代码做动画？宝玉拿一个 3 秒的片头做了演示。想让标题落得快一点、弹得轻一点，只改两行代码就能重新出片。说不清多快合适，还可以一次出三个版本对着挑。经常做片头、字幕动画和动态图表的朋友，可以看看哪些场景适合沿用现成模板，哪些可以直接交给 AI 写代码。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-29",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-30T00:00:06.558887Z"
+        },
+        {
+          "id": "b40c97eca3681ee1948347f99fe92bb5afa1f0c1",
+          "title": "改了几行代码，等自动检查跑完却够吃顿午饭，时间都花在哪儿了？这个团队翻了一周的运行记录，发现两成测试是由修改标题或描述触发的，还有一项什么也没做的检查跑了 1,267 次。按改动范围挑选测试、让互不依赖的检查同时跑，几轮优化下来，从提交代码到可以合并，等待时间从 28 分钟降到了 7 分钟。文中每一步都附了可以直接发给 AI 的排查提示词。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-29",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-30T00:00:06.558887Z"
+        },
+        {
+          "id": "9242002dd515c40c146055245775d4340cc05ec5",
+          "title": "昨天才纠正过的错，今天换个对话，AI 怎么又犯了？这篇对比了 Claude Code、Codex 等 4 款 AI 助手整理记忆的方式。某个项目独有的规矩，留在项目里就好。反复做对、步骤清楚、结果又能验证的操作，才值得整理成可复用的技能。文末还附了一张对照表，帮你判断哪些经验值得记，哪些可以让 AI 下次直接照着做。",
+          "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+          "source": "社区更新 · 2026-12-29",
+          "source_name": "WaytoAGI",
+          "site_id": "waytoagi",
+          "published_at": "2026-12-30T00:00:06.558887Z"
+        }
+      ],
+      "item_count": 11,
+      "duplicate_count": 11,
+      "score": 0.6692,
+      "importance": 0.6692,
+      "importance_score": 0.6692,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.54,
+        "ai_relevance": 0.65,
+        "recency": 1.0,
+        "story_heat": 1.0
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-30T00:00:06.558887Z",
+      "latest_at": "2026-12-31T00:00:03.271382Z",
+      "primary_item": {
+        "id": "7d3064cfda831c5f1c78aadfde50d855e71ff043",
+        "title": "公司用同一个 AI 助手查资料，怎么让销售看得到产品说明，又查不到还没公开的产品计划？老金拿两份练习材料，演示了怎么搭建助手、整理资料，再分别登录销售和产品经理的账号，用同一个问题核对回答和引用来源。适合准备给团队搭内部问答工具的朋友。文中还演示了怎么让新建的助手默认检查权限。正式导入公司资料前，先拿两个不同岗位的账号试一遍，既要看能查到什么，也要看哪些内容不会被带出来。",
+        "url": "https://waytoagi.feishu.cn/wiki/QPe5w5g7UisbEkkow8XcDmOpn8e?fromScene=spaceOverview",
+        "source": "社区更新 · 2026-12-30",
+        "source_name": "WaytoAGI"
+      }
+    },
+    {
+      "story_id": "story_1ab7b0c72933",
+      "title": "千问发布Qwen-Image-3.5:百轮编辑像素级一致，10张参考图融合",
+      "url": "https://www.aibase.com/news/43193",
+      "primary_url": "https://www.aibase.com/news/43193",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "b22bf5f1709788da6cdd1f75662b85ae4a1df589",
+          "title": "千问发布Qwen-Image-3.5:百轮编辑像素级一致，10张参考图融合",
+          "url": "https://www.aibase.com/news/43193",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-30T16:00:03.271382Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "b22bf5f1709788da6cdd1f75662b85ae4a1df589",
+          "title": "千问发布Qwen-Image-3.5:百轮编辑像素级一致，10张参考图融合",
+          "url": "https://www.aibase.com/news/43193",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-30T16:00:03.271382Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.748,
+      "importance": 0.748,
+      "importance_score": 0.748,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8909,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-30T16:00:03.271382Z",
+      "latest_at": "2026-12-30T16:00:03.271382Z",
+      "primary_item": {
+        "id": "b22bf5f1709788da6cdd1f75662b85ae4a1df589",
+        "title": "千问发布Qwen-Image-3.5:百轮编辑像素级一致，10张参考图融合",
+        "url": "https://www.aibase.com/news/43193",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_6b911d16fe02",
+      "title": "桥水创始人达利欧警告 AI 如\"新物种\"：人类或不再是进化顶端，关键仍看人性",
+      "url": "https://www.aibase.com/news/43192",
+      "primary_url": "https://www.aibase.com/news/43192",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "d7c1910e237ded5973b6be2d1feff88885a5d816",
+          "title": "桥水创始人达利欧警告 AI 如\"新物种\"：人类或不再是进化顶端，关键仍看人性",
+          "url": "https://www.aibase.com/news/43192",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-30T16:00:03.271382Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "d7c1910e237ded5973b6be2d1feff88885a5d816",
+          "title": "桥水创始人达利欧警告 AI 如\"新物种\"：人类或不再是进化顶端，关键仍看人性",
+          "url": "https://www.aibase.com/news/43192",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-30T16:00:03.271382Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.748,
+      "importance": 0.748,
+      "importance_score": 0.748,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8909,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-30T16:00:03.271382Z",
+      "latest_at": "2026-12-30T16:00:03.271382Z",
+      "primary_item": {
+        "id": "d7c1910e237ded5973b6be2d1feff88885a5d816",
+        "title": "桥水创始人达利欧警告 AI 如\"新物种\"：人类或不再是进化顶端，关键仍看人性",
+        "url": "https://www.aibase.com/news/43192",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_fceb69692eb4",
+      "title": "腾讯个人AI助手“小元”上线：从“说一句话”到点外卖、代拨电话",
+      "url": "https://www.aibase.com/news/43190",
+      "primary_url": "https://www.aibase.com/news/43190",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "723967e3ebce5d5849a8cdff740d0e4ae1d518f0",
+          "title": "腾讯个人AI助手“小元”上线：从“说一句话”到点外卖、代拨电话",
+          "url": "https://www.aibase.com/news/43190",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-30T16:00:03.271382Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "723967e3ebce5d5849a8cdff740d0e4ae1d518f0",
+          "title": "腾讯个人AI助手“小元”上线：从“说一句话”到点外卖、代拨电话",
+          "url": "https://www.aibase.com/news/43190",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-30T16:00:03.271382Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.748,
+      "importance": 0.748,
+      "importance_score": 0.748,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8909,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-30T16:00:03.271382Z",
+      "latest_at": "2026-12-30T16:00:03.271382Z",
+      "primary_item": {
+        "id": "723967e3ebce5d5849a8cdff740d0e4ae1d518f0",
+        "title": "腾讯个人AI助手“小元”上线：从“说一句话”到点外卖、代拨电话",
+        "url": "https://www.aibase.com/news/43190",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_e8489d1ec8db",
+      "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
+      "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "primary_url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+      "source": "www.nytimes.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "b6c3538fc5109e901d1c141e545e5a662db9d8b9",
-          "title": "AI主导 Hacker News：所有头条故事都与AI有关，其中6条涉及Anthropic",
-          "url": "https://news.ycombinator.com/item?id=51109643",
-          "source": "news.ycombinator.com",
+          "id": "dfd110c49af111744c1818caf976b7746c2a09fe",
+          "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "source": "www.nytimes.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-29T20:47:41.288000Z"
+          "published_at": "2026-12-30T19:42:45.164000Z"
         },
         {
-          "id": "2bc554fd0c19fb4907498fc8ed1c02cc11dd72b3",
-          "title": "AI主导 Hacker News：所有头条故事都与AI有关，其中6条涉及Anthropic / AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
-          "url": "https://news.ycombinator.com/item?id=51109643",
+          "id": "3ba799c8583a26b0a8212eed645caa575ac68320",
+          "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok / SpaceX used Anthropic AI to train Grok",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-30T18:09:34Z"
+        },
+        {
+          "id": "496991815db562af33ca04ef77b557a5c7706009",
+          "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok / Elon Musk Copied Anthropic's A.I. and Got Caught",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-30T16:00:56Z"
+        },
+        {
+          "id": "23c1f31998e3a4e72146bb91b864d386be2aee8f",
+          "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok / How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "source": "New York Times",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-30T15:27:25Z"
+        }
+      ],
+      "source_count": 4,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "New York Times",
+        "www.nytimes.com"
+      ],
+      "items": [
+        {
+          "id": "dfd110c49af111744c1818caf976b7746c2a09fe",
+          "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "source": "www.nytimes.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T19:42:45.164000Z"
+        },
+        {
+          "id": "3ba799c8583a26b0a8212eed645caa575ac68320",
+          "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok / SpaceX used Anthropic AI to train Grok",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-30T18:09:34Z"
+        },
+        {
+          "id": "496991815db562af33ca04ef77b557a5c7706009",
+          "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok / Elon Musk Copied Anthropic's A.I. and Got Caught",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-30T16:00:56Z"
+        },
+        {
+          "id": "23c1f31998e3a4e72146bb91b864d386be2aee8f",
+          "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok / How Elon Musk Copied Anthropic’s A.I. and Got Caught",
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "source": "New York Times",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-30T15:27:25Z"
+        }
+      ],
+      "item_count": 4,
+      "duplicate_count": 4,
+      "score": 0.585,
+      "importance": 0.585,
+      "importance_score": 0.585,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.94,
+        "story_heat": 0.75
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-30T15:27:25Z",
+      "latest_at": "2026-12-30T19:42:45.164000Z",
+      "primary_item": {
+        "id": "dfd110c49af111744c1818caf976b7746c2a09fe",
+        "title": "SpaceX 曾秘密使用 Anthropic 的 AI 训练 Grok",
+        "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+        "source": "www.nytimes.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_8732c0572849",
+      "title": "没人想要这样的 AI 未来",
+      "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "primary_url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+      "source": "www.natesilver.net",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "f3357f13eaecfc1409e6d03bd2af8a6aefad489b",
+          "title": "没人想要这样的 AI 未来",
+          "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+          "source": "www.natesilver.net",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T22:06:40.605000Z"
+        },
+        {
+          "id": "7668318a43b84b78946eb4fc9b18d3b27478a106",
+          "title": "没人想要这样的 AI 未来 - Silver Bulletin",
+          "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+          "source": "www.natesilver.net",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T21:50:54.226000Z"
+        },
+        {
+          "id": "86332b938490e663a894f24c66d22c78b8942809",
+          "title": "没人想要这样的 AI 未来 - Silver Bulletin / Nobody asked for this AI future",
+          "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-29T20:40:52Z"
+          "published_at": "2026-12-30T20:14:05Z"
         }
       ],
-      "source_count": 2,
+      "source_count": 3,
       "source_names": [
         "Hacker News",
-        "news.ycombinator.com"
+        "www.natesilver.net"
       ],
       "items": [
         {
-          "id": "b6c3538fc5109e901d1c141e545e5a662db9d8b9",
-          "title": "AI主导 Hacker News：所有头条故事都与AI有关，其中6条涉及Anthropic",
-          "url": "https://news.ycombinator.com/item?id=51109643",
-          "source": "news.ycombinator.com",
+          "id": "f3357f13eaecfc1409e6d03bd2af8a6aefad489b",
+          "title": "没人想要这样的 AI 未来",
+          "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+          "source": "www.natesilver.net",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-29T20:47:41.288000Z"
+          "published_at": "2026-12-30T22:06:40.605000Z"
         },
         {
-          "id": "2bc554fd0c19fb4907498fc8ed1c02cc11dd72b3",
-          "title": "AI主导 Hacker News：所有头条故事都与AI有关，其中6条涉及Anthropic / AI Dominates Hacker News: All Top Stories Are AI-Related, 6 About Anthropic",
-          "url": "https://news.ycombinator.com/item?id=51109643",
+          "id": "7668318a43b84b78946eb4fc9b18d3b27478a106",
+          "title": "没人想要这样的 AI 未来 - Silver Bulletin",
+          "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+          "source": "www.natesilver.net",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T21:50:54.226000Z"
+        },
+        {
+          "id": "86332b938490e663a894f24c66d22c78b8942809",
+          "title": "没人想要这样的 AI 未来 - Silver Bulletin / Nobody asked for this AI future",
+          "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
           "source": "Hacker News",
           "source_name": "TechURLs",
           "site_id": "techurls",
-          "published_at": "2026-12-29T20:40:52Z"
+          "published_at": "2026-12-30T20:14:05Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.566,
+      "importance": 0.566,
+      "importance_score": 0.566,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9731,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-30T20:14:05Z",
+      "latest_at": "2026-12-30T22:06:40.605000Z",
+      "primary_item": {
+        "id": "f3357f13eaecfc1409e6d03bd2af8a6aefad489b",
+        "title": "没人想要这样的 AI 未来",
+        "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+        "source": "www.natesilver.net",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_5d4f8a289260",
+      "title": "小米发布新一代通用机器人基座模型Xiaomi-Robotics-2",
+      "url": "https://www.aibase.com/news/43189",
+      "primary_url": "https://www.aibase.com/news/43189",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "4cfecbcbc426e25ee5507d5efbf858f2033c1df4",
+          "title": "小米发布新一代通用机器人基座模型Xiaomi-Robotics-2",
+          "url": "https://www.aibase.com/news/43189",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-30T15:00:03.271382Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "4cfecbcbc426e25ee5507d5efbf858f2033c1df4",
+          "title": "小米发布新一代通用机器人基座模型Xiaomi-Robotics-2",
+          "url": "https://www.aibase.com/news/43189",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-30T15:00:03.271382Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7457,
+      "importance": 0.7457,
+      "importance_score": 0.7457,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8781,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-30T15:00:03.271382Z",
+      "latest_at": "2026-12-30T15:00:03.271382Z",
+      "primary_item": {
+        "id": "4cfecbcbc426e25ee5507d5efbf858f2033c1df4",
+        "title": "小米发布新一代通用机器人基座模型Xiaomi-Robotics-2",
+        "url": "https://www.aibase.com/news/43189",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_0b300c489c09",
+      "title": "LLM 的工作原理：直观的可视化指南",
+      "url": "https://www.jonathanlhuang.com/llms",
+      "primary_url": "https://www.jonathanlhuang.com/llms",
+      "source": "www.jonathanlhuang.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "5919ea657e40c98037d64749273d2f264720edcd",
+          "title": "LLM 的工作原理：直观的可视化指南",
+          "url": "https://www.jonathanlhuang.com/llms",
+          "source": "www.jonathanlhuang.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T17:50:37.798000Z"
+        },
+        {
+          "id": "01f6387abdd424a4f3473454275dc783d49995f5",
+          "title": "LLM 的工作原理：直观的可视化指南 / How LLMs work, an intuitive and visual guide",
+          "url": "https://www.jonathanlhuang.com/llms",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-30T16:38:29Z"
+        },
+        {
+          "id": "5efc8420eda0e922dda6598ba829014e69b9bd2a",
+          "title": "法学硕士如何运作，直观且直观的指南 / How LLMs work, an intuitive and visual guide",
+          "url": "https://news.ycombinator.com/item?id=51120884",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-30T16:38:29Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "Hacker News · 24h最热",
+        "hackernews",
+        "www.jonathanlhuang.com"
+      ],
+      "items": [
+        {
+          "id": "5919ea657e40c98037d64749273d2f264720edcd",
+          "title": "LLM 的工作原理：直观的可视化指南",
+          "url": "https://www.jonathanlhuang.com/llms",
+          "source": "www.jonathanlhuang.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T17:50:37.798000Z"
+        },
+        {
+          "id": "01f6387abdd424a4f3473454275dc783d49995f5",
+          "title": "LLM 的工作原理：直观的可视化指南 / How LLMs work, an intuitive and visual guide",
+          "url": "https://www.jonathanlhuang.com/llms",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-30T16:38:29Z"
+        },
+        {
+          "id": "5efc8420eda0e922dda6598ba829014e69b9bd2a",
+          "title": "法学硕士如何运作，直观且直观的指南 / How LLMs work, an intuitive and visual guide",
+          "url": "https://news.ycombinator.com/item?id=51120884",
+          "source": "hackernews",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-30T16:38:29Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5555,
+      "importance": 0.5555,
+      "importance_score": 0.5555,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9149,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-30T16:38:29Z",
+      "latest_at": "2026-12-30T17:50:37.798000Z",
+      "primary_item": {
+        "id": "5919ea657e40c98037d64749273d2f264720edcd",
+        "title": "LLM 的工作原理：直观的可视化指南",
+        "url": "https://www.jonathanlhuang.com/llms",
+        "source": "www.jonathanlhuang.com",
+        "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_cdf7ddde83f1",
+      "title": "Meta AI 老板为使用诽谤并称人类“愚蠢”而道歉 / Meta AI boss apologises for using slur and calling humans 'stupid'",
+      "url": "https://www.bbc.com/news/articles/c6877pgrel7jo",
+      "primary_url": "https://www.bbc.com/news/articles/c6877pgrel7jo",
+      "source": "Hacker News · 24h最热",
+      "source_name": "Zeli",
+      "sources": [
+        {
+          "id": "fc1798164bfc1f2e87e746cf164b769f9cba2dea",
+          "title": "Meta AI 老板为使用诽谤并称人类“愚蠢”而道歉 / Meta AI boss apologises for using slur and calling humans 'stupid'",
+          "url": "https://www.bbc.com/news/articles/c6877pgrel7jo",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-30T17:19:20Z"
+        },
+        {
+          "id": "756762387a2cc8d286ca154880171d80176950f2",
+          "title": "Meta AI 负责人为在泄露音频中使用侮辱性词语并称人类“愚蠢”道歉",
+          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+          "source": "www.bbc.co.uk",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T15:43:41.399000Z"
+        },
+        {
+          "id": "6d4fa95594fd4ed6f6c433f0bd5d0622ee93854e",
+          "title": "Meta AI 负责人为在泄露音频中使用侮辱性词语并称人类“愚蠢”道歉 / Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-30T15:32:19Z"
+        }
+      ],
+      "source_count": 3,
+      "source_names": [
+        "BBC News",
+        "Hacker News · 24h最热",
+        "www.bbc.co.uk"
+      ],
+      "items": [
+        {
+          "id": "fc1798164bfc1f2e87e746cf164b769f9cba2dea",
+          "title": "Meta AI 老板为使用诽谤并称人类“愚蠢”而道歉 / Meta AI boss apologises for using slur and calling humans 'stupid'",
+          "url": "https://www.bbc.com/news/articles/c6877pgrel7jo",
+          "source": "Hacker News · 24h最热",
+          "source_name": "Zeli",
+          "site_id": "zeli",
+          "published_at": "2026-12-30T17:19:20Z"
+        },
+        {
+          "id": "756762387a2cc8d286ca154880171d80176950f2",
+          "title": "Meta AI 负责人为在泄露音频中使用侮辱性词语并称人类“愚蠢”道歉",
+          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+          "source": "www.bbc.co.uk",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T15:43:41.399000Z"
+        },
+        {
+          "id": "6d4fa95594fd4ed6f6c433f0bd5d0622ee93854e",
+          "title": "Meta AI 负责人为在泄露音频中使用侮辱性词语并称人类“愚蠢”道歉 / Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio",
+          "url": "https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss",
+          "source": "BBC News",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-30T15:32:19Z"
+        }
+      ],
+      "item_count": 3,
+      "duplicate_count": 3,
+      "score": 0.5543,
+      "importance": 0.5543,
+      "importance_score": 0.5543,
+      "importance_label": "多源热议",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9081,
+        "story_heat": 0.5
+      },
+      "category": "multi_source",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-30T15:32:19Z",
+      "latest_at": "2026-12-30T17:19:20Z",
+      "primary_item": {
+        "id": "fc1798164bfc1f2e87e746cf164b769f9cba2dea",
+        "title": "Meta AI 老板为使用诽谤并称人类“愚蠢”而道歉 / Meta AI boss apologises for using slur and calling humans 'stupid'",
+        "url": "https://www.bbc.com/news/articles/c6877pgrel7jo",
+        "source": "Hacker News · 24h最热",
+        "source_name": "Zeli"
+      }
+    },
+    {
+      "story_id": "story_1fb256ce62b7",
+      "title": "光标/插件 / cursor / plugins",
+      "url": "https://github.com/cursor/plugins",
+      "primary_url": "https://github.com/cursor/plugins",
+      "source": "GitHub · Trending Today",
+      "source_name": "TopHub",
+      "sources": [
+        {
+          "id": "e17cae5eb30b6b551476cfdf90ffa5faff33298c",
+          "title": "光标/插件 / cursor / plugins",
+          "url": "https://github.com/cursor/plugins",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "be86f99c8fabe7e0c38c29066ae37b2b4b37f1d8",
+          "title": "光标/插件 / cursor /      plugins",
+          "url": "https://github.com/cursor/plugins",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-30T23:36:24.537000Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "GitHub · Trending Today",
+        "github"
+      ],
+      "items": [
+        {
+          "id": "e17cae5eb30b6b551476cfdf90ffa5faff33298c",
+          "title": "光标/插件 / cursor / plugins",
+          "url": "https://github.com/cursor/plugins",
+          "source": "GitHub · Trending Today",
+          "source_name": "TopHub",
+          "site_id": "tophub",
+          "published_at": null
+        },
+        {
+          "id": "be86f99c8fabe7e0c38c29066ae37b2b4b37f1d8",
+          "title": "光标/插件 / cursor /      plugins",
+          "url": "https://github.com/cursor/plugins",
+          "source": "github",
+          "source_name": "NewsNow",
+          "site_id": "newsnow",
+          "published_at": "2026-12-30T23:36:24.537000Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5377,
-      "importance": 0.5377,
-      "importance_score": 0.5377,
+      "score": 0.5458,
+      "importance": 0.5458,
+      "importance_score": 0.5458,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9547,
+        "recency": 1.0,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-29T20:40:52Z",
-      "latest_at": "2026-12-29T20:47:41.288000Z",
+      "earliest_at": "2026-12-30T23:36:24.537000Z",
+      "latest_at": "2026-12-31T00:00:03.271382Z",
       "primary_item": {
-        "id": "b6c3538fc5109e901d1c141e545e5a662db9d8b9",
-        "title": "AI主导 Hacker News：所有头条故事都与AI有关，其中6条涉及Anthropic",
-        "url": "https://news.ycombinator.com/item?id=51109643",
-        "source": "news.ycombinator.com",
+        "id": "e17cae5eb30b6b551476cfdf90ffa5faff33298c",
+        "title": "光标/插件 / cursor / plugins",
+        "url": "https://github.com/cursor/plugins",
+        "source": "GitHub · Trending Today",
+        "source_name": "TopHub"
+      }
+    },
+    {
+      "story_id": "story_531da886a30c",
+      "title": "Meta AI 负责人 Alexandr Wang 的挑衅性言论引发网络风暴 - Business Insider",
+      "url": "https://www.businessinsider.com/alexandr-wangs-r-word-ai-remarks-critics-defenders-debate-2026-12",
+      "primary_url": "https://www.businessinsider.com/alexandr-wangs-r-word-ai-remarks-critics-defenders-debate-2026-12",
+      "source": "www.businessinsider.com",
+      "source_name": "Buzzing",
+      "sources": [
+        {
+          "id": "e7faa2f5c1a7fa1fc05ddc17bd4ac0d71479bb35",
+          "title": "Meta AI 负责人 Alexandr Wang 的挑衅性言论引发网络风暴 - Business Insider",
+          "url": "https://www.businessinsider.com/alexandr-wangs-r-word-ai-remarks-critics-defenders-debate-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T22:22:42.388000Z"
+        },
+        {
+          "id": "897dc80a726b7ba8e6019843464486fea20d7362",
+          "title": "Meta AI 负责人 Alexandr Wang 的挑衅性言论引发网络风暴 - Business Insider / Meta AI chief Alexandr Wang’s provocative remarks set off an online firestorm",
+          "url": "https://www.businessinsider.com/alexandr-wangs-r-word-ai-remarks-critics-defenders-debate-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-30T18:04:04Z"
+        }
+      ],
+      "source_count": 2,
+      "source_names": [
+        "Business Insider",
+        "www.businessinsider.com"
+      ],
+      "items": [
+        {
+          "id": "e7faa2f5c1a7fa1fc05ddc17bd4ac0d71479bb35",
+          "title": "Meta AI 负责人 Alexandr Wang 的挑衅性言论引发网络风暴 - Business Insider",
+          "url": "https://www.businessinsider.com/alexandr-wangs-r-word-ai-remarks-critics-defenders-debate-2026-12",
+          "source": "www.businessinsider.com",
+          "source_name": "Buzzing",
+          "site_id": "buzzing",
+          "published_at": "2026-12-30T22:22:42.388000Z"
+        },
+        {
+          "id": "897dc80a726b7ba8e6019843464486fea20d7362",
+          "title": "Meta AI 负责人 Alexandr Wang 的挑衅性言论引发网络风暴 - Business Insider / Meta AI chief Alexandr Wang’s provocative remarks set off an online firestorm",
+          "url": "https://www.businessinsider.com/alexandr-wangs-r-word-ai-remarks-critics-defenders-debate-2026-12",
+          "source": "Business Insider",
+          "source_name": "TechURLs",
+          "site_id": "techurls",
+          "published_at": "2026-12-30T18:04:04Z"
+        }
+      ],
+      "item_count": 2,
+      "duplicate_count": 2,
+      "score": 0.5416,
+      "importance": 0.5416,
+      "importance_score": 0.5416,
+      "importance_label": "值得关注",
+      "importance_breakdown": {
+        "editorial": 0.468,
+        "source_tier": 0.32,
+        "ai_relevance": 0.65,
+        "recency": 0.9768,
+        "story_heat": 0.25
+      },
+      "category": "watch",
+      "reasons": [
+        "multi_source"
+      ],
+      "earliest_at": "2026-12-30T18:04:04Z",
+      "latest_at": "2026-12-30T22:22:42.388000Z",
+      "primary_item": {
+        "id": "e7faa2f5c1a7fa1fc05ddc17bd4ac0d71479bb35",
+        "title": "Meta AI 负责人 Alexandr Wang 的挑衅性言论引发网络风暴 - Business Insider",
+        "url": "https://www.businessinsider.com/alexandr-wangs-r-word-ai-remarks-critics-defenders-debate-2026-12",
+        "source": "www.businessinsider.com",
         "source_name": "Buzzing"
       }
     },
     {
-      "story_id": "story_316265e313d8",
-      "title": "Anthropic：糟糕透顶、一无是处的坏公司",
-      "url": "https://osano.ai/words/anthropic-is-evil",
-      "primary_url": "https://osano.ai/words/anthropic-is-evil",
-      "source": "osano.ai",
+      "story_id": "story_0202f7295877",
+      "title": "Claude 5.6 现在禁止家谱研究了？",
+      "url": "https://imgur.com/a/3YQon9a",
+      "primary_url": "https://imgur.com/a/3YQon9a",
+      "source": "imgur.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "1fe5d9b22ff2013a74e1482c248ae878b9b86703",
-          "title": "Anthropic：糟糕透顶、一无是处的坏公司",
-          "url": "https://osano.ai/words/anthropic-is-evil",
-          "source": "osano.ai",
+          "id": "8ae07ee36b67c15508acf1249a0af642bd24aa79",
+          "title": "Claude 5.6 现在禁止家谱研究了？",
+          "url": "https://imgur.com/a/3YQon9a",
+          "source": "imgur.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-29T19:27:42.999000Z"
+          "published_at": "2026-12-30T20:46:49.496000Z"
         },
         {
-          "id": "9ffb473b2283d9a89aee158fee2fc29f176fc270",
-          "title": "Anthropic：糟糕透顶、一无是处的坏公司 / Why Anthropic is a bad company",
-          "url": "https://osano.ai/words/anthropic-is-evil",
+          "id": "cc4c0feed1bbf4a2169649a936af8cfc373402b8",
+          "title": "Claude 5.6 现在禁止家谱研究了？ / Claude 5.6 now bans genealogical research?",
+          "url": "https://imgur.com/a/3YQon9a",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-29T18:35:08Z"
+          "published_at": "2026-12-30T19:13:52Z"
         }
       ],
       "source_count": 2,
       "source_names": [
         "Hacker News · 24h最热",
-        "osano.ai"
+        "imgur.com"
       ],
       "items": [
         {
-          "id": "1fe5d9b22ff2013a74e1482c248ae878b9b86703",
-          "title": "Anthropic：糟糕透顶、一无是处的坏公司",
-          "url": "https://osano.ai/words/anthropic-is-evil",
-          "source": "osano.ai",
+          "id": "8ae07ee36b67c15508acf1249a0af642bd24aa79",
+          "title": "Claude 5.6 现在禁止家谱研究了？",
+          "url": "https://imgur.com/a/3YQon9a",
+          "source": "imgur.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-29T19:27:42.999000Z"
+          "published_at": "2026-12-30T20:46:49.496000Z"
         },
         {
-          "id": "9ffb473b2283d9a89aee158fee2fc29f176fc270",
-          "title": "Anthropic：糟糕透顶、一无是处的坏公司 / Why Anthropic is a bad company",
-          "url": "https://osano.ai/words/anthropic-is-evil",
+          "id": "cc4c0feed1bbf4a2169649a936af8cfc373402b8",
+          "title": "Claude 5.6 现在禁止家谱研究了？ / Claude 5.6 now bans genealogical research?",
+          "url": "https://imgur.com/a/3YQon9a",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-29T18:35:08Z"
+          "published_at": "2026-12-30T19:13:52Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5344,
-      "importance": 0.5344,
-      "importance_score": 0.5344,
+      "score": 0.5376,
+      "importance": 0.5376,
+      "importance_score": 0.5376,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9365,
+        "recency": 0.9546,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-29T18:35:08Z",
-      "latest_at": "2026-12-29T19:27:42.999000Z",
+      "earliest_at": "2026-12-30T19:13:52Z",
+      "latest_at": "2026-12-30T20:46:49.496000Z",
       "primary_item": {
-        "id": "1fe5d9b22ff2013a74e1482c248ae878b9b86703",
-        "title": "Anthropic：糟糕透顶、一无是处的坏公司",
-        "url": "https://osano.ai/words/anthropic-is-evil",
-        "source": "osano.ai",
+        "id": "8ae07ee36b67c15508acf1249a0af642bd24aa79",
+        "title": "Claude 5.6 现在禁止家谱研究了？",
+        "url": "https://imgur.com/a/3YQon9a",
+        "source": "imgur.com",
         "source_name": "Buzzing"
       }
     },
     {
-      "story_id": "story_42d3ffd57d6c",
-      "title": "什么是“Glistening Summit”？Claude 内部存在更多指纹识别的证据",
-      "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
-      "primary_url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
-      "source": "www.reddit.com",
+      "story_id": "story_b3b8da1f650c",
+      "title": "马斯克称 SpaceX 已恢复对 Anthropic 的访问权限",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+      "primary_url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+      "source": "www.bloomberg.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "e5c3e2b643364475445d04b74d485f431a333618",
-          "title": "什么是“Glistening Summit”？Claude 内部存在更多指纹识别的证据",
-          "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
-          "source": "www.reddit.com",
+          "id": "cc0d9555141247d477bb5312460d7e05a07ae226",
+          "title": "马斯克称 SpaceX 已恢复对 Anthropic 的访问权限",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+          "source": "www.bloomberg.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-29T18:07:49.936000Z"
+          "published_at": "2026-12-30T20:30:54.266000Z"
         },
         {
-          "id": "c3a382e74c3330f2aa450a83c8b5adc2a3eb8533",
-          "title": "什么是“Glistening Summit”？Claude 内部存在更多指纹识别的证据 / What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
-          "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
+          "id": "9d953663b95c9edaf0ed18145289e5463b8f11ca",
+          "title": "马斯克称 SpaceX 已恢复对 Anthropic 的访问权限 / SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models: NYT",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-29T15:18:47Z"
+          "published_at": "2026-12-30T16:32:34Z"
         }
       ],
       "source_count": 2,
       "source_names": [
         "Hacker News · 24h最热",
-        "www.reddit.com"
+        "www.bloomberg.com"
       ],
       "items": [
         {
-          "id": "e5c3e2b643364475445d04b74d485f431a333618",
-          "title": "什么是“Glistening Summit”？Claude 内部存在更多指纹识别的证据",
-          "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
-          "source": "www.reddit.com",
+          "id": "cc0d9555141247d477bb5312460d7e05a07ae226",
+          "title": "马斯克称 SpaceX 已恢复对 Anthropic 的访问权限",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+          "source": "www.bloomberg.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-29T18:07:49.936000Z"
+          "published_at": "2026-12-30T20:30:54.266000Z"
         },
         {
-          "id": "c3a382e74c3330f2aa450a83c8b5adc2a3eb8533",
-          "title": "什么是“Glistening Summit”？Claude 内部存在更多指纹识别的证据 / What is \"Glistening Summit\"? Evidence of more fingerprinting inside Claude?",
-          "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
+          "id": "9d953663b95c9edaf0ed18145289e5463b8f11ca",
+          "title": "马斯克称 SpaceX 已恢复对 Anthropic 的访问权限 / SpaceX and Tesla Lose Anthropic Access After Covertly Lifting Models: NYT",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-29T15:18:47Z"
+          "published_at": "2026-12-30T16:32:34Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5312,
-      "importance": 0.5312,
-      "importance_score": 0.5312,
+      "score": 0.537,
+      "importance": 0.537,
+      "importance_score": 0.537,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9187,
+        "recency": 0.9509,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-29T15:18:47Z",
-      "latest_at": "2026-12-29T18:07:49.936000Z",
+      "earliest_at": "2026-12-30T16:32:34Z",
+      "latest_at": "2026-12-30T20:30:54.266000Z",
       "primary_item": {
-        "id": "e5c3e2b643364475445d04b74d485f431a333618",
-        "title": "什么是“Glistening Summit”？Claude 内部存在更多指纹识别的证据",
-        "url": "https://www.reddit.com/r/ClaudeAI/comments/1ywd1n6/so_umber_finch_is_gone_but_what_is_glistening",
-        "source": "www.reddit.com",
+        "id": "cc0d9555141247d477bb5312460d7e05a07ae226",
+        "title": "马斯克称 SpaceX 已恢复对 Anthropic 的访问权限",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-30/spacex-and-tesla-lose-anthropic-access-after-covertly-lifting-models-nyt",
+        "source": "www.bloomberg.com",
         "source_name": "Buzzing"
       }
     },
     {
-      "story_id": "story_135cd9df67c8",
-      "title": "Show HN: Kanti TTS – 254KB 仅CPU运行的开源神经网络TTS模型",
-      "url": "https://kantiai.com",
-      "primary_url": "https://kantiai.com",
-      "source": "kantiai.com",
+      "story_id": "story_f90111e9f5e8",
+      "title": "超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude",
+      "url": "https://www.aibase.com/news/43188",
+      "primary_url": "https://www.aibase.com/news/43188",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "33c295b0f71b91438d7650a03a53f07f1abae17a",
+          "title": "超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude",
+          "url": "https://www.aibase.com/news/43188",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-30T15:00:03.271382Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "33c295b0f71b91438d7650a03a53f07f1abae17a",
+          "title": "超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude",
+          "url": "https://www.aibase.com/news/43188",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-30T15:00:03.271382Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7457,
+      "importance": 0.7457,
+      "importance_score": 0.7457,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8781,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-30T15:00:03.271382Z",
+      "latest_at": "2026-12-30T15:00:03.271382Z",
+      "primary_item": {
+        "id": "33c295b0f71b91438d7650a03a53f07f1abae17a",
+        "title": "超1.7万个开源仓库采用MITNC协议，开发者社区公开抵制Anthropic旗下Claude",
+        "url": "https://www.aibase.com/news/43188",
+        "source": "AIbase",
+        "source_name": "AIbase"
+      }
+    },
+    {
+      "story_id": "story_677072b70fbe",
+      "title": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "primary_url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+      "source": "soullessmusic.com",
       "source_name": "Buzzing",
       "sources": [
         {
-          "id": "565144871e6e66398583823f10ac7b03250d8e1f",
-          "title": "Show HN: Kanti TTS – 254KB 仅CPU运行的开源神经网络TTS模型",
-          "url": "https://kantiai.com",
-          "source": "kantiai.com",
+          "id": "0583b6c8ad4e106b1dfe27f0c4def7563d088b35",
+          "title": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
+          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+          "source": "soullessmusic.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-29T17:03:51.837000Z"
+          "published_at": "2026-12-30T12:47:32.455000Z"
         },
         {
-          "id": "56200e78dbdb0febd52b2f3a2c37d67ff7452082",
-          "title": "Show HN: Kanti TTS – 254KB 仅CPU运行的开源神经网络TTS模型 / Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-          "url": "https://kantiai.com",
+          "id": "801990fd6c657e05f42fdb206fe7a5b9919b4804",
+          "title": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68% / AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-29T14:34:56Z"
+          "published_at": "2026-12-30T02:47:06Z"
         }
       ],
       "source_count": 2,
       "source_names": [
         "Hacker News · 24h最热",
-        "kantiai.com"
+        "soullessmusic.com"
       ],
       "items": [
         {
-          "id": "565144871e6e66398583823f10ac7b03250d8e1f",
-          "title": "Show HN: Kanti TTS – 254KB 仅CPU运行的开源神经网络TTS模型",
-          "url": "https://kantiai.com",
-          "source": "kantiai.com",
+          "id": "0583b6c8ad4e106b1dfe27f0c4def7563d088b35",
+          "title": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
+          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+          "source": "soullessmusic.com",
           "source_name": "Buzzing",
           "site_id": "buzzing",
-          "published_at": "2026-12-29T17:03:51.837000Z"
+          "published_at": "2026-12-30T12:47:32.455000Z"
         },
         {
-          "id": "56200e78dbdb0febd52b2f3a2c37d67ff7452082",
-          "title": "Show HN: Kanti TTS – 254KB 仅CPU运行的开源神经网络TTS模型 / Show HN: Kanti TTS – 254KB CPU-Only, Open-Source Neural TTS Model",
-          "url": "https://kantiai.com",
+          "id": "801990fd6c657e05f42fdb206fe7a5b9919b4804",
+          "title": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68% / AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
           "source": "Hacker News · 24h最热",
           "source_name": "Zeli",
           "site_id": "zeli",
-          "published_at": "2026-12-29T14:34:56Z"
+          "published_at": "2026-12-30T02:47:06Z"
         }
       ],
       "item_count": 2,
       "duplicate_count": 2,
-      "score": 0.5286,
-      "importance": 0.5286,
-      "importance_score": 0.5286,
+      "score": 0.5189,
+      "importance": 0.5189,
+      "importance_score": 0.5189,
       "importance_label": "值得关注",
       "importance_breakdown": {
         "editorial": 0.468,
         "source_tier": 0.32,
         "ai_relevance": 0.65,
-        "recency": 0.9047,
+        "recency": 0.8506,
         "story_heat": 0.25
       },
       "category": "watch",
       "reasons": [
         "multi_source"
       ],
-      "earliest_at": "2026-12-29T14:34:56Z",
-      "latest_at": "2026-12-29T17:03:51.837000Z",
+      "earliest_at": "2026-12-30T02:47:06Z",
+      "latest_at": "2026-12-30T12:47:32.455000Z",
       "primary_item": {
-        "id": "565144871e6e66398583823f10ac7b03250d8e1f",
-        "title": "Show HN: Kanti TTS – 254KB 仅CPU运行的开源神经网络TTS模型",
-        "url": "https://kantiai.com",
-        "source": "kantiai.com",
+        "id": "0583b6c8ad4e106b1dfe27f0c4def7563d088b35",
+        "title": "AI艺人崩盘：Spotify上最受欢迎的AI艺人6个月内听众流失68%",
+        "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
+        "source": "soullessmusic.com",
         "source_name": "Buzzing"
+      }
+    },
+    {
+      "story_id": "story_e6920cce80aa",
+      "title": "阿里 Qwen-Audio-4 语音三模型齐发：TTS 夺双榜第一，部分后训练用自研真武 810",
+      "url": "https://www.aibase.com/news/43187",
+      "primary_url": "https://www.aibase.com/news/43187",
+      "source": "AIbase",
+      "source_name": "AIbase",
+      "sources": [
+        {
+          "id": "6de12caf06686655a6a7976dd1f6cec57ee18aa4",
+          "title": "阿里 Qwen-Audio-4 语音三模型齐发：TTS 夺双榜第一，部分后训练用自研真武 810",
+          "url": "https://www.aibase.com/news/43187",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-30T15:00:03.271382Z"
+        }
+      ],
+      "source_count": 1,
+      "source_names": [
+        "AIbase"
+      ],
+      "items": [
+        {
+          "id": "6de12caf06686655a6a7976dd1f6cec57ee18aa4",
+          "title": "阿里 Qwen-Audio-4 语音三模型齐发：TTS 夺双榜第一，部分后训练用自研真武 810",
+          "url": "https://www.aibase.com/news/43187",
+          "source": "AIbase",
+          "source_name": "AIbase",
+          "site_id": "aibase",
+          "published_at": "2026-12-30T15:00:03.271382Z"
+        }
+      ],
+      "item_count": 1,
+      "duplicate_count": 1,
+      "score": 0.7457,
+      "importance": 0.7457,
+      "importance_score": 0.7457,
+      "importance_label": "行业动态",
+      "importance_breakdown": {
+        "editorial": 0.72,
+        "source_tier": 0.78,
+        "ai_relevance": 1.0,
+        "recency": 0.8781,
+        "story_heat": 0.0
+      },
+      "category": "industry",
+      "reasons": [
+        "high_ai_relevance"
+      ],
+      "earliest_at": "2026-12-30T15:00:03.271382Z",
+      "latest_at": "2026-12-30T15:00:03.271382Z",
+      "primary_item": {
+        "id": "6de12caf06686655a6a7976dd1f6cec57ee18aa4",
+        "title": "阿里 Qwen-Audio-4 语音三模型齐发：TTS 夺双榜第一，部分后训练用自研真武 810",
+        "url": "https://www.aibase.com/news/43187",
+        "source": "AIbase",
+        "source_name": "AIbase"
       }
     }
   ]
